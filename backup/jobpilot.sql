@@ -209,6 +209,7 @@ INSERT INTO "events" VALUES(51,NULL,'2026-11-19T07:04:45Z','run','{"at": "2026-1
 INSERT INTO "events" VALUES(52,10,'2026-11-20T08:06:42Z','status','applied','manual');
 INSERT INTO "events" VALUES(53,4,'2026-11-20T08:15:32Z','status','applied','manual');
 INSERT INTO "events" VALUES(54,NULL,'2026-11-23T07:02:01Z','run','{"at": "2026-11-23T07:00:12Z", "errors": ["mail ''Network Contracting Solutions and 7 other companies are look'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Is Bezos richer than Rockefeller?'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Jobgether Lead Full-stack Engineer and 1 other job you may b'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Indeed Application: AI/ML Lead Engineer - Full Remote - Sout'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Kenny, your application was sent to Kake'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''3rd Line Support Software Engineer @ Intersys Consulting'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Jobgether Lead Full-stack Engineer'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Chief Risk Officer, Product Owner and many more'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Google Cloud Platform & APIs: Payment received'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Indsafri Software Developer and 8 other jobs you may be inte'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''You may be a fit for Wabtec Corporation\u2019s Software Technical'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''software developer: Senior Software Engineer at Pavago'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Jobgether is hiring: Design Engineer'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Software Engineer: Standard Bank Group hired near you'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''software in Remote: Hiring Manager at Nimbus Health'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Network Engineering and 7 other companies are looking for ca'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Re: [ChiromboKenT/EscortMeV3] feat(infra): bind deploy trust'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Council for Scientific and Industrial Research (CSIR) is hir'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Jobgether Software Engineer - Postgres Tooling and 3 other j'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Re: [ChiromboKenT/EscortMeV3] docs(plans): record Phase 2.1 '': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''software developer: Senior Software Engineer at Pavago'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''\ud83d\udc64 Someone at Hugging Face you may know'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Account Manager at Veritas IT Solutions in Home Based and 1 '': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''I interviewed for a position 2 weeks ago and was ultimately '': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''10 people viewed your profile'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''software in Remote: Media Buyer/Improvement Specialist at Mr'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Humankind Group and 2 other companies are looking for candid'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Reward unlocked! Enjoy up to ZAR\u00a01,400 back on your next sta'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Full-Stack Developer at Virtustant'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Full-Stack Developer job at Virtustant - Actively recruiting'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Storyteq Senior Full Stack Engineer (TypeScript / Node.js) a'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Storyteq Senior Full Stack Engineer (TypeScript / Node.js)'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''software developer: Senior Software Engineer at Pavago'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''software in Remote: 2nd Line IT Support Engineer at 247 IT S'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''MSP Staffing Pty Ltd and 4 other companies are looking for c'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "score: score: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"], "fingerprints": {"changed": 0, "merged": 0}, "mail": {"alerts": 0, "new_jobs": 0, "reply": 0, "review": 0, "ignored": 217}, "adzuna": {"new_jobs": 50}, "remote": {"new_jobs": 27}, "followups": {"closed": 0, "drafted": 0, "sent": 0}, "backup": {"file": "jobpilot-20261123.db"}}','');
+INSERT INTO "events" VALUES(55,NULL,'2026-11-30T07:02:30Z','run','{"at": "2026-11-30T07:00:13Z", "errors": ["mail ''Zaahid Solomon, Principal Lead, Talent Acquisition (R&D), is'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Startgo Pty Ltd and 10 other companies are looking for candi'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''\u2708\ufe0fSave 30%* On Flights Now!'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''black friday: 25 a month'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Staff Software Engineer, Frontend at Block Labs'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''See what''s topping the charts'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Staff Software Engineer, Frontend job at Block Labs'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Developer (Integrations & AI Automation) \u2013 VOIP Company at C'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''QA Developer, Technical Solutions Assistant and many more'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Edison Smart\u00ae is hiring a Embedded Software Engineer'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Senior Developer, Laravel and PHP at Feather Software Soluti'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Credit Risk & Business Intelligence Senior Analyst at Fundin'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''AI Developer (Remote, Upington) at Blacksmith Agency'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Software Engineer: BBD hired near you'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Your application to Generative AI Engineer at Beautiful\r\n De'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Fiona Nay, Director of Recruitment : Secure Jobs, commented '': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''AI Automation Engineer at BizzFree Ai Ltd and 7 more new job'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''ATNS Company Limited and 9 other companies are looking for c'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''NOV is hiring: Software Engineer: Equipment Controls'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Shop Black Friday deals with Takealot Credit \ud83d\udcb8'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''MangoTalent Full Stack Engineer and 10 other jobs you may be'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Developer (Integrations & AI Automation) \u2013 VOIP Company at C'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Kenny, your application was sent to MangoTalent'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Kenny, your application was sent to Scytale'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''We Got It: Thanks for applying for Senior Full Stack Develop'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Real Hires is hiring: Full Stack Engineer'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Forward Deployed Engineer (PCS979) at Hire Overseas and 13 m'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Real Hires Full Stack Engineer job you may be interested in'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''MangoTalent is hiring a Full Stack Engineer'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Developer (Integrations & AI Automation) \u2013 VOIP Company at C'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''11 people viewed your profile'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''\ud83d\udc64 Someone at Morgan McKinley you may know'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Chartered Accountant (Legal Industry - UK) @ RemoteCA Limite'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Senior Mechanical Engineer (Pr Eng) \u2013 Building Services at C'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''IQbusiness and 5 other companies are looking for candidates '': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''ANC\u2019s mayoral selection mess: Councils voted before process '': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Welcome to Crayon! \ud83d\udd8d'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Senior Software Engineer - Frontend - Developer Platform job'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''The results are in! \ud83d\udc40'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Blacksmith Agency is hiring: AI Developer (Remote, Bellville'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Developer (Integrations & AI Automation) \u2013 VOIP Company at C'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Senior Software Engineer - Frontend - Developer Platform at '': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Forward Deployed Engineer (PCS979) at Hire Overseas and 19 m'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Developer (Integrations & AI Automation) \u2013 VOIP Company at C'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Global AP Manager (Chartered Accountant) at RemoteCA Limited'': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Re: [ChiromboKenT/EscortMeV3] feat: cut the staging database'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''Re: [codecrafters-io/build-your-own-x] Add AI Engineering to'': classify: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "mail ''IQbusiness and 6 other companies are looking for candidates '': extract: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n", "score: score: litellm.PaymentRequiredError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"], "fingerprints": {"changed": 0, "merged": 0}, "mail": {"alerts": 0, "new_jobs": 0, "reply": 0, "review": 0, "ignored": 294}, "adzuna": {"new_jobs": 43}, "remote": {"new_jobs": 27}, "followups": {"closed": 0, "drafted": 0, "sent": 0}, "backup": {"file": "jobpilot-20261130.db"}}','');
 CREATE TABLE jobs (
   id           INTEGER PRIMARY KEY,
   fingerprint  TEXT NOT NULL UNIQUE,
@@ -1011,7 +1012,7 @@ How to apply
 Email your portfolio, GitHub repository, and as an optional bonus, 1-2 other relevant projects to
 techjobs@fluencetraining.com
 , along with a short note on a security/privacy consideration you implemented (or would implement) in a healthcare or similar context.
-Fluence is proud to be an Equal Opportunity Employer. All employment decisions are based on business needs, job requirements and individual qualifications. We do not discriminate on the basis of race, color, ancestry, national origin, religion or religious creed, mental or physical disability, medical condition, genetic information, sex (including pregnancy, childbirth, and related medical conditions), sexual orientation, gender identity, gender expression, age, marital status, military or veteran status, citizenship, or other characteristics protected by state or federal law or local ordinance.',92,'Excellent match with React, Next.js, and AWS stack for full-stack role.','full-stack','','','new','2026-11-15T07:26:17Z','2026-11-30T07:02:09Z','USD 3,500 to 5,000 a month',867000);
+Fluence is proud to be an Equal Opportunity Employer. All employment decisions are based on business needs, job requirements and individual qualifications. We do not discriminate on the basis of race, color, ancestry, national origin, religion or religious creed, mental or physical disability, medical condition, genetic information, sex (including pregnancy, childbirth, and related medical conditions), sexual orientation, gender identity, gender expression, age, marital status, military or veteran status, citizenship, or other characteristics protected by state or federal law or local ordinance.',92,'Excellent match with React, Next.js, and AWS stack for full-stack role.','full-stack','','','new','2026-11-15T07:26:17Z','2026-12-07T07:01:35Z','USD 3,500 to 5,000 a month',867000);
 INSERT INTO "jobs" VALUES(224,'b3c04f0d9679ea77957ea81dc4899199d97668c4','Software Engineer, AI Coding Tasks','Askable','Remote, Worldwide','https://remotive.com/remote-jobs/software-development/software-engineer-ai-coding-tasks-2091158','himalayas,remotive','Salary: $1000 per task. We''re looking for experienced software engineers to build AI coding tasks from a codebase they know well. US$1,000 per task, and you can do as many tasks as you want. You turn a real change from a repository you know into a task that today''s best AI coding models struggle with: hard for the models, but fair for a skilled engineer. Your tasks are used to measure and train AI coding models. Remote, any location. US$1,000 per task that passes review. Minimum of one task a week, about 10 hours a week. How it works Apply. Complete a short screener interview and upload your resume. Propose. Once you','We''re looking for experienced software engineers to build AI coding tasks from a codebase they know well. US$1,000 per task, and you can do as many tasks as you want.
 You turn a real change from a repository you know into a task that today''s best AI coding models struggle with: hard for the models, but fair for a skilled engineer. Your tasks are used to measure and train AI coding models.
 Remote, any location. US$1,000 per task that passes review. Minimum of one task a week, about 10 hours a week.
@@ -1084,7 +1085,7 @@ We''re placing Senior Developers (4+ yrs commercial experience) across AI Agent 
 We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.
 We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa).
 Originally posted on
-Himalayas [0]',85,'Strong match with senior full-stack experience in React and backend technologies.','full-stack','','','new','2026-11-15T07:26:18Z','2026-11-30T07:02:20Z','',0);
+Himalayas [0]',85,'Strong match with senior full-stack experience in React and backend technologies.','full-stack','','','new','2026-11-15T07:26:18Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(226,'81cbbd275e4d4d73a989d7b1b9a23ac16d6f7fea','Senior Software Engineer','Alien Intellect','Remote, Worldwide','https://himalayas.app/companies/alien-intellect/jobs/senior-software-engineer-8699633569?utm_source=api','himalayas','We are an AI-first company building innovative agentic frameworks, the systems that let LLM-driven agents research, plan, and act reliably in production. That means orchestrating multi-step workflows with retries, skips, and parallel execution; keeping long-running work persistent and observable; and serving per-tenant retrieval at scale. This isn''t about wrapping an LLM in an API call, it''s the hard backend engineering that makes agents dependable. Our stack is Python ( FastAPI ) on AWS , with Terraform. We hire on engineering depth and judgment, not on a keyword count, and we work in whichev','We are an
 AI-first
 company building innovative agentic frameworks, the systems that let LLM-driven agents research, plan, and act reliably in production. That means orchestrating multi-step workflows with retries, skips, and parallel execution; keeping long-running work persistent and observable; and serving per-tenant retrieval at scale. This isn''t about wrapping an LLM in an API call, it''s the hard backend engineering that makes agents dependable.
@@ -1533,7 +1534,7 @@ What Makes Working at Sezzle Awesome?
 At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.
 #Li-remote #Full-time
 To apply:
-https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting [1]',82,'Location fits EMEA; strong match with Python, SQL, and AWS data engineering capabilities.','data-engineering','','','new','2026-11-15T07:26:23Z','2026-11-30T07:02:21Z','USD 2,800 to 4,500 a month',744600);
+https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting [1]',82,'Location fits EMEA; strong match with Python, SQL, and AWS data engineering capabilities.','data-engineering','','','new','2026-11-15T07:26:23Z','2026-12-07T07:01:45Z','USD 2,800 to 4,500 a month',744600);
 INSERT INTO "jobs" VALUES(234,'07fdeb297204bd652ff295f8f0148019de707b3c','Senior Data Engineer, Credit Reporting','Sezzle','Remote, EMEA Only','https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting','wwr','Headquarters: Turkey URL: https://sezzle.com [0] The salary range for this role is $4,500 - $6,000 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher orde','Headquarters:
 Turkey
 URL:
@@ -1604,7 +1605,7 @@ What Makes Working at Sezzle Awesome?
 At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.
 #Li-remote #Full-time
 To apply:
-https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting [1]',88,'Excellent fit for candidate''s 8 years of experience, AWS, Python, SQL, and EMEA remote location.','data-engineering','','','new','2026-11-15T07:26:23Z','2026-11-30T07:02:21Z','USD 4,500 to 6,000 a month',1071000);
+https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting [1]',88,'Excellent fit for candidate''s 8 years of experience, AWS, Python, SQL, and EMEA remote location.','data-engineering','','','new','2026-11-15T07:26:23Z','2026-12-07T07:01:45Z','USD 4,500 to 6,000 a month',1071000);
 INSERT INTO "jobs" VALUES(235,'2afc6cacd5b4b825aba63b97b53d0a6b0f1005f5','Cloud Systems Administrator','OneImaging','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator','wwr','Headquarters: URL: https://oneimaging.com [0] Radiology is the second most used healthcare service, used by over 51% of the workforce annually. Despite the critical role of radiology in healthcare, the process for undergoing a medical imaging exam has remained unchanged for decades. OneImaging is solving this with a concierge approach and a premium-quality radiology network of over 5,000 vetted providers across 48 states, which also reduces imaging costs by 60-80%. Our solution helps patients and families access essential radiology services at fair prices and without surprise bills, all while ','Headquarters:
 URL:
 https://oneimaging.com [0]
@@ -1687,7 +1688,7 @@ OneImaging is committed to providing accommodations for qualified individuals wi
 talent@oneimaging.com
 .
 To apply:
-https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator [2]',60,'Candidate has deep AWS and cloud skills, but sysadmin focus differs from engineering track.','cloud-devops','','','new','2026-11-15T07:26:24Z','2026-11-30T07:02:21Z','',0);
+https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator [2]',60,'Candidate has deep AWS and cloud skills, but sysadmin focus differs from engineering track.','cloud-devops','','','new','2026-11-15T07:26:24Z','2026-12-07T07:01:45Z','',0);
 INSERT INTO "jobs" VALUES(236,'32975f2ea5d6817e037fe8fad3e9d576d42a821e','Software Engineer Interviewer','Karat','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer','wwr','Headquarters: Seattle URL: https://karat.com/ [0] Come join Karat''s Interview Engineer [1] Community! Karat is always seeking talented engineers accross the world to join our Community. If you are interested in being considered for a future Interview Engineer opportunity, please submit your application to this posting. This is a contractor/freelancer opportunity, and work is compensated based on tasks performed once you complete onboarding. We hire worldwide and rotate which countries we recruit in. If you’re outside the U.S., check our website [2] to see which countries are currently open, an','Headquarters:
 Seattle
 URL:
@@ -2217,7 +2218,7 @@ A one-time contracting process for endless opportunities, with no extra assessme
 Compensation
 Enjoy the same pay, every month with positions landed through Proxify.
 To apply:
-https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-5 [1]',95,'Excellent match with React, Node.js, microservices, SQL, seniority, and South African timezone.','full-stack','','','new','2026-11-15T07:26:25Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-5 [1]',95,'Excellent match with React, Node.js, microservices, SQL, seniority, and South African timezone.','full-stack','','','new','2026-11-15T07:26:25Z','2026-12-07T07:01:45Z','',0);
 INSERT INTO "jobs" VALUES(246,'ab306443f9590f22255582897af8bde4ef0d0ebb','Senior Software Engineer, Product Platform','Lithic','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-product-platform','wwr','Headquarters: Remote Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments. Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital banking to platforms transforming disbursements and spend management. Companies like Mercury, Flex, and Novo rely on Lithic''s developer-friendly APIs, direct network connections, and flawless reconciliation to launch and scale card programs in weeks, not years. We''re building a future where access to better financial products mater','Headquarters:
 Remote
 Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.
@@ -2555,7 +2556,7 @@ A degree in
 Computer Science
 or a related field.
 To apply:
-https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1 [1]',90,'Strong match with React, Node.js, NestJS, REST APIs, and database engineering skills.','full-stack','','','new','2026-11-15T07:26:25Z','2026-11-30T07:02:21Z','',0);
+https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1 [1]',90,'Strong match with React, Node.js, NestJS, REST APIs, and database engineering skills.','full-stack','','','new','2026-11-15T07:26:25Z','2026-12-07T07:01:45Z','',0);
 INSERT INTO "jobs" VALUES(251,'76bf16aa4ad2ed76c7c740b7774efdbc4984b68f','A leading retail FMCG company is hiring a Snr .Net developer for a 12 month contract','CareerWeb','Western Cape, South Africa (Hybrid)','https://www.linkedin.com/jobs/view/4491061279','linkedin','Actively recruiting Easy Apply','',45,'Senior .NET role; candidate only has working knowledge in C#/.NET and prefers Python/TypeScript.','backend','','','new','2026-11-15T10:13:36Z','2026-11-15T10:13:36Z','',0);
 INSERT INTO "jobs" VALUES(252,'321f607f8690a8490bedd2a0dbdda015bf8f3370','French-Speaking New Business Developer (Remote, South Africa)','EmbedPeople','South Africa','https://za.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0DB4EqD3-e1s7M_RIR6yYMT3i46Xln_M_cnz0GQAUl1mttvbbXyznLufEKtCd_KIWSBC8fpbuYwDD9M83D76WLAV3vu5iQbujMBPCGPWfI75S88VDeaRO2YSd9tulG2Vd1VFVMdRfHFIZ9ktNYmPSZPGe21UFRfJXRKrKGuU7bX42JdEZE2qBzIRZh4f66Tcu4WI3I7koafyPLy0x7YVhZKwxrqXv_gFkDXWMa62VYWIUWxy8suXZ-GNwPUJ-uP2RJQQ1OlcFh4jSDZQnofvb0ky4nt3Fw31yLNaso1ljFt1eMZx6ar9wYuS5DAq-_xEeUpknZRu1z4m2jTS-IhQs3k-DEiGa0qcKouIG92eQezvbxNNJv1lF3oNze7vkd-wFGYMh62PiAJefEqQqoYo0Sq4PEn01qph4o3gcruAXoefZHXR6ltx2ano4iNzSO8bKNbO-fMNXejyRZHK35VpDgrNj3t1xArnl4rsEo_WBP7iyHdjl82AkGVEZDPKlMSjqBmBmET-nm2nTOdtyve0QO-b96-tBD2mpFXEGp3-gP2K-FrFnCYX50eqZyitl0UPeat9kehJFOddPFPH7W71FWLoLVMJaWq9TBOMJd3uK8HORRhBS1zu1eiuxNzbTXSKFShh7gaeIQ00Sejstr40Q4aDV8NsVy4r-jxf6FavENLmfd8yfw9V74cMUVsOuqvGqfE3IBdVE0IDT9KnRfWk6j3OAM8hs0tfxbeZsjDKCX9BckNYMEvb-Er8qwmD6OXrEqrqV-kp3UggzDXFqnEYHwt-fEhiUWFzT8CbGXO1A-j5p_P3Yq8jcMSt5iigeR7O6jy0n1K9QVxzEc2K1NEKRaK3STyhTQJoonyOMIS8x5qpD_prixpavtI&rm=2&xkcb=SoDK6_M2cvZ-LUW_Hh0BbzkdCdPP&jsa=6562&camk=aMELOn-zddPyYSyB-B3oyQ%3D%3D&tmtk=1k7f8sdl4kfua800&gdfvj=1&plid=indeed-jobalert&alid=663b2e1ce08152233019d0f3&fvj=1&g1tAS=true','indeed','Our client is a fast-growing European B2B software company with an established presence in France, where two account managers already look after existing clients. To grow the French market further, they’re looking for a driven sales professional based in South Africa who enjoys a challenge and reach...','',5,'Non-technical sales / business development role requiring French language skills.','general','','','new','2026-11-15T10:13:45Z','2026-11-15T10:13:45Z','',0);
 INSERT INTO "jobs" VALUES(253,'99b5794824ce3caec4fadf0967d5fb29a135529c','Full Stack Software Engineer','Real Hires','South Africa (Remote)','https://www.linkedin.com/jobs/view/4490509800','linkedin','','',90,'Title matches candidate''s core expertise in full stack software engineering and remote South Africa setup.','full-stack','','','new','2026-11-15T10:14:01Z','2026-11-15T10:14:01Z','',0);
@@ -2691,7 +2692,7 @@ We''re placing Senior Developers (4+ yrs commercial experience) across AI Agent 
 We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.
 We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa).
 To apply:
-https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer [4]',30,'Role focuses heavily on Magento (PHP/e-commerce CMS), which candidate does not specialize in.','backend','','','new','2026-11-15T10:14:11Z','2026-11-30T07:02:16Z','',0);
+https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer [4]',30,'Role focuses heavily on Magento (PHP/e-commerce CMS), which candidate does not specialize in.','backend','','','new','2026-11-15T10:14:11Z','2026-12-07T07:01:39Z','',0);
 INSERT INTO "jobs" VALUES(306,'dd36f204de85a2f61e0762d54cddb4d4966d216e','Developer Experience Engineer','Ritual','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/ritual-developer-experience-engineer','wwr','Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role As a Develo','Headquarters:
 Remote
 About Ritual
@@ -2932,7 +2933,7 @@ A·Team is for the "unhirables" – exceptional builders whom traditional compan
 A.Team is forging a new vision for the future of work that’s backed by $60M in funding from investors like Insight Partners, Tiger Global, and Spruce House, future-of-work pioneers like Adam Grant, Dan Ariely and Joseph Fuller, cultural leaders like Jay-Z’s RocNation, and founders and execs from CAA, Apollo, Upwork, Fiverr, and SpaceX.
 Ready to join a team where your talent is valued, and your work is meaningful? Apply now and start your next great mission with A·Team.
 To apply:
-https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr [2]',85,'Freelance network for senior software builders; fits candidate''s senior full-stack/AI capabilities and hourly freelancing.','general','','','new','2026-11-15T10:14:13Z','2026-11-30T07:02:21Z','USD 90 to 170 an hour',3889600);
+https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr [2]',85,'Freelance network for senior software builders; fits candidate''s senior full-stack/AI capabilities and hourly freelancing.','general','','','new','2026-11-15T10:14:13Z','2026-12-07T07:01:45Z','USD 90 to 170 an hour',3889600);
 INSERT INTO "jobs" VALUES(310,'bfb61dc24532a45eaae44efa66bd230e815cb79a','Senior Shopify Developer (Remote + Flexible)','Storetasker','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3','wwr','Headquarters: Brooklyn, NY URL: https://resources.storetasker.com/become-an-expert?apply=true&source=weworkremotely_best_2021 [0] Shopify developers love to freelance with Storetasker. Endless, quality clients: from well known DTC brands to top agencies. Fully remote, flexible: work as much or as little as you want, wherever you want. A talented and helpful community: it''s freelance (with a team). Earn $100-$200 per hour: pick your clients, and send your own quotes or retainers. We''ve connected our community of Shopify developers to over 32,000 e-commerce brands. From new brands pre-launch, to','Headquarters:
 Brooklyn, NY
 URL:
@@ -3002,7 +3003,7 @@ We''re a company built by ex-freelancers who know the ins and outs of being an i
 Questions?
 Reach out at experts@storetasker.com.
 To apply:
-https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3 [9]',35,'Specialized Shopify platform developer freelance role; candidate lacks deep Shopify/Liquid ecosystem focus.','frontend','','','new','2026-11-15T10:14:13Z','2026-11-30T07:02:21Z','USD 100 to 200 an hour',4488000);
+https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3 [9]',35,'Specialized Shopify platform developer freelance role; candidate lacks deep Shopify/Liquid ecosystem focus.','frontend','','','new','2026-11-15T10:14:13Z','2026-12-07T07:01:45Z','USD 100 to 200 an hour',4488000);
 INSERT INTO "jobs" VALUES(311,'626cc963ee47e71da34a84f6368fe9fb7ad15461','Front-End Developer','Cambridge Information Group Inc','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer','wwr','Headquarters: New York, NY URL: https://edconic.com/ [0] Job Title: Front-End Developer Location: Fully Remote (US) Department: Global Enrollment Marketing and Sales Reports to: Director of Web Development Classification: Regular, Full-time FLSA Status: Exempt Prepared by: Global Head of Creative Prepared Date: 10/1/26 Salary range: $85,000–$100,000 About Edconic Edconic is a leading player in the alternative, experiential education space. We partner with the world''s largest and most well-known brands to create and run schools that capture the legacy and value of each brand. Our students get t','Headquarters:
 New York, NY
 URL:
@@ -3067,7 +3068,7 @@ The above statements describe the general nature and level of work for this posi
 Apply Here [1]
 PI288024528
 To apply:
-https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer [2]',80,'Good match for front-end development, though listing specifies location as Fully Remote (US).','frontend','','','new','2026-11-15T10:14:14Z','2026-11-30T07:02:23Z','USD 85,000 to 100,000 a year',1572500);
+https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer [2]',80,'Good match for front-end development, though listing specifies location as Fully Remote (US).','frontend','','','new','2026-11-15T10:14:14Z','2026-12-07T07:01:46Z','USD 85,000 to 100,000 a year',1572500);
 INSERT INTO "jobs" VALUES(312,'16883716b29fec9a69dab823b5a24f756173d649','DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)','Smartsheet','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/smartsheet-devops-engineer-edge-and-developer-experience-remote-eligible-in-bulgaria','wwr','Headquarters: -REMOTE, BULGARIA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day. We are seeking a DevOps Engineer II to join the Edge and Developer Experience team. Our team collaboratively oper','Headquarters:
 -REMOTE, BULGARIA-
 For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.
@@ -3808,7 +3809,7 @@ Judgment to manually review AI output and full accountability for all AI-generat
 Benefits
 You get to lead Elvoro’s proprietary AI marketing engine and shape its technical and creative direction alongside the founder. An engineer previously working with Elvoro''s founder has now gained a high-level job at Meta. Build a track record leading both engineering and creative production. You’ll lead campaigns for many established consumer brands and learn firsthand which creative decisions build brand awareness with hundreds of millions of views across social media and what turns attention into conversions such as sales and signups. The advantages of an ambitious, early stage startup: Work remotely from anywhere, at any time, on your own terms. Join a straightforward, no-nonsense environment focused on efficiency and results. Impact the world of marketing, get things done with the founder as your only approval point and see your ideas positively impact client campaigns. The codebase you are leading in this job has been built by engineers from TikTok and Stanford.
 To apply:
-https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media [1]',85,'Strong match for Python AI engineering, leveraging candidate''s expert Python, ML, and generative AI/LLM skill set.','ai-ml','','','new','2026-11-18T07:03:54Z','2026-11-30T07:02:16Z','',0);
+https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media [1]',85,'Strong match for Python AI engineering, leveraging candidate''s expert Python, ML, and generative AI/LLM skill set.','ai-ml','','','new','2026-11-18T07:03:54Z','2026-12-07T07:01:39Z','',0);
 INSERT INTO "jobs" VALUES(532,'0f0242902e9e10d9b2b44f744e80fe6df7f26b50','Full Stack Developer','Accenture in South Africa','Midrand','https://www.linkedin.com/jobs/view/4490114656','linkedin','','',90,'Strong match for full-stack skill set, seniority, and location.','full-stack','','','new','2026-11-18T13:28:48Z','2026-11-18T13:28:48Z','',0);
 INSERT INTO "jobs" VALUES(533,'ed0efa506b842875a43a3f8fd782e4b2cea23789','Full-Stack Engineer','Accenture in South Africa','Midrand','https://www.linkedin.com/jobs/view/4490128115','linkedin','','',90,'Direct match for full-stack engineering expertise, seniority, and local area.','full-stack','','','new','2026-11-18T13:28:48Z','2026-11-18T13:28:48Z','',0);
 INSERT INTO "jobs" VALUES(534,'4b0e5a8eccf6eb65441fb57121072fce68d59c87','Full Stack Engineer','IGrow Wealth Investments','Durbanville (On-site)','https://www.linkedin.com/jobs/view/4491551882','linkedin','','',NULL,'','','','','filtered','2026-11-18T13:28:48Z','2026-11-18T13:28:48Z','',0);
@@ -4177,7 +4178,7 @@ recruiting@circleci.com
 .
 For how we handle your data, including retention, see our Privacy Policy.
 To apply:
-https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query [0]',88,'Strong match for senior software role involving CI/CD and AI agent integration remotely.','','','','new','2026-11-19T07:02:46Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query [0]',88,'Strong match for senior software role involving CI/CD and AI agent integration remotely.','','','','new','2026-11-19T07:02:46Z','2026-12-07T07:01:45Z','',0);
 INSERT INTO "jobs" VALUES(674,'9d81b7ec3ccf706f11a2003f83dbfeff3301b1af','Senior Data Engineer','Gemini','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/gemini-senior-data-engineer','wwr','Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity fo','Headquarters:
 New York, New York; Miami, Florida; Remote (USA)
 About the Company
@@ -4270,7 +4271,7 @@ here [2]
 .
 Dremio is not responsible for any fees related to unsolicited resumes and will not pay fees to any third-party agency or company that does not have a signed agreement with the Company.
 To apply:
-https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections [3]',68,'Seniority matches Staff level, but focuses deeply on query engine internals and database engines.','','','','new','2026-11-19T07:02:46Z','2026-11-30T07:02:21Z','',0);
+https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections [3]',68,'Seniority matches Staff level, but focuses deeply on query engine internals and database engines.','','','','new','2026-11-19T07:02:46Z','2026-12-07T07:01:45Z','',0);
 INSERT INTO "jobs" VALUES(676,'84f0b0e61990b62ab5f3b10adc59973eac4cef50','Staff Software Engineer (Interfaces)','Netlify','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/netlify-staff-software-engineer-interfaces','wwr','Headquarters: Remote About the Team As a Staff Software Engineer at Netlify, you''ll join a collaborative team that values continuous learning, mutual support, and shared growth. Together, we create tools that help developers build faster, more intuitively, and with greater impact. Our Experience team owns the core product experience at Netlify, which is every way a human or an agent interacts with the platform, from our React-based web application to CLI, MCP, SDK, and API. If users interact with it directly, it''s likely ours. We''re reimagining how developers experience web development by thou','Headquarters:
 Remote
 About the Team
@@ -4400,7 +4401,7 @@ Reasonable accommodations may be made to enable qualified individuals with disab
 We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.
 Upgrade does not accept unsolicited resumes from staffing agencies, search firms, or any third parties. Any resume submitted to any employee of Upgrade without a prior written agreement in place will be considered the property of Upgrade, and Upgrade will not be obligated to pay any referral or placement fee. Agencies must obtain advance written approval from Upgrade''s Talent Acquisition department to submit resumes and only in conjunction with a valid, fully executed agreement.
 To apply:
-https://weworkremotely.com/remote-jobs/upgrade-principal-devsecops-developer [0]',60,'Candidate has solid CI/CD and AWS expertise, but Principal DevSecOps demands deep specialized security leadership.','','','','new','2026-11-19T07:02:48Z','2026-11-30T07:02:25Z','',0);
+https://weworkremotely.com/remote-jobs/upgrade-principal-devsecops-developer [0]',60,'Candidate has solid CI/CD and AWS expertise, but Principal DevSecOps demands deep specialized security leadership.','','','','new','2026-11-19T07:02:48Z','2026-12-07T07:01:51Z','',0);
 INSERT INTO "jobs" VALUES(678,'e622c9f741c7fccefe542ac464ebd550a1e76cc3','SAP Funds & Grants Management Consultant | SAP S/4HANA','Humankind','Johannesburg, Gauteng','https://www.adzuna.co.za/details/5975788604?utm_medium=api&utm_source=947c6c7e','adzuna','SAP FM & GM EXPERTS – WE WANT YOU! Join a major SAP S/4HANA transformation project on a 6–8 month contract. Proven hands-on SAP Funds Management, Grants Management, configuration and FI/CO integration experience is essential. Only suitably qualified SAP FM/GM specialists should apply. SAP Funds & Grants Management Consultant | SAP S/4HANA 6–8 Month Contract | Major SAP Transformation Project | Market-Related Remuneration SAP FM & GM Specialists – Your Next Project Opportunity Awaits! Do you hav…','',NULL,'','','','','new','2026-11-23T07:01:44Z','2026-11-23T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(679,'709993040dcc66f92f1867dad3fe1419ad827a88','Project Internal Audit / Delivery Assurance Lead','Humankind','Johannesburg, Gauteng','https://www.adzuna.co.za/details/5975788603?utm_medium=api&utm_source=947c6c7e','adzuna','SAP Funds & Grants Management Specialists Wanted! Join a major SAP S/4HANA transformation project on a 6–8-month contract. Proven hands-on SAP FM and GM configuration, implementation, budget control and integration expertise is essential. Only candidates who meet the technical requirements should apply. SAP Funds & Grants Management Consultant | S/4HANA Transformation Project SAP Funds Management. Grants Management. Complex Financial Transformation. Is This Your Area of Expertise? We are seekin…','',NULL,'','','','','new','2026-11-23T07:01:44Z','2026-11-23T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(680,'5898dd12c26cffa3b43f3ca20de57be88cf00e2c','Project Internal Audit / Delivery Assurance Lead','','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5975733147?se=JvNduwvn8RGxaphH8dh4sw&utm_medium=api&utm_source=947c6c7e&v=0A1DB61BA047E7E48855DE6F92D7AC293DB1A2CD','adzuna','SAP Funds & Grants Management Consultant | S/4HANA Transformation Project SAP Funds Management. Grants Management. Complex Financial Transformation. Is This Your Area of Expertise? We are seeking a highly skilled SAP Funds Management (FM) and Grants Management (GM) Consultant to join a significant SAP S/4HANA transformation programme on a 68-month contract . This opportunity calls for a consultant who understands more than SAP Finance fundamentals. We need someone with proven functional configu…','',NULL,'','','','no_company','new','2026-11-23T07:01:44Z','2026-11-23T07:01:44Z','',0);
@@ -4698,7 +4699,7 @@ We want you to feel set up for success, so if you are in need of reasonable acco
 Please see our Applicant and Candidate Privacy Policy for details regarding Discord’s collection and usage of personal information relating to the application and recruitment process by clicking
 HERE. [0]
 To apply:
-https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-processing [1]',NULL,'','','','','new','2026-11-23T07:01:51Z','2026-11-30T07:02:16Z','',0);
+https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-processing [1]',NULL,'','','','','new','2026-11-23T07:01:51Z','2026-12-07T07:01:39Z','',0);
 INSERT INTO "jobs" VALUES(734,'a9b0df0e72bdedea4af3cf8534790469f60ac04f','Senior Software Engineer, Money','Gemini','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/gemini-senior-software-engineer-money','wwr','Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity fo','Headquarters:
 New York, New York; Miami, Florida; Remote (USA)
 About the Company
@@ -4804,7 +4805,7 @@ here [2]
 ZoomInfo is proud to be an equal opportunity employer, hiring based on qualifications, merit, and business needs, and does not discriminate based on protected status. We welcome all applicants and are committed to providing equal employment opportunities regardless of sex, race, age, color, national origin, sexual orientation, gender identity, marital status, disability status, religion, protected military or veteran status, medical condition, or any other characteristic protected by applicable law. We also consider qualified candidates with criminal histories in accordance with legal requirements.
 For Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. ZoomInfo does not administer lie detector tests to applicants in any location.
 To apply:
-https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer [3]',NULL,'','','','','new','2026-11-23T07:01:51Z','2026-11-30T07:02:16Z','',0);
+https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer [3]',NULL,'','','','','new','2026-11-23T07:01:51Z','2026-12-07T07:01:46Z','',0);
 INSERT INTO "jobs" VALUES(736,'9c45691a9606d412f225b83056856fa5b2982e3a','Staff Software Engineer, AI Engineering','Tebra','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering','wwr','Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com [0] , @ patientpop.com [1] , or @ kareo.com [2] ) or through our applicant tracking system, Greenhouse. We will only ask you to provide sensitive personal information through our official application portal — not via social media or text message. We do not conduct interviews via instant messaging. About the Role The Revenue Cycle Management (RCM) team is seeking a Staff Software Engineer to lead the design, development, and adoption of AI-native capabili','Headquarters:
 United States - Remote
 Tebra only initiates contact with candidates via email from an official Tebra email address (@
@@ -4899,7 +4900,7 @@ talentacquisition@tebra.com
 and consider reporting your experience to the FBI''s Internet Crime Complaint Center or the Better Business Bureau to help keep others safe online, too.
 As part of our commitment to a fair and efficient hiring process, Tebra utilizes Greenhouse Notetaker, Greenhouse''s native interview intelligence tool, for our phone and video screenings. This technology records and transcribes interviews to help us ensure consistency, reduce bias, and make more informed hiring decisions. By applying for this position, you acknowledge that your interview may be recorded.
 To apply:
-https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering [5]',NULL,'','','','','new','2026-11-23T07:01:51Z','2026-11-30T07:02:16Z','',0);
+https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering [5]',NULL,'','','','','new','2026-11-23T07:01:51Z','2026-12-07T07:01:39Z','',0);
 INSERT INTO "jobs" VALUES(737,'c5259eb6517ad6db71a0635e1eee8e11dc669a46','Analytics Lead, Full Stack','Affirm','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1','wwr','Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. We are seeking a highly motivated and analytical individual to join our Growth Analytics International team. This team plays a crucial role in conducting research, monitoring performance, and running experiments to develop exceptional products for both consumers and merchants while driving long-term growth for the business. As Affirm continues expanding into new international markets, this ','Headquarters:
 Remote Canada
 At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
@@ -4955,7 +4956,7 @@ By clicking "Submit Application," you acknowledge that you have read Affirm''s
 Global Candidate Privacy Notice [0]
 and consent to the use of your personal information as described.
 To apply:
-https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1 [1]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1 [1]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(738,'12e470dae2d5a9f5ae01335783c2cc2040efbf87','Software Engineer, Product','Descript','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/descript-software-engineer-product','wwr','Headquarters: San Francisco, CA or Remote, US Product engineering at Descript means owning outcomes, not just tickets — you''ll take a problem from a rough idea to a shipped, measured result, working closely with product, design, and the rest of engineering along the way. We organize around a few teams, each responsible for a distinct part of the product: Editor: owns our video editor. Help make traditionally complex video-editing workflows simpler, craft cutting-edge AI into practical creative tools, and build on our vision of turning a text-editor for video into a tool that puts video in ever','Headquarters:
 San Francisco, CA or Remote, US
 Product engineering at Descript means owning outcomes, not just tickets — you''ll take a problem from a rough idea to a shipped, measured result, working closely with product, design, and the rest of engineering along the way. We organize around a few teams, each responsible for a distinct part of the product:
@@ -5022,7 +5023,7 @@ Our headquarters [4]
 are located in the Mission District of San Francisco, CA. We''re hiring for a mix of remote roles and hybrid roles. For those who are remote, we have a handful of opportunities throughout the year for in person collaboration. For our hybrid roles, we''re flexible, and you''re an adult—we don''t expect or mandate that you''re in the office every day. We do believe there are valuable and serendipitous moments of discovery and collaboration that come from working together in person.
 Descript is an equal opportunity workplace—we are dedicated to equal employment opportunities regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, or Veteran status. We believe in actively building a team rich in diverse backgrounds, experiences, and opinions to better allow our employees, products, and community to thrive.
 To apply:
-https://weworkremotely.com/remote-jobs/descript-software-engineer-product [5]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/descript-software-engineer-product [5]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(739,'591d5cdb05a98ee8359bb308cc873df0d00ad512','Senior Software Engineer, Data Platform','Doximity','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform','wwr','Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. Visa sponsorship is not available for this role. Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S. physicians and 300+ health systems. Doximity''s mission is to help clinicians be more productive so they can provide better care for their patients. At Doximity, we value curiosity, ownership, inclusion, and a commitment to making a meaningful im','Headquarters:
 San Francisco, CA or Remote (U.S.)
 Location
@@ -5099,7 +5100,7 @@ Equal Employment Opportunity
 Doximity is proud to be an Equal Opportunity Employer. We are committed to creating an inclusive workplace where everyone can thrive. We consider all qualified applicants without regard to race, color, religion, creed, sex, gender identity or expression, sexual orientation, national origin, ancestry, age, disability, veteran status, genetic information, marital status, or any other characteristic protected by applicable federal, state, or local law.
 If you require a reasonable accommodation during the application or interview process, please let us know so we can support your participation.
 To apply:
-https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform [7]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform [7]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(740,'2f605cdb5338a15653e166d2f74008f641f89a30','Staff Software Engineer, On-Prem','CircleCI','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem','wwr','Headquarters: Canada (Remote) or United States (Remote) or Mexico City, Mexico (Hybrid) About CircleCI Engineering CI/CD has been solved. Now it''s being reinvented. AI agents don''t just run pipelines. They write code, trigger builds, interpret failures, and propose fixes. The interfaces that developers use to understand and trust that work don''t exist yet. We''re building them. At CircleCI, our guiding principles aren''t posters on a wall. We learn fast: we run experiments, accept failure, and scale what works. We think like the customer: every decision connects back to the developer sitting in ','Headquarters:
 Canada (Remote) or United States (Remote) or Mexico City, Mexico (Hybrid)
 About CircleCI Engineering
@@ -5182,7 +5183,7 @@ recruiting@circleci.com
 .
 For how we handle your data, including retention, see our Privacy Policy.
 To apply:
-https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem [0]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem [0]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(741,'27023804c8f0c475f3e048d857e4293b7e05efb0','Software Engineer, Financial Data & Payments','Gusto, Inc.','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/gusto-inc-software-engineer-financial-data-payments','wwr','Headquarters: Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Seattle, WA - Remote About Gusto At Gusto, we''re on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve. All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build','Headquarters:
 Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Seattle, WA - Remote
 About Gusto
@@ -5236,7 +5237,7 @@ Personal information collected and processed as part of your Gusto application w
 Gusto''s Applicant Privacy Notice [3]
 .
 To apply:
-https://weworkremotely.com/remote-jobs/gusto-inc-software-engineer-financial-data-payments [4]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/gusto-inc-software-engineer-financial-data-payments [4]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(742,'c6cad2be0d7c17ea4738805eab5b034ce7b33aac','Software Engineer II - Full Stack (Remote Eligible)','Smartsheet','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible','wwr','Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day. As a Software Engineer II at Smartsheet, you will help build the next generation of our platform while tackling meanin','Headquarters:
 -REMOTE, USA-
 For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.
@@ -5280,7 +5281,7 @@ Equal Opportunity Employer:
 Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.
 If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
 To apply:
-https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible [0]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible [0]',NULL,'','','','','new','2026-11-23T07:01:52Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(743,'d5e5db915c32fcb52d836b3e1dfd7ac300be9449','Developer Success Engineer, P2','Twilio','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/twilio-developer-success-engineer-p2','wwr','Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses [0] and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work [1] , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and e','Headquarters:
 Remote - US
 Who we are
@@ -5353,7 +5354,7 @@ email address. We will never ask for payment, gift cards, cryptocurrency, or ban
 Twilio is proud to be an equal opportunity employer.
 We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, Twilio participates in the E-Verify program in certain locations, as required by law.
 To apply:
-https://weworkremotely.com/remote-jobs/twilio-developer-success-engineer-p2 [6]',NULL,'','','','','new','2026-11-23T07:01:53Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/twilio-developer-success-engineer-p2 [6]',NULL,'','','','','new','2026-11-23T07:01:53Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(744,'db80c0f198ea2dae83a078d5a99152265e5a92f0','Senior Software Engineer, Full Stack (80% backend)','Postscript','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend','wwr','Headquarters: Remote Postscript is the AI-powered, all-in-one retention platform trusted by 20,000+ Shopify brands, including Brooklinen, Ruggable, True Classic, and Dr. Squatch. Our mission is to maximize the lifetime value of every shopper. We built the best-in-class SMS platform, expanded into email, and launched revenue-driving AI products you won’t find anywhere else. Now we’re building the most AI-forward team in ecommerce, and we’re just getting started. Backed by Greylock and Y Combinator. Fully remote since 2018. As a Senior Software Engineer at Postscript, you''ll be a high-ownership ','Headquarters:
 Remote
 Postscript is the AI-powered, all-in-one retention platform trusted by 20,000+ Shopify brands, including Brooklinen, Ruggable, True Classic, and Dr. Squatch.
@@ -5400,7 +5401,7 @@ For information about how we use your personal data, please see our U.S. Job App
 Privacy Notice [0]
 You are welcome here. Postscript is an ever-evolving place of equal employment for talented individuals.
 To apply:
-https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend [1]',NULL,'','','','','new','2026-11-23T07:01:53Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend [1]',NULL,'','','','','new','2026-11-23T07:01:53Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(745,'534364af9eb8eef04ef479540f623f8500611b1e','Senior Software Engineer, Issuing','Lithic','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing','wwr','Headquarters: Remote Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments. Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital banking to platforms transforming disbursements and spend management. Companies like Mercury, Flex, and Novo rely on Lithic''s developer-friendly APIs, direct network connections, and flawless reconciliation to launch and scale card programs in weeks, not years. We''re building a future where access to better financial products mater','Headquarters:
 Remote
 Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.
@@ -5451,7 +5452,7 @@ In-office employees receive:
 Commuter benefit
 Catered lunch every Tuesday and Thursday
 To apply:
-https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing [1]',NULL,'','','','','new','2026-11-23T07:01:53Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing [1]',NULL,'','','','','new','2026-11-23T07:01:53Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(746,'bc6b66297af10d7c1d8b57061760d6ce28312701','Frontend Software Engineer, Personal Loans','Upstart','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans','wwr','Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using mo','Headquarters:
 United States | Remote
 About Upstart
@@ -5523,7 +5524,7 @@ Upstart is a proud Equal Opportunity Employer. Just as we are dedicated to impro
 If you require reasonable accommodation in completing an application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please email candidate_accommodations@upstart.com
 https://www.upstart.com/candidate_privacy_policy [0]
 To apply:
-https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans [1]',NULL,'','','','','new','2026-11-23T07:01:54Z','2026-11-30T07:02:23Z','',0);
+https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans [1]',NULL,'','','','','new','2026-11-23T07:01:54Z','2026-12-07T07:01:46Z','',0);
 INSERT INTO "jobs" VALUES(747,'45d3e8d3b31d68412d9736093f1eed6a235e542c','Sr. Software Engineer I (Remote Eligible)','Smartsheet','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible','wwr','Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day. Are you looking to solve challenging engineering problems impacting Enterprise customers with 10,000+ employees? How a','Headquarters:
 -REMOTE, USA-
 For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.
@@ -5572,7 +5573,7 @@ Equal Opportunity Employer:
 Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.
 If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
 To apply:
-https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible [0]',NULL,'','','','','new','2026-11-23T07:01:54Z','2026-11-30T07:02:23Z','',0);
+https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible [0]',NULL,'','','','','new','2026-11-23T07:01:54Z','2026-12-07T07:01:46Z','',0);
 INSERT INTO "jobs" VALUES(748,'29daf3e4c0989a80c2258783a7556bd0206e2ccd','Senior Software Engineer, Predictions (Mobile)','Gemini','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/gemini-senior-software-engineer-predictions-mobile','wwr','Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity fo','Headquarters:
 New York, New York; Miami, Florida; Remote (USA)
 About the Company
@@ -5702,7 +5703,7 @@ Equal Opportunity Employer:
 Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.
 If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
 To apply:
-https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible [0]',NULL,'','','','','new','2026-11-23T07:01:55Z','2026-11-30T07:02:25Z','',0);
+https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible [0]',NULL,'','','','','new','2026-11-23T07:01:55Z','2026-12-07T07:01:51Z','',0);
 INSERT INTO "jobs" VALUES(751,'73cb696c7d145bff750f6298fab3083760c628a5','Staff Software Engineer, Data','Stability AI','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data','wwr','Headquarters: Remote The Team The Data team builds and runs the systems that make Stability AI''s data usable, both to operate the business and to train our models. We''re a small, collaborative team that works closely with Finance, Marketing, SRE, Security, Product and Research. We focus on outcomes rather than hours, and you''ll have deep technical access and the freedom to build. Our stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0, HubSpot, Customer.io, PostHog, OpenTelemetry and SLURM — or simi','Headquarters:
 Remote
 The Team
@@ -5776,7 +5777,7 @@ To learn how we collect, use, and protect your information during the hiring pro
 Privacy Policy [0]
 .
 To apply:
-https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data [1]',NULL,'','','','','new','2026-11-23T07:01:55Z','2026-11-30T07:02:25Z','',0);
+https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data [1]',NULL,'','','','','new','2026-11-23T07:01:55Z','2026-12-07T07:01:51Z','',0);
 INSERT INTO "jobs" VALUES(752,'375d2af04eba3f983f34ab9209735c79a909eed8','Senior QA Automation Developer (Platform)','Upgrade','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-developer-platform','wwr','Headquarters: Canada (Remote) Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42 billion in consumer credit. With a relentless focus on improving our customers'' financial well-being, we build products that put more money in their pocket and support their journey toward a better financial future. We’re backed by some of the most prominent technology investors and were most recently valued at $7.3B. We’re consistently recognized for our collaborative and inclusive culture. Mos','Headquarters:
 Canada (Remote)
 Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42 billion in consumer credit. With a relentless focus on improving our customers'' financial well-being, we build products that put more money in their pocket and support their journey toward a better financial future. We’re backed by some of the most prominent technology investors and were most recently valued at $7.3B.
@@ -5817,7 +5818,7 @@ Reasonable accommodations may be made to enable qualified individuals with disab
 We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.
 Upgrade does not accept unsolicited resumes from staffing agencies, search firms, or any third parties. Any resume submitted to any employee of Upgrade without a prior written agreement in place will be considered the property of Upgrade, and Upgrade will not be obligated to pay any referral or placement fee. Agencies must obtain advance written approval from Upgrade''s Talent Acquisition department to submit resumes and only in conjunction with a valid, fully executed agreement.
 To apply:
-https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-developer-platform [0]',NULL,'','','','','new','2026-11-23T07:01:55Z','2026-11-30T07:02:25Z','',0);
+https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-developer-platform [0]',NULL,'','','','','new','2026-11-23T07:01:55Z','2026-12-07T07:01:51Z','',0);
 INSERT INTO "jobs" VALUES(753,'09d97dff28089adfe32994a98858b7cc106d8d8a','Staff Software Engineer, Enterprise Platform','Discord','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-enterprise-platform','wwr','Headquarters: San Francisco Bay Area or Remote (West Coast) Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. Discord''s Enterprise Technology org is building a software engineering discipline from the ground up, and this is the founding engineering hire. There is no Enterprise Pl','Headquarters:
 San Francisco Bay Area or Remote (West Coast)
 Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does:
@@ -5944,7 +5945,7 @@ recruiting@circleci.com
 .
 For how we handle your data, including retention, see our Privacy Policy.
 To apply:
-https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer [0]',NULL,'','','','','new','2026-11-23T07:01:55Z','2026-11-30T07:02:25Z','',0);
+https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer [0]',NULL,'','','','','new','2026-11-23T07:01:55Z','2026-12-07T07:01:51Z','',0);
 INSERT INTO "jobs" VALUES(755,'1617dc4cc074b3a579d2b220f7c09762d2c21746','Mechanical Process Engineer','Assegai Recruitment','North Johannesburg, Johannesburg','https://www.adzuna.co.za/details/5983092819?utm_medium=api&utm_source=947c6c7e','adzuna','Design the systems that move and process dry powders and granules. Assegai Recruitment is looking for a Mechanical Process Engineer to join a specialist supplier of turnkey bulk materials handling systems. You will work on pneumatic conveying systems, reagent plants and materials handling equipment, following projects from the first tender sketch through detailed design, procurement and commissioning support. Reporting to the Senior Engineer, you will work closely with sales, project and commis…','',NULL,'','','','','new','2026-11-30T07:02:07Z','2026-11-30T07:02:07Z','ZAR 48 a year',48);
 INSERT INTO "jobs" VALUES(756,'7d1cb968fc18db08a599ae492fdaae8b6b0608c0','Sales Consultant Wholesale','','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5983002099?se=PKTU8ovs8RGGwIMxEhHRyQ&utm_medium=api&utm_source=947c6c7e&v=8E7ABA4D9120B04054CEF65EE6D243AE4F8CFF0B','adzuna','MAIN DUTIES / RESPONSIBILITIES (INCLUDING BUT NOT LIMITED TO) Account Management & Business Development Manage, grow, and retain a portfolio of wholesale accounts within the inland region to maximize sales and market penetration. Identify, pursue, and secure new business opportunities by actively prospecting and expanding footprint within the wholesale channel. Conduct strategic account planning to ensure long-term growth, increased product adoption, and sustained customer loyalty. Sales Execut…','',NULL,'','','','no_company','filtered','2026-11-30T07:02:07Z','2026-11-30T07:02:07Z','',0);
 INSERT INTO "jobs" VALUES(757,'4d0ea582693b5c499cab7d3e28bf1e80fb0c7bdf','C# Developer with Angular & SQL','','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5983002101?se=PKTU8ovs8RGGwIMxEhHRyQ&utm_medium=api&utm_source=947c6c7e&v=DB1C02EDA6FA4E4C13F5456CA71EE741CC7372EA','adzuna','Minimum Requirements: Degree or Diploma in IT, Computer Science or a related field essential 4 years'' professional software development experience Strong hands-on experience with C# Strong experience with Angular Strong SQL knowledge Experience with ASP.NET Experience with ASP.NET Core Experience with VB / Visual Basic Good understanding of software development principles and practices Ability to troubleshoot, maintain and enhance existing applications Advantageous: Mobile application developme…','',NULL,'','','','no_company','new','2026-11-30T07:02:07Z','2026-11-30T07:02:07Z','ZAR 360,000 a year',360000);
@@ -6098,7 +6099,7 @@ For general and additional inquiries, please contact us at
 careers@mavenclinic.com
 .
 To apply:
-https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering [0]',NULL,'','','','','new','2026-11-30T07:02:15Z','2026-11-30T07:02:15Z','',0);
+https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering [0]',NULL,'','','','','new','2026-11-30T07:02:15Z','2026-12-07T07:01:39Z','',0);
 INSERT INTO "jobs" VALUES(801,'b674202d43012d1e06896435a472a20d4f1c17bf','Senior Backend Software Engineer, Personal Loans','Upstart','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans','wwr','Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using mo','Headquarters:
 United States | Remote
 About Upstart
@@ -6173,7 +6174,7 @@ Upstart is a proud Equal Opportunity Employer. Just as we are dedicated to impro
 If you require reasonable accommodation in completing an application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please email candidate_accommodations@upstart.com
 https://www.upstart.com/candidate_privacy_policy [0]
 To apply:
-https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans [1]',NULL,'','','','','new','2026-11-30T07:02:15Z','2026-11-30T07:02:15Z','',0);
+https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans [1]',NULL,'','','','','new','2026-11-30T07:02:15Z','2026-12-07T07:01:39Z','',0);
 INSERT INTO "jobs" VALUES(802,'c46e64bee8f672c7dd5be66263642c96931abb43','Software Engineer Intern 2027 (USA)','Pinterest','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa','wwr','Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility [0] to do your best work. Creating a career you love?','Headquarters:
 San Francisco, CA, US; Remote, US
 About Pinterest:
@@ -6291,7 +6292,7 @@ this form [4]
 for support.
 By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.
 To apply:
-https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads [5]',NULL,'','','','','new','2026-11-30T07:02:15Z','2026-11-30T07:02:15Z','',0);
+https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads [5]',NULL,'','','','','new','2026-11-30T07:02:15Z','2026-12-07T07:01:39Z','',0);
 INSERT INTO "jobs" VALUES(804,'3a55cd52bc658edeed4ff5c3a0337672c8158653','Senior Software Engineer (Java)- US Remote','ZoomInfo Technologies LLC','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote','wwr','Headquarters: Remote-US-DC; Remote-US-MD; Remote-US-VA ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast. At ZoomInfo, we encourage creativity, value innovation, demand teamwork, expect accountability and cherish results. We value your take charge, take initiative, get stuff done attitude and will help you','Headquarters:
 Remote-US-DC; Remote-US-MD; Remote-US-VA
 ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.
@@ -6353,7 +6354,7 @@ here [2]
 ZoomInfo is proud to be an equal opportunity employer, hiring based on qualifications, merit, and business needs, and does not discriminate based on protected status. We welcome all applicants and are committed to providing equal employment opportunities regardless of sex, race, age, color, national origin, sexual orientation, gender identity, marital status, disability status, religion, protected military or veteran status, medical condition, or any other characteristic protected by applicable law. We also consider qualified candidates with criminal histories in accordance with legal requirements.
 For Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. ZoomInfo does not administer lie detector tests to applicants in any location.
 To apply:
-https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote [3]',NULL,'','','','','new','2026-11-30T07:02:15Z','2026-11-30T07:02:15Z','',0);
+https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote [3]',NULL,'','','','','new','2026-11-30T07:02:15Z','2026-12-07T07:01:39Z','',0);
 INSERT INTO "jobs" VALUES(805,'50915ada27825d2746498e19c179fdc9ea34dacc','Staff Software Engineer','Wrike','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1','wwr','Headquarters: Poland - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work. Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You''ll have real ownership over meaningful work, a global team that has your back, ','Headquarters:
 Poland - Remote
 Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work.
@@ -6441,7 +6442,7 @@ Youtube [7]
 for a feel for what life is like at Wrike.
 [8]
 To apply:
-https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1 [9]',NULL,'','','','','new','2026-11-30T07:02:16Z','2026-11-30T07:02:16Z','',0);
+https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1 [9]',NULL,'','','','','new','2026-11-30T07:02:16Z','2026-12-07T07:01:39Z','',0);
 INSERT INTO "jobs" VALUES(806,'9fb9d8b4d624c6c1e71891f093b8eee357c87423','Backend Engineer, Developer & End-user Experience Platform','Stripe','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform','wwr','Headquarters: Toronto Canada, San Francisco, Remote in US, Remote in Canada Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. Abou','Headquarters:
 Toronto Canada, San Francisco, Remote in US, Remote in Canada
 Who we are
@@ -6473,7 +6474,7 @@ Preferred qualifications
 Experience with large-scale financial tracking systems
 Good understanding and practical knowledge in cloud-based services (e.g., gRPC, GraphQL, Docker and Kubernetes, cloud services such as AWS, etc.)
 To apply:
-https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform [1]',NULL,'','','','','new','2026-11-30T07:02:16Z','2026-11-30T07:02:16Z','',0);
+https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform [1]',NULL,'','','','','new','2026-11-30T07:02:16Z','2026-12-07T07:01:39Z','',0);
 INSERT INTO "jobs" VALUES(807,'f8da66aef1f7adb5639cba0d2143d49d54052772','Staff Software Engineer, Payments (AirCover Insurance Platform)','Airbnb','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform','wwr','Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join The AirCover Insurance Platform team builds the systems behind AirCover, which includes Host liability insurance, Experiences liability insurance and Host damage protection. We make i','Headquarters:
 Remote - USA
 Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.
@@ -6522,7 +6523,7 @@ or @
 ext.airbnb.com [1]
 email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.
 To apply:
-https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform [2]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-11-30T07:02:19Z','',0);
+https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform [2]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-12-07T07:01:43Z','',0);
 INSERT INTO "jobs" VALUES(808,'71f187260d0761a4256c64ed7b801b48847f21f4','Staff Software Engineer, Product/AI','Customer.io','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai','wwr','Headquarters: Americas Remote Hi, I''m Paul, VP of Engineering at Customer.io [0] . We''re looking for a staff product engineer — not a generalist who happens to touch frontend and backend, but someone who thinks like a product owner and ships like an engineer. About Customer.io [1] Over 9,000 companies — from scrappy startups to global brands — use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io [2] powers automated communication that people actually want to receive. We help teams send smarter, more relevant messages using real-time b','Headquarters:
 Americas Remote
 Hi, I''m Paul, VP of Engineering at
@@ -6589,7 +6590,7 @@ jobs@customer.io
 Join us!
 We believe in empathy, transparency, responsibility, and, yes, a little awkwardness. If you''re excited by what you read and want to build software that makes communication better for everyone—apply now.
 To apply:
-https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai [6]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-11-30T07:02:19Z','',0);
+https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai [6]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-12-07T07:01:43Z','',0);
 INSERT INTO "jobs" VALUES(809,'09fa5883c06b852ad4a97db7072f61da432a6930','Staff Software Engineer, Backend','Customer.io','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend','wwr','Headquarters: Americas Remote Hi, I''m Paul, VP of Engineering at Customer.io [0] . We''re looking for a staff engineer to set technical direction for the systems that move billions of messages a day. This isn''t a role about shipping more, faster. It''s about deciding what gets built, where the architecture needs to go next, and raising the ceiling for the engineers around you. About Customer.io [1] Over 9,000 companies — from scrappy startups to global brands — use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io [2] powers automated co','Headquarters:
 Americas Remote
 Hi, I''m Paul, VP of Engineering at
@@ -6656,7 +6657,7 @@ jobs@customer.io
 Join us!
 We believe in empathy, transparency, responsibility, and, yes, a little awkwardness. If you''re excited by what you read and want to build software that makes communication better for everyone—apply now.
 To apply:
-https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend [5]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-11-30T07:02:19Z','',0);
+https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend [5]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-12-07T07:01:43Z','',0);
 INSERT INTO "jobs" VALUES(810,'09e2bfe94a3158504e578098c7bb3f2dc8e588f5','Senior Software Engineer, Product/AI','Customer.io','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai','wwr','Headquarters: Americas Remote Hi, I’m Paul, VP of Engineering at Customer.io [0] . We’re looking for curious, driven Fullstack (Product) Engineers who want to own big things and delight our customers. You’ll design, build, and ship the core product experiences our customers rely on - while helping the team push boundaries on what great communication tools can do. About Customer.io [1] Over 9,000 companies - from scrappy startups to global brands - use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that','Headquarters:
 Americas Remote
 Hi, I’m Paul, VP of Engineering at
@@ -6706,7 +6707,7 @@ letterhead. Please be vigilant in all of your job search activity, and if you ha
 Join us!
 We believe in empathy, transparency, responsibility, and, yes, a little awkwardness. If you’re excited by what you read and want to build software that makes communication better for everyone—apply now.
 To apply:
-https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai [4]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-11-30T07:02:19Z','',0);
+https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai [4]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-12-07T07:01:43Z','',0);
 INSERT INTO "jobs" VALUES(811,'a3223673cc8c33d6ee560cfad24747db6b574812','Senior Software Engineer - Backend Platform','Customer.io','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend-platform','wwr','Headquarters: Americas Remote Hi, I''m Manu, Engineering Manager at Customer.io [0] . We''re looking for experienced backend engineers who want to build and own the infrastructure that powers one of the most data-intensive platforms in marketing automation — systems that process millions of events per second, orchestrate complex workflows at scale, and keep everything running reliably for thousands of customers worldwide. You''ll work on the Platform team, tackling hard distributed systems problems: designing for fault tolerance, scaling services under real production pressure, and building the f','Headquarters:
 Americas Remote
 Hi, I''m Manu, Engineering Manager at
@@ -6830,7 +6831,7 @@ Personal information collected and processed as part of your Gusto application w
 Gusto''s Applicant Privacy Notice [3]
 .
 To apply:
-https://weworkremotely.com/remote-jobs/gusto-inc-staff-software-engineer-retirement-financial-platform [4]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-11-30T07:02:19Z','',0);
+https://weworkremotely.com/remote-jobs/gusto-inc-staff-software-engineer-retirement-financial-platform [4]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-12-07T07:01:43Z','',0);
 INSERT INTO "jobs" VALUES(813,'1ce19ed64c6cdb64a7400a16076775cfe1de9cc0','Senior Software Engineer, Backend','Customer.io','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend','wwr','Headquarters: Americas Remote Hi, I’m Paul, VP of Engineering at Customer.io [0] . We’re looking for experienced backend engineers who care deeply about reliability, performance, and scalability. You’ll design, build, and evolve the systems that power communication at massive scale - while helping us push the boundaries of what great engineering can look like. About Customer.io [1] Over 9,000 companies - from scrappy startups to global brands - use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that pe','Headquarters:
 Americas Remote
 Hi, I’m Paul, VP of Engineering at
@@ -6886,7 +6887,7 @@ letterhead. Please be vigilant in all of your job search activity, and if you ha
 Join us!
 We believe in empathy, transparency, responsibility, and, yes, a little awkwardness. If you’re excited by what you read and want to build software that makes communication better for everyone—apply now.
 To apply:
-https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend [4]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-11-30T07:02:19Z','',0);
+https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend [4]',NULL,'','','','','new','2026-11-30T07:02:19Z','2026-12-07T07:01:43Z','',0);
 INSERT INTO "jobs" VALUES(814,'771b937b8a732a0a463889f804ae29a338abeab5','Software Engineer Intern','Ritual','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern','wwr','Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role Prototype r','Headquarters:
 Remote
 About Ritual
@@ -6906,7 +6907,7 @@ We work completely in open-source and ship weekly
 Maximize your knowledge gradient around fields that typically would not intersect
 We’re open to exceptional people of all backgrounds for research (e.g. high school, undergraduate and postgraduate degree).
 To apply:
-https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern [0]',NULL,'','','','','filtered','2026-11-30T07:02:19Z','2026-11-30T07:02:19Z','',0);
+https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern [0]',NULL,'','','','','filtered','2026-11-30T07:02:19Z','2026-12-07T07:01:43Z','',0);
 INSERT INTO "jobs" VALUES(815,'a37614763a1c0f935c5392960cb73ded76297c33','Senior Mobile Software Engineer, Quality Engineering','Airbnb','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering','wwr','Headquarters: Brazil - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join: The Quality Engineering team helps Airbnb build high-quality software efficiently. We enable Airbnb engineers to build highly testable systems by building and using tools leveragi','Headquarters:
 Brazil - Remote
 Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.
@@ -6953,7 +6954,7 @@ or @
 ext.airbnb.com [1]
 email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.
 To apply:
-https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering [2]',NULL,'','','','','new','2026-11-30T07:02:20Z','2026-11-30T07:02:20Z','',0);
+https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering [2]',NULL,'','','','','new','2026-11-30T07:02:20Z','2026-12-07T07:01:44Z','',0);
 INSERT INTO "jobs" VALUES(816,'6ec27a0c08f06d42af2bf304d2575a6327eb445c','Full Stack Product Software Engineer','Dropbox','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/dropbox-full-stack-product-software-engineer','wwr','Headquarters: Remote - Poland Role Description As a Full Stack Engineer at Dropbox, you will help design and develop the seamless, scalable, and user-friendly experiences Dropbox users depend on. Your work will encompass both front-end and back-end development, supporting products that empower millions worldwide. You will work closely with cross-functional teams to transform ideas into reliable, scalable features that provide outstanding user experiences. This year, Dropbox is on a mission to expedite the creation and implementation of AI-enabled products, providing a comprehensive technology ','Headquarters:
 Remote - Poland
 Role Description
@@ -7080,7 +7081,7 @@ Equal Opportunity Employer:
 Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.
 If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
 To apply:
-https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible [0]',NULL,'','','','','new','2026-11-30T07:02:22Z','2026-11-30T07:02:22Z','',0);
+https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible [0]',NULL,'','','','','new','2026-11-30T07:02:22Z','2026-12-07T07:01:46Z','',0);
 INSERT INTO "jobs" VALUES(818,'d0ea670bb67f89089b7dfcdf7a1b107d35194f42','Senior Software Engineer: Assets','MetaMask','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/metamask-senior-software-engineer-assets','wwr','Headquarters: United States - Remote, EMEA - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it''s the most trusted self-custodial financial platform on the internet. Now we''re building the operating system for your money: one place to hold','Headquarters:
 United States - Remote, EMEA - Remote
 Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role.
@@ -7133,7 +7134,7 @@ MetaMask is aware of fraudulent recruitment practices and we encourage all appli
 MetaMask may use artificial intelligence (AI) tools to support parts of our recruitment process, such as reviewing applications, screening resumes, or conducting initial candidate assessments. These tools are designed to assist our recruiting team and improve efficiency — they do not replace human judgment. A human recruiter or hiring manager reviews every candidate, and all final hiring decisions are made by people, not AI.
 It is a requirement of employment in this position that applicants may be required to submit to background and identity verification checks, including but not limited to employment, education, criminal record checks, and other such checks as determined necessary by the company.
 To apply:
-https://weworkremotely.com/remote-jobs/metamask-senior-software-engineer-assets [0]',NULL,'','','','','new','2026-11-30T07:02:22Z','2026-11-30T07:02:22Z','',0);
+https://weworkremotely.com/remote-jobs/metamask-senior-software-engineer-assets [0]',NULL,'','','','','new','2026-11-30T07:02:22Z','2026-12-07T07:01:46Z','',0);
 INSERT INTO "jobs" VALUES(819,'d9d56f8f58e869f559bc6f1a50c90c55d2224b96','Staff Software Engineer','Elation Health','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer','wwr','Headquarters: US or Canada - Remote Our team is committed to enhancing physician and patient quality of life through Elation, a SaaS cloud-based clinical platform. Since inception, we’ve been focused on building an intuitive, reliable experience that empowers physicians to deliver better care to patients. Elation is looking for a full-stack engineer with a deep understanding of web programming, design, and technical obstacles to join our application team focused on building and maintaining AI driven product experiences. As a member of the team you’ll be deeply involved in the system design, de','Headquarters:
 US or Canada - Remote
 Our team is committed to enhancing physician and patient quality of life through Elation, a SaaS cloud-based clinical platform. Since inception, we’ve been focused on building an intuitive, reliable experience that empowers physicians to deliver better care to patients.
@@ -7176,7 +7177,7 @@ Elation welcomes individuals from all backgrounds and walks of life. Elation is 
 We are committed to equal opportunity for all employees and applicants, and value individuals with diverse perspectives including, but not limited to: race, color, religion, sex, sexual orientation, socioeconomic status, age, gender identity or gender expression, national origin, disability or veteran status.
 Elation also complies with all applicable national, state and local laws governing nondiscrimination in employment as well as work authorization and employment eligibility verification requirements of the Immigration and Nationality Act and IRCA. We firmly believe a strong culture that supports a diverse and inclusive workforce allows us to achieve Elation’s mission of helping independent primary care thrive.
 To apply:
-https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer [0]',NULL,'','','','','new','2026-11-30T07:02:23Z','2026-11-30T07:02:23Z','',0);
+https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer [0]',NULL,'','','','','new','2026-11-30T07:02:23Z','2026-12-07T07:01:46Z','',0);
 INSERT INTO "jobs" VALUES(820,'cb8c470124d6facad490633b99e0a6ad49f982fe','Security Software Engineer, Detection & Response','Vercel','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response','wwr','Headquarters: Remote - United States About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what''s next. For more than a decade we''ve helped builders move from idea to production with speed, security, and exceptional developer experience. Now we''re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. About the role As a Security Software Engineer, Detection & Response, you''ll build the detections, telemetry pipelines, and response too','Headquarters:
 Remote - United States
 About Vercel:
@@ -7216,7 +7217,7 @@ for more information on how we handle your data.
 Equal Opportunity:
 Vercel is committed to fostering and empowering an inclusive community within our organization. We do not discriminate on the basis of race, religion, color, gender expression or identity, sexual orientation, national origin, citizenship, age, marital status, veteran status, disability status, or any other characteristic protected by law. Vercel encourages everyone to apply for our available positions, even if they don''t necessarily check every box on the job description.
 To apply:
-https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response [1]',NULL,'','','','','new','2026-11-30T07:02:24Z','2026-11-30T07:02:24Z','',0);
+https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response [1]',NULL,'','','','','new','2026-11-30T07:02:24Z','2026-12-07T07:01:50Z','',0);
 INSERT INTO "jobs" VALUES(821,'d0f5737f4e662c5d3c35d22e466b2bd9754fb9d5','Senior Software Engineer','Talkspace','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer','wwr','Headquarters: New York, NY (Remote) At Talkspace, we are committed to fostering a diverse, equitable, inclusive, and belonging-centered workplace where everyone can thrive while making a difference in mental health. Want to help over two million people receive quality mental healthcare? Come join our mission of getting therapy in the hands of everyone! We are looking for an experienced Senior Software Engineer to join our team. This individual will play a key role in designing, building, and scaling the core applications and services that power our platform. The ideal candidate is a hands-on f','Headquarters:
 New York, NY (Remote)
 At Talkspace, we are committed to fostering a diverse, equitable, inclusive, and belonging-centered workplace where everyone can thrive while making a difference in mental health. Want to help over two million people receive quality mental healthcare? Come join our mission of getting therapy in the hands of everyone!
@@ -7279,7 +7280,7 @@ Inclusion signifies the practice of granting equal access to opportunities and r
 Belonging
 Belonging reflects the affinity and positive relationships that develop among employees from diverse backgrounds when businesses actively promote diversity, equity, and inclusion in the workplace.
 To apply:
-https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer [0]',NULL,'','','','','new','2026-11-30T07:02:24Z','2026-11-30T07:02:24Z','',0);
+https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer [0]',NULL,'','','','','new','2026-11-30T07:02:24Z','2026-12-07T07:01:50Z','',0);
 INSERT INTO "jobs" VALUES(822,'35bac644edfbc4d3d09c8ccb53b8e67b8aa8428d','Principal Software Engineer','Ping Identity','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/ping-identity-principal-software-engineer','wwr','Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it''s not just something we provide our customers. It''s something that inspires our company. People don''t come here to join a culture that''s built on digital freedom. They come to cultivate it. Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear. While protecting digital identities is at the core of our ','Headquarters:
 USA - Remote
 About Ping Identity:
@@ -7371,7 +7372,7 @@ We want you to feel set up for success, so if you are in need of reasonable acco
 Please see our Applicant and Candidate Privacy Policy for details regarding Discord’s collection and usage of personal information relating to the application and recruitment process by clicking
 HERE. [0]
 To apply:
-https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform [1]',NULL,'','','','','new','2026-11-30T07:02:24Z','2026-11-30T07:02:24Z','',0);
+https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform [1]',NULL,'','','','','new','2026-11-30T07:02:24Z','2026-12-07T07:01:50Z','',0);
 INSERT INTO "jobs" VALUES(824,'8eb079e97c3afa16f2138b02099f127947ae59e2','Infrastructure Software Engineer, Orchestration','Dropbox','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration','wwr','Headquarters: Remote - Poland Role Description As an Infrastructure Software Engineer on Dropbox’s Orchestration team, you’ll build and operate the platforms that help engineering teams run services reliably, efficiently, and at scale. The team provides internal cloud capabilities for compute, storage, deployment, orchestration, and multi-tenancy across on-premises and public-cloud environments. You’ll contribute to systems such as Kubernetes, OpenSearch, Rook/Ceph, and deployment automation, with opportunities to deepen your expertise in distributed systems, storage, observability, automation','Headquarters:
 Remote - Poland
 Role Description
@@ -7452,7 +7453,2125 @@ Poland Pay Range
 —
 368 000 zł PLN
 To apply:
-https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration [3]',NULL,'','','','','new','2026-11-30T07:02:24Z','2026-11-30T07:02:24Z','',0);
+https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration [3]',NULL,'','','','','new','2026-11-30T07:02:24Z','2026-12-07T07:01:50Z','',0);
+INSERT INTO "jobs" VALUES(825,'ec5eccfca6d6388aef87b78a9bbc4f40132e69ba','Junior Financial Clerk','','Midrand, North Johannesburg','https://www.adzuna.co.za/land/ad/5992871009?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=CCA04CAFFF2573B2AEBC5EED8254CA875EC3CB4A','adzuna','A well-established organisation based in Kyalami is seeking a proactive Junior Financial Clerk to join its finance team. This opportunity is ideal for a junior finance professional who enjoys working with numbers, maintaining accurate records, and supporting the day-to-day operations of a busy finance department. The successful candidate will gain exposure to both the Accounts Payable and Accounts Receivable functions, assisting with invoice processing, reconciliations, account maintenance, and…','',NULL,'','','','no_company','filtered','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','',0);
+INSERT INTO "jobs" VALUES(826,'f265da3607ce8122354043d2aad6a9fe4b7f70b0','Business Unit Manager OpenText, SUSE, Rocket','','Midrand, North Johannesburg','https://www.adzuna.co.za/details/5992870918?utm_medium=api&utm_source=947c6c7e','adzuna','BUSINESS UNIT MANAGER OPENTEXT, SUSE & ROCKET SOFTWARE Industry: IT Distribution | Enterprise Software | Infrastructure Solutions Remuneration: R95,000 per month, including uncapped commission POSITION OVERVIEW We are seeking an experienced, commercially driven Business Unit Manager to lead and grow a strategic enterprise software portfolio comprising OpenText, SUSE and Rocket Software . The successful candidate will take full ownership of the business units commercial performance, vendor relat…','',NULL,'','','','no_company','new','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','ZAR 80,000 a year',80000);
+INSERT INTO "jobs" VALUES(827,'660f9ec290e8e42909863d2e9c6fbfe9a7dd25e7','Senior Software Engineer – Architecture & Security','','Johannesburg, Gauteng','https://www.adzuna.co.za/details/5992870917?utm_medium=api&utm_source=947c6c7e','adzuna','Location: Johannesburg, South Africa | Hybrid 3 Days in Office per Week Employment Type: Full-Time | Permanent Industry: Financial Technology | SaaS | Financial Services Software Experience: Minimum 8 Years WatersEdge Solutions is partnering with an established financial technology business to find an experienced Senior Software Engineer Architecture & Security who can take ownership of important architectural decisions while strengthening application security across multiple engineering teams.…','',NULL,'','','','no_company','new','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','',0);
+INSERT INTO "jobs" VALUES(828,'e5ee9c0ada4a07e5f7a847926c6b3e772feaa5aa','Chief Risk Officer','','Bryanston, North Johannesburg','https://www.adzuna.co.za/details/5992870841?utm_medium=api&utm_source=947c6c7e','adzuna','The Social Housing Regulatory Authority (SHRA) was established in August 2010 by the Minister of Human Settlements in terms of the Social Housing Act, No. 16 of 2008. The SHRA is a Schedule 3A public entity in terms of the Public Finance Management Act, No. 1 of 1999 (PFMA). It regulates the social housing sector, accredits Social Housing Institutions (SHIs) and other delivery agents, and invests the Consolidated Capital Grant (CCG) in social housing projects that provide affordable rental hous…','',NULL,'','','','no_company','new','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','',0);
+INSERT INTO "jobs" VALUES(829,'f1ee54fe42e1e6b6caa6742771dddc8433d7c0c0','Quality Assurance Tester','','Johannesburg, Gauteng','https://www.adzuna.co.za/details/5992870811?utm_medium=api&utm_source=947c6c7e','adzuna','Join a dynamic team at the forefront of digital innovation, where collaboration and quality are central to delivering cutting-edge AI and automation solutions. Our client, a leading player in the IT and software industries, is seeking a dedicated Junior Quality Assurance Tester to ensure the reliability and excellence of their AI, automation, and digital platforms. Are you passionate about shaping the future of intelligent solutions through meticulous testing and quality engineering? Duties: De…','',NULL,'','','','no_company','new','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','ZAR 3,000 a year',3000);
+INSERT INTO "jobs" VALUES(830,'2e253e406e8adfde4a7d49e4b0d07830039cbe42','Marketing And Ecommerce Coordinator | Apparel Retailer','','Johannesburg, Gauteng','https://www.adzuna.co.za/details/5992870738?utm_medium=api&utm_source=947c6c7e','adzuna','Leading South African footwear and apparel retailer has an exciting MARKETING and ECOMMERCE COORDINATOR position available in Houghton Estate, Joburg. We are looking for a dynamic and commercially focused Marketing & E-Commerce Coordinator with experience supporting digital marketing, e-commerce operations, content creation and customer engagement within a fast-paced retail environment. Skilled in coordinating online campaigns, maintaining website and product content, supporting social media an…','',NULL,'','','','no_company','new','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','',0);
+INSERT INTO "jobs" VALUES(831,'11571775f3a82f47c2b1a6337d13702c7cf717f0','General Managers | Jhb | Restaurant Group','','Johannesburg, Gauteng','https://www.adzuna.co.za/details/5992870772?utm_medium=api&utm_source=947c6c7e','adzuna','General Managers | JHB | Restaurant Group A dynamic and expanding hospitality group is seeking exceptional GENERAL MANAGERS to join the team of an expanding restaurant group in Johannesburg. With a diverse portfolio including Greek, Italian, and Steakhouse concepts, the group is looking for hospitality professionals who bring the wow factor ; thrive in high-volume premium environments, and are ready for an immediate start. This is not a role for ordinary managers. We are searching for leaders w…','',NULL,'','','','no_company','new','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','',0);
+INSERT INTO "jobs" VALUES(832,'36393ce5d8c32c2cc11787df53cb911fd95ac574','Marketing Manager | Footwear Brand','','Johannesburg, Gauteng','https://www.adzuna.co.za/details/5992870766?utm_medium=api&utm_source=947c6c7e','adzuna','Leading South African retail fashion brand is seeking a young, energetic and creative MARKETING MANAGER to assist in taking the prestigious brand to new heights with innovative ideas and strategies. The successful Marketing Manager will be based at HQ in Houghton Estate, and be required to travel, work weekends and overtime as expected of them as they will join a high pressured and dynamic environment. The person must be an independent and a creative thinker, incredibly proactive and organised.…','',NULL,'','','','no_company','new','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','',0);
+INSERT INTO "jobs" VALUES(833,'579f1993ceaf032ae36f9d2d79d9704b973c610e','Head of Digital','','Johannesburg, Gauteng','https://www.adzuna.co.za/details/5992870683?utm_medium=api&utm_source=947c6c7e','adzuna','ROLE OVERVIEW Job Title Head of Digital Location Johannesburg, Gauteng Job Type Full-Time, Permanent Reports To Chief Operating Officer Direct Reports Digital team (e-commerce, platform delivery, data and analytics) ROLE PURPOSE Van Schaik Bookstores seeks a visionary, technically grounded and commercially driven Head of Digital to lead the Groups digital strategy. The role is responsible for architecting and executing the digital agenda across e-commerce, platform development, data and analyti…','',NULL,'','','','no_company','new','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','',0);
+INSERT INTO "jobs" VALUES(834,'51636f60a5af7b43a3cd07221ef92f95e59a6106','Executive Chef','','Johannesburg, Gauteng','https://www.adzuna.co.za/details/5992870627?utm_medium=api&utm_source=947c6c7e','adzuna','New opportunity for a creative & commercially astute culinary leader with a strong hotel background, a passion for exceptional food experiences, & the ability to inspire teams, drive innovation & deliver consistently high standards across multiple outlets! Key Responsibilities: Oversee all culinary operations across the hotel, including restaurants, banqueting, room service and other food outlets. Drive the overall food & beverage strategy & direction - Developing innovative menus that reflect …','',NULL,'','','','no_company','new','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','',0);
+INSERT INTO "jobs" VALUES(835,'7efbdccc774958ec69eb7bae95cccaa0af245ce0','New Business Development Manager','','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992868242?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=D70E1A8BCED951C1DBF04055C5970B99DAAE6F41','adzuna','Our client is looking for a results-driven Business Development Manager to join their team. This opportunity is ideal for an experienced sales professional with a strong background in the logistics and courier industries, who thrives on acquiring new business and building a sustainable client portfolio. This is a hands-on, commercially driven role for someone who is comfortable getting out into the market, identifying potential clients, initiating conversations and converting prospects into pro…','',NULL,'','','','no_company','new','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','',0);
+INSERT INTO "jobs" VALUES(836,'b314bcedc25cf97c42e6cc6fd306264e094d1b3c','Technical Sales Specialist - Automation','','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992868241?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=E2B53BE1CE9B49B8BB9283D6ECFE8A6C621D6283','adzuna','Job & Company Description Join an established global provider of process instrumentation and industrial automation solutions. As the Technical Sales Engineer, you will develop new business and manage customer relationships across the chemical, petrochemical, refining and process-manufacturing sectors. You will engage with process engineers, maintenance teams, plant managers and procurement stakeholders to understand operating requirements and recommend suitable measurement and automation soluti…','',NULL,'','','','no_company','filtered','2026-12-07T07:01:33Z','2026-12-07T07:01:33Z','',0);
+INSERT INTO "jobs" VALUES(837,'5b0654db795706169ce35fa773f28f2f7c856a1d','Outbound Sales Development Representative (BBS754)','Hire Overseas','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992735490?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=68564B70A5C29B36E387F2CA95A38E954DCEA159','adzuna','Outbound Sales Development Representative (BBS754) Location: South Africa, Johannesburg, Gauteng, South Africa, Cape Town City Centre, Western Cape, South Africa, Pretoria, Gauteng, South Africa, Durban, KwaZulu‑Natal, South Africa, Sandton, Gauteng, South Africa Department: Hire Overseas, Brains and Brands Workplace: remote Description We''re looking for an Outbound Sales Development Representative to drive outbound pipeline for a fast‑moving B2B sales intelligence platform. You will prospect i…','',NULL,'','','','','filtered','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(838,'f67af92558bf7a48ba1dae51b7a9a018aa3a42ad','Sales Development Representative (EGM801)','Hire Overseas','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992735441?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=A88532D0E9BB7EAB7BC65C2CB649768691C738FD','adzuna','Sales Development Representative (EGM801) Location: Johannesburg, Gauteng, South Africa, Cape Town, Western Cape, South Africa, Pretoria, Gauteng, South Africa, Durban, KwaZulu-Natal, South Africa, Stellenbosch, Western Cape, South Africa, Gqeberha Central, Eastern Cape, South Africa Department: Hire Overseas, EG Workplace: remote Employment Type: full Description We''re looking for a Sales Development Representative to own high-volume outbound prospecting and follow-up for a fast-growing compan…','',NULL,'','','','','filtered','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(839,'c63ae0fcaca20ece7ce337690c686e25e0af4e94','Payments Business Director, Africa','Binance','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992733773?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=CD67408E4EC6AD39C5095F96AC3D1652F8034736','adzuna','Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300 million people in 100 countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedo…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(840,'18220abb594dbebd38b4886344b88a1dde0dcd3a','Senior Manager Strategic Positioning','Absa Bank Limited','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992732154?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=2B42DAA14F88FC960941D6975E9EC22967ACF391','adzuna','Empowering Africa’s tomorrow, together…one story at a time. With over 100 years of rich history and strongly positioned as a local bank with regional and international expertise, a career with our family offers the opportunity to be part of this exciting growth journey, to reset our future and shape our destiny as a proudly African group. Belonging at Absa Absa is committed to creating an inclusive workplace where everyone can thrive. We are an equal opportunity employer and welcome application…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(841,'9418e5ffa178964302fc0fa476c48de9d6494006','Academic Manager','Education First','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992729241?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=C048F3B30AB64875BF088AA53EC8D78204BB4444','adzuna','Role: Academic Manager Reports to: Center Manager Location: Johannesburg Employment Type: Full-time, in-office The Academic Manager is responsible for driving academic excellence, teacher performance, and student outcomes within the center. This role oversees teacher quality assurance, performance management, onboarding, and training and development to ensure teachers are equipped to deliver exceptional learning experiences. Responsibilities: Academic Quality & Performance Management Oversee th…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(842,'367b1ae912fbc4d25ad39036a66d3a487932e078','Sports Centre Administrator','Placements24','Randburg, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727703?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=130DA54FAAF2E16A76D02CFC19345D7355D528A9','adzuna','About the Role Our client requires a detail-oriented Sports Centre Administrator to support the efficient operation of their facilities in Randburg . This role is vital for managing bookings, handling inquiries, and ensuring the smooth running of daily administrative tasks. You will be the first point of contact for members and visitors, providing excellent customer service. This position is perfect for an organized individual with strong communication skills and a passion for sports environmen…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(843,'7018fbd77e90bd64a0e391779f0b688b383b8c9e','Junior Architect','Placements24','Soweto, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727699?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=FD397BE6C9E9E0FA97EB1D76241AE173C8E846EA','adzuna','About the Role Our client is looking for a motivated Junior Architect to join their fully remote team, contributing to projects across the region from Soweto . You will assist in design development, preparing documentation, and supporting senior architectural staff. This role is an excellent stepping stone for an emerging architect eager to grow their career. Key Responsibilities Assist in creating design concepts and developing architectural plans. Prepare detailed drawings, specifications, an…','',NULL,'','','','','filtered','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(844,'2843dca1e8977d37b0b10be1ee4646ebbdc8f0e3','Remote Catering Support Specialist','Placements24','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727669?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=E0C25EF41359754AFE8482D1CEE795D8099852E6','adzuna','Our client is looking for a detail-oriented Remote Catering Support Specialist to provide essential administrative and logistical support to their catering operations team. You will manage client inquiries, process orders, coordinate with suppliers, and assist with event planning documentation, all from a remote location. This role requires excellent organizational skills and the ability to manage multiple tasks efficiently. It’s a key position supporting the smooth running of our catering serv…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(845,'49982715596ca3b1be0f1fd277bb076394719f46','Childcare Supervisor','Placements24','Randburg, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727675?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=731BC99A5B42AF9EE5B16D6193A985F4FB787C5E','adzuna','About the Role Our client is seeking a dynamic Childcare Supervisor to oversee operations and lead a team at their facility in Randburg . You will ensure the highest standards of care, safety, and educational programming are maintained. This leadership role requires strong organizational skills and a passion for early childhood education. You will be pivotal in fostering a positive and productive environment for both staff and children. Key Responsibilities Manage daily operations of the childc…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(846,'308f308e39adb2d99e9b16396d9e2381e8d731c0','Remote Quality Control Inspector','Placements24','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727676?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=15B4C73846A60E17A58EEBD8A05CD3944BE84CD9','adzuna','About the Role Our client is looking for a meticulous Remote Quality Control Inspector to join their team, supporting operations in Tembisa . You will be responsible for inspecting and analyzing product samples from a distance, ensuring they meet stringent quality specifications. This is an excellent opportunity for an organized individual to contribute to product excellence without being on-site. The ideal candidate is detail-oriented and proficient with remote monitoring tools. Key Responsibi…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(847,'9214340aa9416d56e45c4efc618a451150a8a50b','Sales Executive - Hospitality Services','Placements24','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727663?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=9974999CABE6E9C4951C8F9EE72D3499135A62B8','adzuna','About the Role Our client, a leading provider of innovative hospitality services and technology solutions, is looking for a motivated Sales Executive to join their dynamic team, serving the Queenstown, Eastern Cape region and beyond. This role is primarily remote, offering flexibility while requiring active engagement with clients in the hospitality sector, including hotels, restaurants, and event venues. You will be responsible for identifying new business opportunities, building strong relati…','',NULL,'','','','','filtered','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(848,'831147ef0b0239a1ea077b0610c240e7d06554a7','PR and Media Coordinator','Placements24','Soweto, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727697?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=D7893A8A075A6120C39E1AB20EEC043B8B7FF409','adzuna','About the Role Our client is seeking an organized and proactive PR and Media Coordinator to join their fully remote team, supporting their operations in the Soweto area. This role is essential for managing media inquiries, coordinating press events, and supporting overall public relations initiatives. You will be a key point of contact for media relations, ensuring smooth communication flows in a remote-first setting. Key Responsibilities Respond to media inquiries and facilitate interview requ…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(849,'dacd7e6a7d35e56b1ec4838b32627da156e82289','Outbound Sales & Commercial Representative','BruntWork','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727598?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=DAA769B8437AF9286FE41615583F32C7C9CBC3FF','adzuna','Our client is seeking an articulate, driven Outbound Sales & Commercial Representative to spearhead outbound calling and commercial outreach. Operating in a fast-paced AI startup environment, you will be the primary voice connecting prospective users and commercial partners with an AI Secretary built on WhatsApp. Because phone communication is the core of this role, exceptional spoken English and persuasive conversational skills are essential. Schedule 40 work hours per week, aligned with GMT /…','',NULL,'','','','','filtered','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(850,'9382a229600002b7f2caffb2e4e40674b16f96a8','Remote IT Support Specialist | Flexible Hours','Placements24','Soweto, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727572?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=899CD69BB0AEC0ECE3F5C88B9D4756A67EB73AFE','adzuna','Placements24 is hiring a dedicated Remote Technical Support Technician to assist customers from anywhere. You will provide first-line support by phone, email and chat, diagnose hardware, software and network problems, and guide users through clear, step-by-step solutions. The role also involves documenting customer interactions and escalating unresolved issues. The position is fully remote with flexible hours, health insurance, potential bonuses, and professional development opportunities. J-18…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(851,'3c176c0c99861115901a31030a7d9f477cc99a7b','Rocket Software D3 & Pick Specialist','The League of Companies Group','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727551?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=00AC671BC8D505D2D88B871A42CB7AE2EEAE583C','adzuna','We''re Hiring: Rocket Software D3 & Pick Specialist The League of Companies is seeking an experienced Rocket Software D3 & Pick Specialist to support the ongoing maintenance, enhancement and administration of a critical business application environment for one of our member organisations. This opportunity offers the chance to work within an established production environment while helping build long-term in-house capability through knowledge transfer and system handover. This role is initially o…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(852,'2a465ab7fc0bf6a1bd7b9ab8a030b603adbdc9f4','Graduate Sales Associate | Training & Uncapped Commission','Placements24','Randburg, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727570?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=5E9C19AB0D94E50E5A56FE90708B96E00D8E156C','adzuna','Placements24 is advertising a Graduate Sales Representative opportunity with its client in Randburg. The role is suited to an energetic, results-driven graduate seeking to build a sales career, develop customer engagement and negotiation skills, represent quality products and work toward ambitious targets. You will find new opportunities, build client relationships, demonstrate products, negotiate agreements and meet monthly and quarterly quotas. J-18808-Ljbffr','',NULL,'','','','','filtered','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(853,'fac854956db1547c6b5fbe27bdc4408f5a6c0bc6','Digital Marketing Coordinator','Placements24','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727478?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=F8C47B872CA418197BBCE1D3CB7CB99CD8146CE6','adzuna','About the Role Our client, a growing tourism and hospitality group operating in the scenic Upington, Northern Cape region, is looking for an enthusiastic and detail-oriented Digital Marketing Coordinator. This role is ideal for an early-career professional eager to gain hands-on experience across various digital marketing channels. You will support the Marketing Manager in executing digital marketing campaigns, managing social media content, updating website information, and assisting with emai…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(854,'f596ffd244510283700c32226eb80b57a6a977f2','Video Storytelling & AI Content Specialist','Crossing Hurdles','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727491?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=04094726B2064543F5BF1184524A00540ABE5CE2','adzuna','Crossing Hurdles is seeking a video editor to turn raw footage into polished content for projects supporting AI model development. The role involves understanding project requirements through written and verbal collaboration, responding effectively to feedback, and refining edits to meet project objectives. You will enhance videos with visual effects, motion graphics, and sound design; manage media assets within established workflows; and prepare deliverables for different distribution channels…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(855,'924c70a02dcc6ba304d3d4cf08281967bcc06494','Store Development Administrator(External Applications Only)','Cashbuild','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727484?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=065C29E88572A29969656BE37B83ABA8817B07DD','adzuna','Store Development Administrator(External Applications Only) Job Openings Store Development Administrator(External Applications Only) About the job Store Development Administrator(External Applications Only) Job Description: The Store Development Administrator supports the Store Development Department by ensuring there is an effective administration function with the Store Development Department which adheres to all related company policies and procedures Requirement: Competencies required Abili…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(856,'f3dc6a42473b4a09f3023bc88d6d1a243d9d5226','Business Development Manager - New Client Acquisition - SA','Optimal Maintenance Limited','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727481?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=7211117953886238C5F8DF30D7C2AC5089BB87DF','adzuna','JOB ROLE: Business Development Manager – New Client Acquisition LOCATION: Remote HOURS: Monday - Friday 8am-5pm (UK hours) SALARY: 20,000 ZAR per month  Bonus based on performance About the role Optimal delivers property maintenance and refurbishment services. We’re looking for a proactive, commercially driven salesperson whose sole focus is winning new business clients. Your job is to identify suitable businesses, reach decision-makers, understand their property requirements and demonstrate wh…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(857,'26325cf91f3817a29942acea41b46f5971a23491','Site Administrator','Fidelity Services Group','Roodepoort, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727516?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=9E5C14EA1E31F058AD2CCEEAE5D219D10BD8EF00','adzuna','A vacancy exists for a Administrator in Midrand reporting to the Site Manager. The main purpose of the position is to provide co-ordination, administrative and secretarial support to the team. Minimum Requirements Grade 12. Administrative/Secretarial Post School Qualification. At least 3-5 Years’ experience as an Administrator reporting to Senior Management. Ability to work extended hours as and when required. Clear criminal record and no pending cases. Above average verbal and written communic…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(858,'ee0b642c1492ab85e3f8ec9cb92353eafa8d5b8c','Remote B2B Sales Development Representative','Blacksmith Agency LLC','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727429?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=91DD594F1B7936B438F2D03A6AC53FB3A5D254EB','adzuna','Blacksmith Agency is hiring Sales Development Representatives across South Africa to open doors, drive pipeline and create the first impression for potential clients. In this remote role, you will own the top of the funnel by researching and sourcing ideal accounts, identifying decision makers, building accurate contact lists and booking qualified discovery calls for Account Executives. Two years of similar SDR or BDR experience is sought; B2B sales, agency or SaaS background is valued. J-18808…','',NULL,'','','','','filtered','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(859,'4c7516acb3bcb5e3bdd8e357ca86c4a5b98c725b','Produce English (South Africa) Human-Verified Transcripts and Annotations','Lifted','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727447?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=B504CACC209892B041C1EA357B8FF4B2968515E0','adzuna','Produce English (South Africa) Human-Verified Transcripts and Annotations Contract Our enterprise client, a leading provider of high-quality, diverse datasets for AI model development is looking for native English (South Africa) speakers to produce human-verified transcripts and annotations for real, unscripted conversational audio (customer calls and media captions) in their own native language. Check each segment''s times, type and speaker. Transcribe exactly what each speaker says, including …','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(860,'d4ae35a4a68e70254060915814de1c7b09ad16de','Remote Technical Support Technician','Placements24','Soweto, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727449?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=8BAB292FE3773E7CF5BD2F69878E574739BE6017','adzuna','About the Role Our client is hiring a dedicated Remote Technical Support Technician to provide essential assistance to customers from anywhere. You will troubleshoot and resolve a wide range of technical issues, ensuring high levels of customer satisfaction. This role is perfect for someone who is adept at diagnosing problems over the phone or online and can communicate complex solutions clearly. You will be a key player in maintaining our client''s reputation for excellent support. Key Responsi…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(861,'8476c72cf136980e15539e49c364459cb4388c94','Warehouse Operations & Team Leadership Supervisor','Boardroom Appointments','Roodepoort, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727437?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=8CD30A4873BA880AB6119C790DB2114969D99752','adzuna','Boardroom Appointments is seeking an experienced Warehouse Team Leader in Roodepoort, Gauteng, to lead a designated warehouse section and support daily operations. The role coordinates workloads, develops staff, and helps the team achieve operational and customer targets in a fast-paced environment. You will maintain inventory accuracy, oversee systems and equipment, prepare performance reports, and uphold safety and security standards. J-18808-Ljbffr','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(862,'e830566e3441935ed11c316860d7b756e91689f1','Remote Social Media Content Strategist','Placements24','Soweto, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727314?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=AC9A0E5A3F66A02465C4C571D062DFD679326EE9','adzuna','Placements24 is advertising a remote Social Media Content Planner role for a client’s e-commerce business. The successful candidate will develop and manage the content calendar, coordinate images, videos and text across social media channels, and ensure that every post aligns with brand messaging and marketing goals. The role involves working with designers, copywriters and marketing teams, then monitoring performance and adjusting plans using analytics. J-18808-Ljbffr','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(863,'dfd450c6a40204e60a5c6ee6f6515e622c4d9216','180 Recruitment Resourcer – Candidate Sourcing & Screening','Talent Shore','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727372?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=DB81C771C9BB82605A2CC45760C4E2BEC453BDCC','adzuna','180 Recruitment Resourcer - Candidate Sourcing & Screening Western Cape, South Africa | Posted on 03/12/2026 Location: Offshore Reporting to: Recruitment Manager / Team Manager Job Purpose To provide dedicated candidate-sourcing and screening support to the Council Contracts Recruitment Team. The role focuses on identifying suitable candidates, conducting initial screening and building talent pipelines for consultants to progress. It is a 180-degree role focused on candidate generation rather t…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(864,'b66604491ef3425af2a023bd7ebc18dcc0e1a3ab','Cloud Tech Consulting Intern','Company : Oracle','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727342?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=7F5BC75153E4A51D6F3C4029214146B3A9380299','adzuna','Oracle Consulting is offering a 12-month internship program in Johannesburg, South Africa, starting 1 April 2025. As a Consulting Tech Intern, you will support Oracle Cloud technology projects for internal and external clients, collaborate with senior consultants, and develop expertise across Oracle Cloud Technology Domains while documenting business processes and preparing technical documentation. You will work with cross-functional teams, assist in troubleshooting, and contribute to cloud J-1…','',NULL,'','','','','filtered','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(865,'ea29531c1b9a2932522532d78c3451cb0430e018','Remote Emerging Architect | Design & Sustainability','Placements24','Soweto, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727228?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=CDE7D1B224E317C939E54BC464C3DB1054DC8700','adzuna','Placements24’s client is seeking a motivated Junior Architect to join a fully remote team and contribute to projects across the Soweto region. The role supports design development, documentation and senior architectural staff, offering an opportunity for an emerging architect to build experience and grow professionally. Responsibilities include developing design concepts and plans, preparing drawings and specifications, assisting with coordination and site analysis, and applying building codes.…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(866,'d9fbecc77224a0d01294eb46050bd8011bf9eb6f','Remote Administrative Assistant','Placements24','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727217?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=518A9F941D5009E2217B9319ABE06798A92F6CF9','adzuna','About the Role Our client is looking for a dedicated Remote Administrative Assistant to support their operations, ideally based within commuting distance of Richards Bay, but the role is fully remote. You will manage a variety of administrative and clerical tasks, ensuring efficiency and organization from a remote setting. This position requires strong self-discipline and excellent digital communication skills. It''s a great opportunity to work flexibly while contributing significantly. Key Resp…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(867,'caf5422b865e661fb843702b83cdc4fb64879686','Technical Drawing Teacher','Placements24','Soweto, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727180?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=CB90A02C8F6096044EAD8259965B7BE03670832B','adzuna','Our client is seeking a skilled Technical Drawing Teacher to guide students in understanding engineering and design principles in Soweto . You will teach drafting techniques, CAD software, and the interpretation of technical documents. This role is essential for preparing students for careers in technical fields. Join a dedicated faculty focused on practical skill development and career readiness. Key Responsibilities Instruct students in technical drawing principles and practices. Teach the us…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(868,'97072503a85c406899a1a54ff4e21a1fa0f8a6c5','Events Planner','Placements24','Randburg, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727213?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=749D8ED861E3639CBE9DB766B8A3DEC5C8725FF8','adzuna','About the Role Our client is looking for an organized and creative Events Planner to manage various charity events in the Vereeniging area. You will be responsible for the end-to-end planning and execution of successful fundraising and awareness events. This hybrid role requires a detail-oriented individual who can manage logistics both remotely and on-site. Your expertise will ensure seamless and impactful event experiences for attendees and participants. Key Responsibilities Plan, budget, and…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(869,'21642ed00118698a2a8dd2580bb05471558a9656','Remote Sales Development Representative — South Africa','Blacksmith Agency LLC','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727280?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=CEB9E03B14BF38A53901F0FDBBBE36CDE33497B2','adzuna','Blacksmith Agency is hiring full-time Sales Development Representatives across South Africa to open doors and build pipeline. The Business Development Consultant owns the top of the funnel by researching accounts, identifying qualified decision makers, and creating strong first impressions with prospective clients. The role focuses on thoughtful, personalized outreach through email, LinkedIn, and phone, with the goal of booking discovery calls for Account Executives. J-18808-Ljbffr','',NULL,'','','','','filtered','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(870,'9e564b5e3ff6f97cd66eb61f5b69851a9ed4b9a1','Job: Graduate Finance Analyst','Company : Skill Farm','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727261?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=E45100509578D2B718D5B7EFD53E6CDE6845536A','adzuna','Location: Johannesburg, Gauteng, South Africa Date: 30-4-2024 our operations management duties include developing call down proposals, managing templates, liaising with consortium and firm teams, program compliance, facilitating team onboarding, supporting consortium administration, preparation of documents and briefing for the client and document and file management. You may also be responsible for presenting results to internal stakeholders including leadership and implementing recommendation…','',NULL,'','','','','filtered','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(871,'0704476657ecefaae96aa35622cb63cd9350693e','Creative Dance Coach – Flexible Part-Time','Placements24','Soweto, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727085?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=E52638A22C3E952C5EFA73E9B257D61C33957994','adzuna','Placements24 is advertising on behalf of a client seeking a passionate and energetic Dance Instructor for a studio in Soweto. The instructor will lead engaging classes for students of different ages and skill levels, introduce varied dance styles, and help learners develop their technique. The role includes creating lesson plans and choreography, supporting student performances and recitals, and building a safe, positive learning environment. J-18808-Ljbffr','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(872,'a0738867b529744e33ac7dce7b8b168e678c695b','Community Impact & Development Lead','Placements24','Soweto, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727162?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=D1CB3F79D2D7483A60225452339A5EAC0AF08CCF','adzuna','Placements24 is recruiting a proactive Community Development Facilitator to work with residents in Soweto. Responsibilities include facilitating meetings and participatory planning, identifying local strengths and opportunities, supporting community-led initiatives, and building capacity to manage resources. Applicants need a relevant diploma or degree, proven engagement and facilitation experience, and strong communication and conflict resolution skills. J-18808-Ljbffr','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(873,'73d01feec9a07c22fe9a58b557e38a319165a3f0','Marketing & Digital Projects Coordinator – Figma & AI Tools','BruntWork','Johannesburg, Gauteng','https://www.adzuna.co.za/land/ad/5992727032?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=7FF399FDE2C8E52910A494FBDED1435CFD3EB6BE','adzuna','Ready to take your digital marketing career further and build skills that will keep you ahead in an evolving industry? Join us as a Marketing & Digital Projects Coordinator - Figma & AI Tools , where you''ll have the opportunity to expand beyond traditional marketing coordination and gain hands-on experience in website management, digital strategy, creative development, AI-powered automation, and campaign execution. You''ll take ownership of diverse projects, explore emerging technologies, turn c…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(874,'71615d89c9f0b5e835d604fc5ea944630a44508c','Brand Marketing Coordinator - E-commerce','Placements24','Randburg, West Johannesburg','https://www.adzuna.co.za/land/ad/5992727020?se=kPDMBgzy8RGIcuhQ5mYYug&utm_medium=api&utm_source=947c6c7e&v=A7AF221C8C1ABDFA105FC46EC8D3A238F2894C7A','adzuna','About the Role Our client is searching for a detail-oriented Brand Marketing Coordinator to support their e-commerce brand initiatives in Randburg . You will play a key role in executing marketing campaigns, managing brand consistency across digital channels, and analyzing campaign effectiveness. This role is ideal for someone looking to grow their career in brand management within the e-commerce space. Key Responsibilities Assist in developing and executing brand marketing strategies for onlin…','',NULL,'','','','','new','2026-12-07T07:01:34Z','2026-12-07T07:01:34Z','',0);
+INSERT INTO "jobs" VALUES(875,'13c106c9894d0234a9fc860f5b758ef663d91441','Senior C# Contractor, Product Development','Valsoft Corporation','Remote','https://himalayas.app/companies/valsoft-corporation/jobs/senior-c-contractor-product-development?utm_source=api','himalayas','About Idhammar Idhammar builds maintenance and asset management software for UK industry. Its MMS platform runs planned and reactive maintenance, asset registers, inventory, condition tracking and reporting, and its Connect mobile app puts work orders, checks and asset history in the hands of engineers on the shop floor. Customers range from food and drink manufacturers to emergency services. Idhammar is part of the Manos Group within Valsoft, a Canadian group that acquires and grows vertical-market software companies. Idhammar has a full product roadmap for 2027, with new features for its exi','About Idhammar
+Idhammar builds maintenance and asset management software for UK industry. Its MMS platform runs planned and reactive maintenance, asset registers, inventory, condition tracking and reporting, and its Connect mobile app puts work orders, checks and asset history in the hands of engineers on the shop floor. Customers range from food and drink manufacturers to emergency services. Idhammar is part of the Manos Group within Valsoft, a Canadian group that acquires and grows vertical-market software companies.
+Idhammar has a full product roadmap for 2027, with new features for its existing customers and AI capabilities built into its products.
+The role
+This is a three-month contract for a senior C# developer to add capacity to the Idhammar development team. You''ll take on pieces of product work from the roadmap, each with a clear specification, and deliver them end to end inside a mature codebase: built, tested, reviewed and documented so the team can maintain them after you go. You already build software with AI coding agents, and you know how to use them safely on code you didn''t write.
+W
+hat you''ll do
+Deliver roadmap features in MMS and in Idhammar''s ASP.NET Core API, working from specifications agreed with the team.
+Help build AI capabilities into the products, such as a Model Context Protocol (MCP) server that lets AI assistants work with MMS data within the user''s permissions.
+Use AI coding agents to read and explain the existing code before you change it, and to build, test and review each change.
+Write automated and regression tests for everything you add.
+Document the design and the changes so the team can carry them forward.
+What we''re looking for
+At least five years of professional C# development.
+Hands-on experience changing and integrating with existing .NET Framework applications: ASP.NET MVC, SQL Server, and older patterns such as Web Forms and jQuery.
+Experience with modern ASP.NET Core and Entity Framework Core.
+You already use Claude Code as your main way of building, testing and reviewing changes in an existing codebase, and you can explain how you check what it produces.
+Strong SQL Server skills: schema changes, queries and performance on live customer databases.
+The judgment to work safely in a large codebase you didn''t write, keeping changes small and well tested.
+Good written and verbal communication skills in English.
+Nice to have
+Experience building MCP servers or integrating LLM APIs into a product.
+.NET MAUI experience, for work that touches the Connect mobile app.
+Experience with maintenance management, asset tracking or inventory systems.
+Experience with GitLab merge requests and CI pipelines.
+How we work
+AI coding agents do most of the typing, and engineers do the thinking: understanding the existing code, breaking the work into tasks an agent can carry out, reviewing every change, and proving it works with tests before it ships. Changes go through merge requests in GitLab, with an automated AI code review alongside a human one.
+The Manos Group supplies a shared engineering standard for product AI and senior technical support, so you''ll have direct access to people who work this way every day.
+Why this contract
+You''ll ship real product work to real customers, with each piece specified up front and a clear finish line. You''ll work with a small team inside a group that takes agentic development seriously, and you may get to build AI capabilities that customers use every day.
+The essentials
+Location: Remote, working hours within two hours of UK time, so you overlap the team''s full working day.
+Contract: Three months, full time, paid at a day rate. The start date is in the first quarter of 2027 and will be agreed with the successful candidate.
+Language: Fluent English is required.
+Reports to: Head of Research and Development, Idhammar.
+How to apply
+Apply through Workable with your CV and your day rate. If you can, include one example of work you built with an AI coding agent in an existing codebase: what you changed, how you steered the agent, and how you proved the result. A repository, a write-up or a short screen recording all work.
+Shortlisted candidates do a short practical exercise in a sample C# project using Claude Code: make one integration change, add a regression test, and explain what you checked before accepting the generated code.
+#IdhammarSystems
+Originally posted on
+Himalayas [0]',NULL,'','','','','new','2026-12-07T07:01:35Z','2026-12-07T07:01:35Z','',0);
+INSERT INTO "jobs" VALUES(876,'468dff71b467dcd6e3b4d56795a95f085a9524ad','Always Hiring at REW Technology','REW Technology','Remote, Worldwide','https://himalayas.app/companies/rew-technology/jobs/always-hiring-at-rew-technology?utm_source=api','himalayas','At REW Technology [0] , we are constantly looking for talented professionals to join our global team of engineers, consultants, and specialists. As an outstaffing and consulting partner , we provide IT experts to innovative product companies and enterprise clients across the US and Europe. We believe in long-term partnerships, transparency, and supporting our people with clear processes, benefits, and growth opportunities. Who We’re Looking For We are always open to specialists across various roles, including but not limited to: Software Engineers (Front-End, Back-End, Full-Stack) QA Engineers','At
+REW Technology [0]
+, we are constantly looking for talented professionals to join our global team of engineers, consultants, and specialists. As an
+outstaffing and consulting partner
+, we provide IT experts to innovative product companies and enterprise clients across the US and Europe.
+We believe in long-term partnerships, transparency, and supporting our people with clear processes, benefits, and growth opportunities.
+Who We’re Looking For
+We are always open to specialists across various roles, including but not limited to:
+Software Engineers (Front-End, Back-End, Full-Stack)
+QA Engineers (Manual & Automation)
+DevOps & Cloud Specialists
+Data Engineers & Analysts
+Project Managers, Business Analysts, and other IT professionals
+If you are a skilled IT professional passionate about delivering value to international clients, we want to hear from you!
+What You’ll Do
+Collaborate with global teams on diverse projects in fintech, cloud, enterprise solutions, and more.
+Apply your expertise to solve complex technical challenges.
+Take part in professional growth initiatives, knowledge sharing, and internal technical interviews.
+What We Offer
+Transparent cooperation under a
+contractor model
+(sole proprietorship / FOP in Ukraine or equivalent in your country).
+Competitive compensation with monthly payouts.
+How to Apply
+Send us your CV and let us know about your expertise. Even if there isn’t a specific vacancy matching your skills today, we’ll keep your profile in our talent pool and reach out when the right project arises.
+👉
+Apply now and become part of the
+REW Technology [1]
+community.
+Originally posted on
+Himalayas [2]',NULL,'','','','','new','2026-12-07T07:01:37Z','2026-12-07T07:01:37Z','',0);
+INSERT INTO "jobs" VALUES(877,'43a90734d4762c6f96f053ac8d798233050b7a88','Data Engineer - AI Coding Expert','Mercor','Remote','https://himalayas.app/companies/mercor/jobs/data-engineer-ai-coding-expert-9145548129?utm_source=api','himalayas','About the job Mercor [0] connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D''Angelo , Larry Summers , and Jack Dorsey . Position: Data Engineer (Coding Agent Experience) Type: Contract Compensation: $80/hour Location: Remote Role Responsibilities Use frontier AI coding agents to complete and evaluate complex data engineering tasks. Review model-generated implementations involving ETL pipelines , data warehouses , analytics platforms , and distributed data systems . ','About the job
+Mercor [0]
+connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include
+Benchmark
+,
+General Catalyst
+,
+Peter Thiel
+,
+Adam D''Angelo
+,
+Larry Summers
+, and
+Jack Dorsey
+.
+Position:
+Data Engineer (Coding Agent Experience)
+Type:
+Contract
+Compensation:
+$80/hour
+Location:
+Remote
+Role Responsibilities
+Use frontier
+AI coding agents
+to complete and evaluate complex
+data engineering
+tasks.
+Review model-generated implementations involving
+ETL pipelines
+,
+data warehouses
+,
+analytics platforms
+, and
+distributed data systems
+.
+Identify bugs, edge cases, scalability issues, and failure modes in model outputs.
+Compare outputs from multiple frontier models and assess their strengths and weaknesses.
+Apply professional engineering judgment to realistic
+data engineering
+scenarios.
+Qualifications
+Must-Have
+2+ years
+of professional
+data engineering
+experience.
+Experience building
+ETL pipelines
+,
+data warehouses
+,
+analytics platforms
+, or
+distributed data systems
+.
+Regular use of
+AI coding agents
+such as Cursor, Claude Code, Codex, Windsurf, Gemini CLI, or similar tools.
+Ability to evaluate model-generated data infrastructure and pipeline implementations.
+Preferred
+Experience operating large-scale data platforms.
+Compensation & Legal
+$400 per accepted task
+.
+Compensation is tied to accepted work.
+Application Process (Takes 20–30 mins to complete)
+Upload resume
+AI interview based on your resume
+Submit form
+Resources & Support
+For details about the interview process and platform information, please check:
+For any help or support, reach out to:
+PS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.
+Originally posted on
+Himalayas [1]',NULL,'','','','','new','2026-12-07T07:01:38Z','2026-12-07T07:01:38Z','USD 80 an hour',2393600);
+INSERT INTO "jobs" VALUES(878,'022a2c6b16d0f722068defbcbc99a63e49beaec2','Sr Software Engineer, EPD Ads','Pinterest','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs','wwr','Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility [0] to do your ','Headquarters:
+San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US
+About Pinterest:
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the
+flexibility [0]
+to do your best work. Creating a career you love? It’s Possible.
+At Pinterest, AI isn''t just a feature, it''s a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.
+Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process
+here [1]
+.
+Within the EPD (Engineering, Product, and Design), Ads Engineering teams connects the dots between the aspirations of Pinners and the products offered by our partners. In this role, you will be responsible for developing and executing a vision for the evolution of the machine learning technology stack within Ads.
+We are looking for inquisitive, well-rounded senior Full-stack and backend engineers to join our Monetization Engineering teams. Working closely with product managers, designers, and other engineers, you’ll play an important role in enabling the newest technologies and experiences. You will build robust frameworks & features. You will empower both developers and Pinners alike. You’ll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that’s required in order for big bets and smart risks to pay off, you’ll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release.
+What you’ll do:
+Build out full-stack Pinner-facing features to power the future of inspiration on Pinterest
+Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale to support millions of users
+Partner with design, product, and backend teams to build end-to-end functionality
+Put on your Pinner hat to suggest new product ideas and features
+Employ automated testing to build features with a high degree of technical quality, taking responsibility for the components and features you develop
+Grow as an engineer by working with world-class peers on varied and high impact projects
+What we’re looking for:
+Minimum 4 years of industry full-stack or backend development experience, building consumer or business facing products
+Bachelor’s or Master’s degree in a relevant field such as Computer Science, or equivalent experience
+Proficiency in one or more common backend and frontend tech stacks: e.g. Javascript, React, API, storage, caching and data processing
+Experience in following best practices in writing reliable and maintainable code that may be used by many other engineers
+Ability to keep up-to-date with new technologies to understand what should be incorporated
+Strong collaboration and communication skills
+Relocation Statement:
+This position is not eligible for relocation assistance. Visit our
+PinFlex [2]
+page to learn more about our working model.
+In-Office Requirement Statement:
+We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.
+This role will need to be in the office for in-person collaboration 1-2 times per month and therefore can be situated anywhere in the Bay Area, Seattle, or New York City.
+#LI-HYBRID
+#LI-AK7
+At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.
+Information regarding the culture at Pinterest and benefits available for this position can be found
+here [3]
+.
+US based applicants only
+$155,584
+—
+$320,320 USD
+Our Commitment to Inclusion:
+Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete
+this form [4]
+for support.
+By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.
+To apply:
+https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs [5]',NULL,'','','','','new','2026-12-07T07:01:39Z','2026-12-07T07:01:39Z','',0);
+INSERT INTO "jobs" VALUES(879,'5f0a5d268dee17d5c4bab73ca13e4fd02a688c7c','Senior Backend Engineer, Compliance Engineering','Reddit','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs','wwr','Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com [0] . The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory ','Headquarters:
+Remote - United States
+Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit
+www.redditinc.com [0]
+.
+The Compliance Engineering team is responsible for preparing Reddit’s platforms for evolving regulatory requirements. We’re building products that establish the foundation of trust in the Reddit platform, while partnering closely with teams across the company to ensure our platforms and features meet the highest standards. Engineers on this team will thrive in dynamic, ambiguous problem spaces and work across multiple domains and technology stacks.
+What You’ll Do:
+Shape the future of Reddit by adapting our platforms to an evolving privacy, security, and regulatory landscape
+Partner with product, design, and engineering teams across the company to build trusted, compliant experiences for millions of users
+Join a highly visible team where you’ll influence both technical and product strategy, and help define an entirely new product space
+Own product areas and shape strategy end-to-end: from technical design and coding to testing, experimentation, analysis, and launch
+Lead high-impact, cross-functional initiatives that are critical to Reddit’s business and platform integrity
+Raise the bar for engineering by improving workflows, setting standards, and mentoring the next generation of engineers
+Qualifications for this role:
+5+ years backend development experience with multiple parts of the backend stack, from databases to networking to efficient computing. We develop with Go, Python, Postgres, Redis, Thrift, GraphQL and deploy to Docker/k8s on AWS.
+Experience as a tech lead on projects and teams with 3+ backend engineers
+Ability to design and implement complex distributed systems operating under high load.
+You must be self-directed, innovative, and biased towards action in fast-paced environments. You live to build new things and thrive in ambiguity and even failure.
+Excellent communication skills. You must be able to collaborate effectively with teams in a fully-remote environment, and discuss complex topics with technical and non-technical audiences.
+Experience mentoring engineers, owning team processes, and leading cross-functional projects is preferred.
+Benefits:
+Comprehensive Healthcare Benefits and Income Replacement Programs
+401k with Employer Match
+Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
+Family Planning Support
+Gender-Affirming Care
+Mental Health & Coaching Benefits
+Flexible Vacation & Paid Volunteer Time Off
+Generous Paid Parental Leave
+Pay Transparency:
+This job posting may span more than one career level.
+In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit
+https://www.redditinc.com/careers/ [1]
+.
+To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.
+The base salary range for this position is:
+$190,800
+—
+$267,100 USD
+In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
+During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our
+Candidate Privacy Policy for Potential Employees and Contractors [2]
+.
+Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
+To apply:
+https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs [3]',NULL,'','','','','new','2026-12-07T07:01:39Z','2026-12-07T07:01:39Z','',0);
+INSERT INTO "jobs" VALUES(880,'527020ffe1de0de8a5a3e1aa87674b2c2a338274','Senior Android Software Engineer, Consumer Engineering','Reddit','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs','wwr','Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com [0] . The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly ','Headquarters:
+Remote - United States
+Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit
+www.redditinc.com [0]
+.
+The
+Reddit Consumer Engineering
+organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Android Software Engineers in Consumer Engineering work with Product Managers, Designers, Data Scientists, ML Engineers, Backend Engineers, and other mobile engineers to build, experiment with, and scale the experiences that help hundreds of millions of users discover, join, navigate, and engage with Reddit.
+This centralized role hires across several high-impact consumer teams, including:
+Core Product & Feeds:
+Home Experience, Recommendations & Content Discovery, Contribution
+Community & Presence:
+Reddit Pro, Youth Experience & Teen Safety, Creator Tools
+Growth & Engagement:
+Authentication, Notifications, Social Sharing, SEO, Onboarding
+Monetization & Conversion:
+Paid User Acquisition, Conversion Funnel Optimization
+Identity & Security:
+Account Management, Trust & Safety
+What You’ll Do
+Build and evolve user-facing Android experiences that help people discover, consume, create, and engage with content and communities.
+Lead projects through the full development lifecycle, from product definition and technical design to implementation, experimentation, launch, and ongoing improvement.
+Partner with product, design, data science, ML, backend, and platform teams to shape strategy, translate technical capabilities into intuitive experiences, and deliver measurable user impact.
+Improve Android architecture, performance, reliability, accessibility, developer workflows, and engineering standards while mentoring teammates and driving cross-functional technical initiatives.
+Who You Might Be
+An experienced Android engineer who has built and shipped consumer-facing native applications at scale using Kotlin.
+A strategic, product-minded partner who connects technical decisions to user and business outcomes and can lead through ambiguity.
+A clear and collaborative communicator who can explain complex tradeoffs, influence stakeholders, and build alignment across teams.
+A curious, adaptable, and ownership-oriented teammate who embraces experimentation, learns from setbacks, improves processes, and helps others succeed.
+Technical Qualifications
+Professional experience developing native Android applications with Kotlin and a strong understanding of Android frameworks and application architecture.
+Ability to write idiomatic, readable, reusable, and testable code, with strong skills in debugging, performance optimization, reliability, and maintainability.
+Experience designing mobile systems and interfaces, evaluating architectural tradeoffs, and building scalable features from APIs through user-facing UI.
+Experience with experimentation, feature flags, instrumentation, analytics, and product or quality-of-experience metrics. Familiarity with Jetpack Compose, Android accessibility, Media3 or ExoPlayer, MediaCodec, HLS or DASH, recommendation systems, or ML-integrated products is a plus.
+Benefits
+Comprehensive Healthcare Benefits and Income Replacement Programs
+401k with Employer Match
+Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
+Family Planning Support
+Gender-Affirming Care
+Mental Health & Coaching Benefits
+Flexible Vacation & Paid Volunteer Time Off
+Generous Paid Parental Leave
+Pay Transparency:
+This job posting may span more than one career level.
+In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit
+https://www.redditinc.com/careers/ [1]
+.
+To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.
+The base salary range for this position is:
+$190,800
+—
+$267,100 USD
+In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
+During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our
+Candidate Privacy Policy for Potential Employees and Contractors [2]
+.
+Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
+To apply:
+https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs [3]',NULL,'','','','','new','2026-12-07T07:01:39Z','2026-12-07T07:01:39Z','',0);
+INSERT INTO "jobs" VALUES(881,'3f9777427d68019a15c65e347102e5d54859a3bf','QA Analyst, Keeper App (Backend & Platform)','Keeper Security','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs','wwr','Headquarters: Remote, US Keeper Security is hiring a talented QA Analyst to join our Keeper App team and focus on testing the backend systems that power Keeper’s enterprise applications, including EPM, Vault and Admin Console. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity','Headquarters:
+Remote, US
+Keeper Security is hiring a talented QA Analyst to join our Keeper App team and focus on testing the backend systems that power Keeper’s enterprise applications, including EPM, Vault and Admin Console. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas.
+Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and play a critical role in ensuring the quality, scalability and security of Keeper’s core backend platform.
+About Keeper
+Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM®, is an AI-enabled, cloud-native platform that protects all users, devices and infrastructure from cyber attacks. Recognized for its innovation in the Gartner Magic Quadrant for Privileged Access Management (PAM), Keeper secures passwords and passkeys, infrastructure secrets, remote connections and endpoints with role-based enforcement policies, least privilege and just-in-time access. Learn why Keeper is trusted by leading organizations to defend against modern adversaries at KeeperSecurity.com.
+About the Role
+As a QA Analyst on the Keeper App team, you will focus on backend quality assurance by designing and executing tests for APIs, services and databases that support Keeper’s enterprise products. You will validate data integrity, test RESTful APIs and ensure backend services perform reliably across distributed cloud environments.
+The ideal candidate has strong SQL skills, hands-on API testing experience and familiarity with cloud-based backend systems, microservices and modern software delivery practices.
+Responsibilities
+Design, document and execute test cases for Keeper backend services and RESTful APIs
+Validate MySQL queries, schema changes and data integrity across backend workflows
+Perform functional, regression and integration testing on backend components supporting EPM, Vault and Admin Console
+Use tools such as Postman, REST Assured or similar platforms to validate API behavior and support automated API testing
+Test system performance, scalability, reliability and fault tolerance across distributed cloud environments
+Collaborate closely with backend engineers, Product and other QA professionals to identify, troubleshoot and resolve defects
+Track and manage defects in Jira, maintain QA documentation in Confluence and report test execution through TestRail
+Contribute automated backend and API test coverage to continuous integration and release workflows
+Validate security-sensitive functionality and ensure testing supports Keeper’s quality and compliance requirements
+Use AI-assisted tools such as Claude, ChatGPT or similar platforms to support test design, defect analysis, troubleshooting and documentation
+Requirements
+3+ years of QA or software testing experience with a strong focus on backend and API testing
+Strong SQL skills, including writing queries and validating relational data
+Hands-on experience with API testing tools such as Postman, REST Assured, SoapUI or similar technologies
+Familiarity with automation frameworks for backend and service-level testing
+Experience testing distributed, cloud-hosted systems, with AWS experience preferred
+Strong understanding of backend services, APIs, databases and client-server application architecture
+Strong problem-solving and troubleshooting skills, including the ability to isolate backend service and data issues
+Experience working with Jira, TestRail, Confluence or similar QA and defect management tools
+Strong written and verbal communication skills and ability to work effectively in an Agile development environment
+Ability and willingness to use AI-assisted tools effectively to improve testing, troubleshooting, analysis and documentation
+Bachelor’s degree in Computer Science, Engineering or a related field, or equivalent practical experience
+Due to this role’s involvement in GovCloud environments, qualified candidates must be a U.S. Person, defined as a U.S. citizen or lawful permanent resident
+Preferred Qualifications
+Familiarity with Java-based backend systems and microservices architecture
+Experience with Docker, Kubernetes and CI/CD pipelines
+Experience with performance testing tools such as JMeter, Locust or similar platforms
+Understanding of secure software testing practices, encryption and identity protocols such as SAML or SCIM
+Experience testing cybersecurity, identity or other security-sensitive enterprise applications
+Benefits
+Medical, Dental & Vision (inclusive of domestic partnerships)
+Employer Paid Life Insurance & Employee/Spouse/Child Supplemental life
+Voluntary Short/Long Term Disability Insurance
+401K (Roth/Traditional)
+A generous PTO plan that celebrates your commitment and seniority (including paid Bereavement/Jury Duty, etc)
+Above market annual bonuses
+Keeper Security, Inc. is an equal opportunity employer and participant in the U.S. Federal E-Verify program. We celebrate diversity and are committed to creating an inclusive environment for all employees.
+Classification:
+Exempt
+Keeper Candidate Privacy Notice
+This notice explains how Keeper Security processes your personal data during recruitment. Depending on the role and location, the Controller of personal data (the organization responsible for determining why and how personal data is processed) will be Keeper Security Inc. (US), Keeper Security EMEA Ltd. (Ireland), or Keeper Security APAC K.K (Japan).
+1.
+Data We Collect
+Information You provide:
+Contact details, CV/resume, cover letter
+Employment history, qualifications, work eligibility
+Application responses and uploaded documents
+Information We generate:
+Interview notes, assessments, communications
+Scheduling information
+Information From Others:
+Recruiter/referral information who submit your profile
+References (with your consent, before final offer)
+Public professional profiles
+Background verification (post offer)
+Voluntary Diversity and Equal Opportunity Information
+We may ask you to voluntarily provide diversity information including race/ethnicity, gender, disability status and veteran status (US). Providing this information is optional and Keeper collects this data in order to comply with EEOC and similar requirements
+2.
+How We Use Your Data
+Assess your application and suitability
+Manage interviews and recruitment workflow
+Consider you for other/future roles (we may seek your consent to keep your information on our systems beyond the retention period specified)
+Comply with employment law obligations
+3.
+Legal Basis
+Legitimate Interests (recruitment management, security and integrity of the hiring process)
+Contracting steps (for progressed candidates)
+Legal and regulatory compliance obligations; explicit consent where required
+4.
+Who We Share Information With
+Internal:
+HR, hiring managers, interviewers*, IT support for system administration
+*Note - diversity and equal opportunity data is not shared with hiring managers.
+Third Parties:
+Service providers who assist with:
+Applicant tracking, recruitment systems and assessment providers
+Background verification vendors (post offer)
+Recruitment agencies (where applicable)
+Tools to support communication, collaboration and to securely store your data
+Keeper ensures that all our third parties are contractually bound to protect your personal data with adequate safeguards in place.
+5.
+International Transfers
+Your data may be accessed by Keeper entities globally as needed for the purposes of hiring and decision making. We protect any such data transfer between Keeper entities using appropriate safeguards under applicable data protection laws.
+6.
+Security
+We implement appropriate technical and organizational measures to protect your data, consistent with our industry leading security standards.
+7.
+Retention
+We keep your data for 24 months from your last application activity, then delete or anonymize it.
+Exceptions:
+You opt into our talent database for further retention by providing consent (extended retention)
+You''re hired (transfers to employee records)
+8.
+Your Rights
+You have the following rights and can contact us at the email below to exercise them:
+Access, correct, or delete your data, subject to applicable law and retention requirements
+Object to or restrict processing
+Withdraw consent (where applicable)
+Request data portability
+Lodge a complaint with your data protection authority
+If you become an employee, your rights regarding your employee record are governed by our internal Employee Privacy Notice and certain data will be retained as required under relevant laws such as employment or tax law.
+When you request access to your personal data, some information may be redacted if it includes the personal data of other individuals or information that we must protect in order to preserve their privacy rights.
+9.
+Automated Decisions
+Keeper does not make hiring decisions using solely automated processing.
+10.
+Contact
+- Candidates can send privacy questions to: privacy@keepersecurity.com
+To apply:
+https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs [0]',NULL,'','','','','new','2026-12-07T07:01:39Z','2026-12-07T07:01:39Z','',0);
+INSERT INTO "jobs" VALUES(882,'2a637e2e94db8a605d764a5644948d8cb4e50ceb','Staff Software Engineer, Backend Engineering','Maven Clinic','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs','wwr','Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world''s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women''s and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform,','Headquarters:
+New York, NY; Remote, US (Hub cities)
+Maven Clinic is the world''s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women''s and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company''s Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com
+An award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:
+TIME 100 Most Influential Companies (2023, 2026)
+Fortune Change the World (2024)
+CNBC Disruptor 50 List (2022, 2023, 2024)
+Fortune Best Workplaces for Millennials (2024)
+Fortune Best Workplaces in Health Care (2024)
+Fast Company Most Innovative Companies (2020, 2023)
+Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)
+About the Role
+As a staff level software engineer at Maven Clinic, you will be responsible for driving the technical vision and roadmap for our Platform and Product Teams. You will lead the design, development, and maintenance of highly scalable, performant, and reliable systems that support the growing opportunities in our product and platform systems. You will work closely with cross-functional teams to ensure the delivery of high-quality products and features that meet the needs of our customers and adhere to Maven''s quality standards.
+As a Staff Software Engineer at Maven, you will:
+Lead the design, development, and maintenance of highly scalable, performant, and reliable systems that support the growing needs of Maven''s platform and backend teams.
+Propose, design, develop and implement cloud-based solutions that ensure the agility, flexibility, and scalability of our systems.
+Drive technical design discussions and provide guidance to team members on best practices, coding standards, and architecture principles.
+Collaborate with and lead cross-functional teams to drive the development of new features and products, ensuring they meet the needs of our customers and adhere to Maven''s quality standards.
+Mentor and guide and mid-level engineers, helping to develop their technical skills and cultivate a culture of continuous learning and improvement.
+Identify and evaluate emerging technologies, tools, and trends that can drive innovation and improve the efficiency and effectiveness of our engineering processes.
+We''re looking for you to bring:
+Bachelor''s or Master''s degree in Computer Science or related field, or equivalent experience.
+Minimum of 8 years of experience in backend development and platform architecture, with a proven track record of building highly scalable, performant, and reliable systems.
+Experience designing and implementing complex distributed systems, including microservices architecture, containerization, and orchestration.
+Strong expertise in developing cloud-based solutions, with hands-on experience in one or more cloud platforms (AWS, Google Cloud, Azure, etc.), including infrastructure as code and serverless architectures.
+Proficiency in multiple programming languages (Java, Python, Go, etc.)
+Experience building distributed systems with microservices and relational and nosql databases.
+Experience leading technical design discussions and providing guidance on best practices, coding standards, and architecture principles.
+Strong problem-solving and analytical skills, with a proven ability to deliver high-quality code in a fast-paced environment.
+Excellent collaboration and communication skills, with a demonstrated ability to work effectively with cross-functional teams and mentor junior engineers.
+At Maven Clinic, we are committed to building a world-class digital healthcare platform that empowers women and families to live healthier and more fulfilling lives. If you are a seasoned engineer with a passion for building scalable, performant, and reliable systems, and want to make a real impact in the world of healthcare, we would love to hear from you.
+The salary range for this role is $225,000 - $260,000 per year. You may also be entitled to receive a bonus, equity, and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.
+Maven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.
+At Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.
+Benefits That Work For You
+Our benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:
+Maven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.
+Whole-self care through wellness partnerships
+Hybrid work, in office meals, and work together days
+16 weeks 100% paid parental leave and new parent stipend (for Mavens who''ve been with us for 1 year+)
+Annual professional development stipend and access to a personal career coach through Maven for Mavens
+401K matching for US-based employees, with immediate vesting
+These benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.
+Maven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone.
+If you receive a scam issue or a security issue involving Maven Clinic please notify us at:
+security@mavenclinic.com
+.
+For general and additional inquiries, please contact us at
+careers@mavenclinic.com
+.
+To apply:
+https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs [0]',NULL,'','','','','new','2026-12-07T07:01:39Z','2026-12-07T07:01:39Z','',0);
+INSERT INTO "jobs" VALUES(883,'d96d089d0583d3f9ca2fc5219b3c151f8c845976','Sr. Staff Software Engineer, Notifications & Growth Platform','Pinterest','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility [0] to do your best work. Creating a career you love?','Headquarters:
+San Francisco, CA, US; Remote, US
+About Pinterest:
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the
+flexibility [0]
+to do your best work. Creating a career you love? It’s Possible.
+At Pinterest, AI isn''t just a feature, it''s a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.
+Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process
+here [1]
+.
+The Notifications & Growth Platform org builds the systems that power user communication and product-led growth across Pinterest. Our platforms enable product teams to reach users with the right message at the right time across channels (push, email, in-app, etc.) safely and at scale.
+What you’ll do:
+Shape the technical vision and multi-year roadmap for the Notifications & Growth Platform org, aligning architecture and execution plans to Pinterest’s engagement and retention goals.
+Lead cross-functional delivery of end-to-end solutions by partnering with Product, Data Science, Design, and engineering teams to ship notifications, in-app growth experiences, and internationalized (i18n) experiences for global markets.
+Make durable architectural decisions that improve delivery quality, reliability, and scalability of Pinterest’s notifications and growth systems (e.g., orchestration, targeting hooks, scheduling, and multi-channel delivery).
+Define success metrics and operating cadence (e.g., engagement lift, delivery success, latency, reliability, cost, adoption) and drive measurable improvements aligned to org OKRs.
+Use AI to accelerate your work across exploration, drafting, analysis, and synthesis—while maintaining strong judgment, rigorous validation, and accountability for outcomes.
+What we’re looking for:
+10+ years of software engineering experience, including meaningful time as a Staff, Senior Staff, or equivalent-level IC building and operating complex production systems.
+Experience building or partnering on ML-, AI-, or GenAI-adjacent systems, with a pragmatic understanding of where these technologies add value and how to deploy them responsibly.
+Proven technical leadership: driving architecture across multiple services/teams and delivering org-critical initiatives.
+Excellent communication skills and ability to influence across technical and non-technical stakeholders.
+Notifications and growth platform experience is a strong plus.
+Able to dive into data and identify opportunities to drive user growth is a strong plus.
+Bachelor’s degree in Computer Science, a related field, or equivalent experience.
+Relocation Statement
+:
+This position
+is not
+eligible for relocation assistance. Visit our
+PinFlex [2]
+page to learn more about our working model.
+In-Office Requirement Statement
+:
+We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.
+This role will need to be in the office for in-person collaboration
+1-2 times every 6-months
+and therefore can be situated anywhere in the country.
+#LI-HYBRID
+#LI-KK6
+At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.
+Information regarding the culture at Pinterest and benefits available for this position can be found
+here [3]
+.
+US based applicants only
+$208,592
+—
+$429,454 USD
+Our Commitment to Inclusion:
+Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete
+this form [4]
+for support.
+By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.
+To apply:
+https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [5]',NULL,'','','','','new','2026-12-07T07:01:41Z','2026-12-07T07:01:41Z','',0);
+INSERT INTO "jobs" VALUES(884,'5e05e0bd54d47e2ed4d79d7bbd33baa7c0f8c45f','Sr. Staff Software Engineer, Data Product Platform','Pinterest','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility [0] to do your best work. Creating a career you love?','Headquarters:
+San Francisco, CA, US; Remote, US
+About Pinterest:
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the
+flexibility [0]
+to do your best work. Creating a career you love? It’s Possible.
+At Pinterest, AI isn''t just a feature, it''s a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.
+Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process
+here [1]
+.
+The Data Product Platform is mission-critical to accelerating data-driven decision-making at Pinterest on the foundation of 100s of thousands of tables and an exadata-scale data warehouse. We strive to provide effortless, efficient, and reliable data products and platforms that power the entire company. We achieve this by investing in three core areas:
+Data Warehouse: Building and managing the foundational data warehouses that enable key analyses across both our core engagement and monetization products.
+Analytical Velocity: Creating powerful analytical tools that empower internal data users to leverage our vast data assets and capable infrastructure effectively.
+Data Governance: Defining and implementing the data governance policies and tools necessary to ensure the responsible, efficient and compliant storage and handling of all data.
+We are seeking a Sr. Staff Software Engineer to provide technical leadership and direction across these three pillars. In this role, you will be instrumental in architecting and driving solutions that handle increasing data volume, navigate business complexity, accelerate analytical velocity, and build the foundation for our next generation of AI analytics products. If you are passionate about building world-class data ecosystems at massive scale, we invite you to lead our efforts.
+What you’ll do:
+Spearhead the definition and design of Pinterest''s data warehouse architecture, storage, governance, and usage.
+Set the strategic direction for world-class data analytics tools, including experimentation platforms, ad hoc analysis systems, data visualization, data pipeline authoring, and AI-assisted data analytics capabilities.
+Define, design, and drive the adoption of comprehensive data governance policies and tooling to ensure data quality, promote responsible data handling, and maximize efficiency.
+Lead ambiguous, highly challenging, and cross-functional initiatives across the data ecosystem, expertly managing trade-offs among unique requirements and constraints (e.g., usability, efficiency, and compliance) to deliver a cohesive user experience.
+Drive measurable adoption and significant business impact across the entire product portfolio through platform and tooling initiatives.
+Mentor and elevate the technical bar for engineers, providing leadership on complex technical design, execution strategies, and critical trade-off decisions.
+Collaborate with stakeholders across Product, Data Science, and Engineering teams to understand user needs, drive alignment and drive progress.
+What we’re looking for:
+Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent experience.
+12+ years of relevant industry experience with large scale data warehouses, data tools and platforms.
+5+ years experience building data warehouses and tools around the data ecosystem with technologies such as Spark, Trino, Flink, Airflow, Querybook, Superset, DataHub, etc.
+Ability to work with cross-functional partners across multiple organizations.
+Hands-on experience building tools and data pipelines leveraging AI coding tools, e.g. Cursor, Claude Code, Codex, etc.
+Hands-on experience building AI tools and platforms to accelerate data pipeline authoring, data analytics and engineering productivity.
+Relocation Statement:
+This position is not eligible for relocation assistance. Visit our
+PinFlex [2]
+page to learn more about our working model.
+In-Office Requirement Statement
+:
+We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.
+This role will need to be in the office for in-person collaboration 1-2 times/quarter, and therefore can be situated anywhere in the country.
+#LI-REMOTE
+#LI-AH2
+At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.
+Information regarding the culture at Pinterest and benefits available for this position can be found
+here [3]
+.
+US based applicants only
+$208,592
+—
+$429,454 USD
+Our Commitment to Inclusion:
+Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete
+this form [4]
+for support.
+By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.
+To apply:
+https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [5]',NULL,'','','','','new','2026-12-07T07:01:41Z','2026-12-07T07:01:41Z','',0);
+INSERT INTO "jobs" VALUES(885,'449ab64aba2833b98630c3e41b0b0447a10029a5','Sr. Staff Software Engineer, AI Platform','Pinterest','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: Palo Alto, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility [0] to do your best work. Creating a career you love? It’','Headquarters:
+Palo Alto, CA, US; Remote, US
+About Pinterest:
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the
+flexibility [0]
+to do your best work. Creating a career you love? It’s Possible.
+At Pinterest, AI isn''t just a feature, it''s a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.
+Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process
+here [1]
+.
+The AI Platform team delivers essential tools and infrastructure utilized by hundreds of AI and ML engineers across Pinterest, powering crucial functions such as recommendations, ads, visual search, growth/notifications, and trust and safety. Our primary objectives are to ensure AI and ML systems maintain production-grade quality and enable rapid iteration for our customers.
+As a Senior Staff Software Engineer on the AI Platform team, you will shape and scale Pinterest’s AI/ML evaluation platform into a unified, reliable system adopted company-wide. You will identify modernization opportunities, elevate the roadmap, and execute technical strategy of a durable evaluation system for GenAI and ML workloads at Pinterest, partnering across engineering, research, product, and safety to improve quality, launch decisions, and trust in AI-powered experiences.
+What you’ll do:
+Identify modernization opportunities and scale the roadmap for a company-wide evaluation system in partnership with technical leadership
+Define cross-team technical strategy, align partner teams, and drive broad adoption of shared evaluation capabilities
+Make durable architectural decisions that improve the user experience and reliability of Pinterest’s AI/ML evaluation platform
+Establish evaluation methodologies and standards that balance automated metrics, expert judgment, human feedback, safety, and business outcomes
+Lead complex cross-team workstreams, resolve technical tradeoffs and risks, and deliver impact
+What we’re looking for:
+3+ years of deep, hands-on experience designing and operating evaluation systems for GenAI and complex ML systems, including benchmark design, golden datasets, automated metrics, human evaluation, model-based grading, and failure analysis
+Strong programming skills in Python coupled with a solid grasp of distributed systems principles, and comfortable iterating with AI tools on coding and design
+Deep familiarity with GenAI and RecSys evaluation libraries and frameworks, AutoEvals, OpenEvals, Ragas, etc
+5+ years of experience building scalable platforms for distributed experimentation, data and model versioning, orchestration, observability, release management, and production monitoring
+Strong judgment around GenAI risks, including robustness, bias, privacy, security, and the limitations of automated evaluation signals
+Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent experience
+In-Office Requirement Statement:
+We let the type of work you do guide the collaboration style. That means we''re not always working in an office, but we continue to gather for key moments of collaboration and connection.
+This role will need to be in the office for in-person collaboration 1-2 times/quarter and therefore can be situated anywhere in the country.
+Relocation Statement:
+This position is not eligible for relocation assistance. Visit our
+PinFlex [2]
+page to learn more about our working model.
+#LI-REMOTE
+#LI-AH2
+At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.
+Information regarding the culture at Pinterest and benefits available for this position can be found
+here [3]
+.
+US based applicants only
+$208,592
+—
+$429,454 USD
+Our Commitment to Inclusion:
+Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete
+this form [4]
+for support.
+By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.
+To apply:
+https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [5]',NULL,'','','','','new','2026-12-07T07:01:41Z','2026-12-07T07:01:41Z','',0);
+INSERT INTO "jobs" VALUES(886,'5afe3fa43347c78d24be7e2ba3aa04d81a74a08a','Senior .NET Developer','Lemon.io','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: New York, NY URL: https://lemon.io [0] Lemon.io [1] helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior .NET Developers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support you through the process. B','Headquarters:
+New York, NY
+URL:
+https://lemon.io [0]
+Lemon.io [1]
+helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.
+New roles for Senior .NET Developers come in all the time, and several are open right now.
+Two ways to work with clients
+Contract:
+most roles are contract-based. You join the client’s team and work as part of it.
+Direct hire:
+some clients hire engineers full-time, and we support you through the process.
+Because companies trust our vetting, applying through
+Lemon.io [2]
+is often a shortcut. You get to the client faster than going through their full hiring process on your own.
+What you get
+Competitive rate, based on your seniority and skills
+We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.
+Flexible schedule. Work async or with a small overlap with the team’s hours.
+No micromanagement, no screen trackers
+Direct work with clients, most of them with technical backgrounds
+Ongoing support from your application through every project, plus a community of engineers from 75+ countries
+Who we’re looking for
+Senior React & .NET Developers with:
+3+ years of commercial experience with React.js
+3+ years of commercial experience with .NET
+Experience with TypeScript is required
+Senior Vue.js & .NET Developers with:
+Relevant commercial experience that meets one of the following combinations:
+5+ years of commercial experience with .NET & 3+ years with Vue.js
+3+ years of commercial experience with .NET & 5+ years with Vue.js
+Experience with TypeScript is required
+Senior Angular & .NET Developers with:
+Relevant commercial experience that meets one of the following combinations:
+5+ years of commercial experience with .NET & 3+ years with Angular
+3+ years of commercial experience with .NET & 5+ years with Angular
+Experience with TypeScript is required
+Other requirements:
+You own problems end-to-end: you identify the issue, design and build the solution, and ship it to production.
+You can demonstrate business impact with concrete results (e.g., faster processing, lower costs, more users, fewer incidents).
+You have advanced English: you discuss business topics, explain your decisions, raise issues early, and present yourself and your results confidently on client calls.
+You work remotely on a full-time basis and deliver independently, without close supervision.
+You ramp up quickly and start shipping within your first few weeks.
+How it works
+Apply and complete your profile
+Verify your role
+Once approved, we match you with a project. Typical time to first project: 3 weeks
+Ready? Apply and join the
+Lemon.io [3]
+community.
+NOT YOUR TECH STACK?
+We’re placing senior tech professionals with 4+ years of commercial experience in the following roles: AI Automation Architect, AI Engineer, Animator, Architect (Back-end: Golang & Python), BAS Integration Engineer, Back-end: Golang Developer, Back-end: Magento 2 / Adobe Commerce Developer, Back-end: Node & TypeScript Developer, Back-end: Python & LLM Developer, Back-end: Python & Node Developer, Back-end: Rust Developer, Back-end: TypeScript Developer, Blockchain: Solana Developer, Blockchain: Solidity Developer, C++ Developer, Data Annotator, Data Architect, Data Engineer, DevOps, Electron Developer, Embedded Software Engineer, Engineering Manager, Forward Deployed Engineer, Front-end: Vue & Nuxt Developer, Full-Stack: Angular & Node Developer, Full-Stack: Java & React Developer, Full-Stack: PHP & Angular Developer, Full-Stack: Python & React Developer, Full-Stack: Python & Vue Developer, Full-Stack: React & Golang Developer, Full-Stack: React & Node Developer, Full-Stack: React & Python & Node Developer, Full-Stack: React & Ruby Developer, Full-Stack: Svelte Developer, Full-Stack/Mobile: React & Node & React Native Developer, Full-Stack/Mobile: React Native & Node Developer, Full-Stack/Mobile: React Native & Python Developer, Full-Stack/Mobile: React Native & Ruby Developer, Machine Learning Engineer, MLOps, Mobile: Android & iOS Developer, Network Operations Engineer, Observability Engineer, Platform Engineer, Product Manager, Project Manager, Manual QA, Scala Developer, Senior Product Director, Shopify Developer, Site Reliability Engineer, Software Engineer for AI Data Center Infrastructure, Software Engineer for Infra Agent Systems, Solutions Architect, Storage Engineer, Storage Infrastructure Engineer – Ceph Platform, UI/UX Designer, Unreal Engine Engineer, Web & Blockchain Developer, WordPress Developer. Reach out!
+We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.
+We work with developers based in 75+ eligible countries across Europe, Latin America and the Caribbean, the U.S. and Canada, selected countries in Asia and the Middle East (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, the UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (Morocco and South Africa).
+To apply:
+https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [4]',NULL,'','','','','new','2026-12-07T07:01:41Z','2026-12-07T07:01:41Z','',0);
+INSERT INTO "jobs" VALUES(887,'47f2c767a6d5bb512ebd2de575c933d64a426d92','Full-Stack Software Engineer, Signals','Reddit','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com [0] . Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertise','Headquarters:
+Remote - United States
+Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit
+www.redditinc.com [0]
+.
+Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers set up conversion tracking, verify that events are arriving, and troubleshoot issues. You’ll own features across the UI, APIs, data aggregation, and backend services and focus on helping advertisers understand how to integrate with Reddit Signals as well as understand whether an integration is working and how to fix it when something goes wrong.
+Responsibilities:
+Own Events Manager roadmap and features from requirements and design through implementation, launch, and production support.
+Build accessible, maintainable web experiences for conversion tracking setup, event activity, event testing, and troubleshooting.
+Design and evolve the APIs and services that power those surfaces, with clear contracts, authorization, and error handling.
+Work with XFNs to turn complex event data into information advertisers can understand and act on.
+Improve performance and reliability with end-to-end testing, instrumentation, staged rollout, and production debugging.
+Build privacy and security into how event data and diagnostics are scoped, surfaced, and retained.
+Raise engineering quality through design and code reviews, operational learning, and peer mentorship.
+Required Qualifications:
+Experience shipping and operating production web applications and backend APIs or services.
+Strong frontend fundamentals, including component design, accessibility, application state, and testing.
+Strong backend fundamentals, including API design, data modeling, authorization, and reliable operation.
+A track record of owning a project end to end and collaborating with Product, Design, and Engineering in Ads Signals or adjacent areas.
+Benefits:
+100% remote opportunity (we have 4 office locations for hybrid/onsite work preference in NY, SF, LA and Chicago
+Comprehensive Healthcare Benefits and Income Replacement Programs
+401k with Employer Match
+Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
+Family Planning Support
+Gender-Affirming Care
+Mental Health & Coaching Benefits
+Flexible Vacation & Paid Volunteer Time Off
+Generous Paid Parental Leave
+#LI-AJ1
+Pay Transparency:
+This job posting may span more than one career level.
+In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit
+https://www.redditinc.com/careers/ [1]
+.
+To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.
+The base salary range for this position is:
+$190,800
+—
+$267,100 USD
+In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
+During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our
+Candidate Privacy Policy for Potential Employees and Contractors [2]
+.
+Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
+To apply:
+https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [3]',NULL,'','','','','new','2026-12-07T07:01:42Z','2026-12-07T07:01:42Z','',0);
+INSERT INTO "jobs" VALUES(888,'c64be2151d9cfdd86c80b4148953fb95e587c341','Senior Software Engineer','Doximity','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. Visa sponsorship is not available for this role. At Doximity, we’re revolutionizing how doctors connect, collaborate and care for patients. As the largest medical network in the U.S., we’re empowering over a million healthcare professionals with tools that boost their knowledge and productivity. We help our members focus on what matters most: delivering excellent patient care. Doximity Dialer helps healthcare professionals connect with patients throu','Headquarters:
+San Francisco, CA or Remote (U.S.)
+Location
+: This role is remote in the United States, Canada, or some countries in South America.
+Visa sponsorship is not available for this role.
+At Doximity, we’re revolutionizing how doctors connect, collaborate and care for patients. As the largest medical network in the U.S., we’re empowering over a million healthcare professionals with tools that boost their knowledge and productivity. We help our members focus on what matters most: delivering excellent patient care.
+Doximity Dialer helps healthcare professionals connect with patients through voice, video, and text. We’re looking for a pragmatic senior full-stack Software Engineer to help build and maintain it as part of our fully remote team.
+About You
+You have a solid foundation in Ruby on Rails and substantial experience working across the full stack, including a modern JavaScript frontend. Experience with Vue.js preferred.
+You enjoy collaborating with Product and Data teams to turn ideas into real features that directly support organizational goals and satisfy end users.
+You enjoy building with AI in your workflow while maintaining personal responsibility for the results. [0]
+You’re passionate about building user-facing software that’s elegant, performant and easy to use.
+You value the balance between iteration speed, production reliability, and high-quality code craftsmanship.
+You’re up for the challenge of scaling distributed systems to support millions of operations per day.
+You''re excited to support a wide variety of end users, including physicians, patients, and our internal teams.
+You thrive in a remote-first environment. You are self-motivated and appreciate the collaboration and growth opportunities of a diverse team.
+About the Role
+You''ll join a small (4-8 person) mostly autonomous team of software engineers, UX designers, data analysts and product owners. To be successful, you''ll master a variety of technologies, including Ruby on Rails, Vue.js, TypeScript, Inertia.js, MySQL, Elasticsearch, Sidekiq, GraphQL, Go, WebRTC, Apache Kafka, and Snowflake.
+On a typical day, you might do any of the following:
+Collaborate with Product on Dialer calling, video, and messaging features.
+Build and maintain the services that support clinician experiences across web and mobile.
+Improve and expand internal observability tools.
+Rapidly experiment and prototype new workflow tools and features as we continue to support the evolving needs of clinicians.
+Although we''re a fully remote team, you will be required to attend 3-4 company offsites per year in various U.S. cities for 3 nights at a time (total 12 travel days per year).
+About Us
+Explore our stack [1]
+We have over 500 private repositories in Github containing our pipelines, our own internal multi-functional tools, and
+open-source projects [2]
+We have worked as a distributed team for a long time; we''re currently about 65% distributed
+Find out more information
+on the
+Doximity engineering blog [3]
+Our
+company core values [4]
+Our
+recruiting process [5]
+Our
+product development cycle [6]
+Our
+on-boarding & mentorship process [7]
+Compensation
+The anticipated total compensation for this role is $165,000 to $227,000, depending on factors such as experience, skills, location, and internal equity.
+Our total compensation package may include:
+Base salary
+Equity (where applicable)
+Specific compensation details will be discussed during the interview process.
+Benefits
+In addition to competitive compensation, Doximity offers a comprehensive benefits package for full time employees. Some of our offerings include:
+Medical, dental, and vision insurance
+401(k) with company match
+Flexible paid time off and company holidays
+Paid parental leave
+Professional development and learning opportunities
+Wellness and mental health resources
+Remote work support and home office stipend (where applicable)
+Why You''ll Love Working Here
+At Doximity, you''ll join a mission-driven company where your work has a meaningful impact on healthcare. We believe great ideas come from empowered teams, and we''re committed to creating an environment where people can do their best work.
+Make a real impact. Help build products that support over a million healthcare professionals and ultimately improve patient care.
+Work with exceptional teammates. Collaborate with thoughtful, talented colleagues who value curiosity, humility, and continuous learning.
+Enjoy flexibility and trust. We support flexible ways of working and empower employees with the autonomy to own their work.
+Grow your career. Take on meaningful challenges, develop new skills, and shape your career through mentorship and professional development.
+Bring your authentic self. We''re committed to fostering an inclusive culture where diverse perspectives are welcomed, respected, and celebrated.
+Our Hiring Process & AI Tools
+Doximity may use artificial intelligence (AI)-enabled tools throughout the hiring process to help improve the candidate experience and support our recruiting team. These tools may assist with administrative tasks such as scheduling, general communication, interview coordination, note-taking, or summarizing interview feedback. Human recruiters and hiring managers make all hiring decisions. We are committed to using AI responsibly, transparently, and in accordance with applicable laws.
+Equal Employment Opportunity
+Doximity is proud to be an Equal Opportunity Employer. We are committed to creating an inclusive workplace where everyone can thrive. We consider all qualified applicants without regard to race, color, religion, creed, sex, gender identity or expression, sexual orientation, national origin, ancestry, age, disability, veteran status, genetic information, marital status, or any other characteristic protected by applicable federal, state, or local law.
+If you require a reasonable accommodation during the application or interview process, please let us know so we can support your participation.
+To apply:
+https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [8]',NULL,'','','','','new','2026-12-07T07:01:42Z','2026-12-07T07:01:42Z','',0);
+INSERT INTO "jobs" VALUES(889,'1e1da1d48c49e99205d3c5d74ec9b7df6803f2e4','Sr Software Engineer','BeyondTrust','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: Remote United Kingdom BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself. The Role As a Senior Software Development Engineer, you will play a pivotal role in developing our Endpoint Privilege Management Solution for Window','Headquarters:
+Remote United Kingdom
+BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.
+Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.
+The Role
+As a Senior Software Development Engineer, you will play a pivotal role in developing our Endpoint Privilege Management Solution for Windows. You will be part of a dynamic team responsible for designing, developing, delivering, and maintaining the solution using cutting-edge technologies. This is an exceptional opportunity for you to assume a leadership position in a rapidly evolving and leading-edge domain.
+What You’ll Do
+Design, build, and maintain a highly performant and resilient customer-facing client solution
+Contribute to the design of systems and provide technical leadership for projects with increasing complexity
+Review functional and technical requirements to identify gaps, and limitations, propose simplifications and communicate ideas effectively with cross-functional teams
+Bridge the gap between strategic and tactical work, as you contribute to the team’s immediate goals while influencing log-term strategies
+Be a bar-raiser for delivering results and taking end-to-end ownership individually and as part of a team
+Relentless pursuit of high quality by leveraging engineering best practices
+Able to make pragmatic decisions that put the customer-first, you understand that not all problems require new software solutions
+Assist and mentor junior members of the team, actively contributing to their professional development
+Value continuous improvement, challenging the prevailing status quo
+Focus on efficiency and optimization to help create a smoother workflow, minimizing disruption and improving overall productivity
+What You’ll Bring
+Experience with full lifecycle of development, including product release in an agile environment.
+Experience working on an Agile team in a continuous integration and development environment.
+Strong expertise in modern C++ (C++11 minimum)
+Experience with unit testing in C++ (bonus if with Microsoft Unit Testing Framework)
+Solid understanding of modern design patterns
+Nice To Have
+Experience working with Windows APIs (bonus if related to Windows Security Architecture)
+C#
+Experience with Visual Studio
+GitHub Actions workflows, or Azure Pipelines
+Automated testing experience
+Better Together
+Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected.
+We take care of our employees so they can take care of our customers. Customers who come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together.
+About Us
+BeyondTrust is the global identity security leader protecting Paths to Privilege™. Our identity-centric approach goes beyond securing privileges and access, empowering organizations with the most effective solution to manage the entire identity attack surface and neutralize threats, whether from external attacks or insiders.
+BeyondTrust is leading the charge in transforming identity security to prevent breaches and limit the blast radius of attacks, while creating a superior customer experience and operational efficiencies. We are trusted by 20,000 customers, including 75 of the Fortune 100, and our global ecosystem of partners.
+Learn more at
+www.beyondtrust.com [0]
+.
+#LI-EP1
+To apply:
+https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [1]',NULL,'','','','','new','2026-12-07T07:01:42Z','2026-12-07T07:01:42Z','',0);
+INSERT INTO "jobs" VALUES(890,'190f996ea20d77182a0a9e0ab269215e8780c0c3','Software Engineer','Carrot','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: Remote About Carrot: Carrot [0] is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot''s comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes ','Headquarters:
+Remote
+About Carrot:
+Carrot [0]
+is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot''s comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide.
+Carrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company''s ''Most Innovative Companies'' and CNBC''s ''100 Barrier Breaking Startups''. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at
+get-carrot.com [1]
+.
+The Opportunity
+We’re hiring a Software Engineer who thrives in high-autonomy environments and wants to own meaningful product and platform outcomes from end to end. This is a role for engineers who enjoy operating with urgency, navigating ambiguity, and delivering production-ready solutions without waiting for perfect conditions.
+You’ll work closely with product, design, and engineering peers to solve complex problems that directly impact Carrot members, customers, and business performance. You’ll also help shape how our organization leverages AI-assisted development to increase speed, quality, and leverage across the engineering function.
+What You’ll Own
+Own meaningful work as the directly responsible individual (DRI).
+Take well-defined and sometimes ill-defined problems in your domain, like a product 1-pager, a member pain point, or a partner integration, and own them end-to-end. Design, build, ship, monitor, fix, iterate.
+Design for flexibility.
+Carrot aims to be flexible to the needs of the market, our customers, and our members. Our engineering practices should reflect this. When you are breaking down a body of work or sequencing changes, you should aim to deliver value incrementally, so that each small change unlocks value for the business and users.
+Make the technical calls within your scope.
+Make speed-vs-durability tradeoffs and live with the consequences. On cross-cutting or contested calls, bring a recommendation and drive toward a decision rather than waiting for one.
+Operate what you build.
+You are on the hook for reliability, observability, and incident response in your domain, and you pull in your team early when something is beyond what you can handle alone.
+Use AI as leverage.
+You have developing, well-grounded opinions about AI tools and how they best accelerate work. You know when to trust the model and how to push back when you’re unsure. You share what works with your team.
+Be a rising tide.
+You raise the level of those around you through thoughtful code reviews, pairing, and sharing what you learn. You seek out feedback and learn quickly from the senior engineers around you.
+Drive measurable outcomes.
+Every initiative ties back to a member metric, a cost line, a reliability target, or a revenue lever. You can articulate why what you’re building matters, and you ask what success looks like before you start, flagging it when an initiative can’t answer that question.
+How Engineering works at Carrot
+Carrot''s engineering org is oriented around a few simple ideas:
+AI has changed what a small team can ship.
+Have a bias for action.
+Own your outcomes.
+What used to take a team of engineers a quarter can now be done by a smaller group of engineers in a week or two, if those engineers know how to wield the tools and make decisions based on product context. We are organized around that reality not as an experiment, but as the operating mode.
+Concretely, that means:
+Small teams, individual ownership.
+We work in small, focused teams that move quickly together, and every initiative has one named DRI, either a PM or an engineer. The DRI owns the outcome, drives the decisions, and is accountable when it ships and when it breaks. As an engineer, you’ll be a DRI where appropriate, and when not, you’ll support the DRI and hold product and others accountable to their responsibilities, including bringing the right context, not blocking progress, and ensuring outcomes are achieved.
+Push the pace.
+You are expected to set the tempo, not match it. If a review is sitting, you nudge it. If a decision is stalled, you force it. If the team is moving slower than the problem demands, you name it and figure out why.
+Protect focus.
+Disciplined focus is an asset. When something interrupts you or your team, be it a flaky alert, a recurring question from another team, a manual step that lives in someone’s head, a Slack ping that should have been a doc, you fix it at the source so it stops happening.
+AI is in the critical path.
+We are not “exploring” AI tooling. Agentic workflows are the default. You are building leverage with these tools week over week.
+Accountable to outcomes.
+“Done” is measured in production behavior, member impact, and ultimately business results. We trust engineers to make local decisions, and we hold them accountable for the results.
+About You
+This is the disposition we''re hiring for, and this is the part that determines whether you''ll enjoy yourself and thrive.
+High agency.
+You are undeterred by imperfect conditions. Missing context, ambiguous ownership, and half-built tooling. Here, you get real autonomy to go fast and make progress, and the rest of the org is held accountable for not being a blocker.
+Optimize for delivery.
+Perfect isn''t the target.
+Good enough, shipped, and ready to iterate
+is the stance. We hold quality in line with speed, because without both, we will not go far. We don''t wait for certainty, and we don''t mistake polish for progress.
+You decide quickly.
+We are not optimizing for consensus. We often operate in a low information environment. As such, you will be empowered to decide. We expect you to work closely with the people aligned to your target outcome, and to pull in others when their input genuinely changes the answer. But excessive collaboration is not a virtue here.
+You hold a high bar, including for yourself.
+You give and receive direct, specific feedback. You name problems early, and you don''t let things drift because the conversation is uncomfortable.
+You likely have:
+2+ years of software engineering experience
+, with a track record of leading initiatives end-to-end. You''ve been the DRI on your own work and shipped things that mattered.
+Comfortable in ambiguity.
+You can take a loosely defined problem, ask the right questions, and turn it into a working thing. You know when to make the call and when to pull in someone with more context.
+Fluent with AI-assisted development.
+You use Codex, Claude Code, or equivalent daily. But more importantly, you are developing your own patterns and workflows, and have experienced where current tools and workflows break down. You have concrete examples from your own work.
+Strong fundamentals in our stack or adjacent technologies.
+C#/.NET, TypeScript, React, SQL, distributed systems, cloud infrastructure (Azure and/or AWS). You''ve operated production systems, not just built them.
+Collaborate across boundaries.
+You work effectively with product, design, and other teams, and you earn trust through reliable delivery and clear communication.
+You share what you learn.
+You give clear, constructive feedback in reviews and welcome it in return.
+Healthcare or regulated-industry experience is a plus but not required.
+Why This Role Matters
+Fertility and family-building care is one of the most personal, consequential journeys a person can take. The technology Carrot builds directly shapes whether millions of members worldwide can access that care, navigate it confidently, and feel supported throughout.
+At this level, you will not just write code — you will set the technical direction for your team''s domain and influence how the broader engineering organization operates. The decisions you make will have real consequences for the members we serve and the employers and health systems that trust us.
+If you are energized by ownership, technical challenges that matter, and the opportunity to build things that last, this role is for you.
+Why Candidates Join Carrot
+Carrot offers the opportunity to do meaningful work in the service of a deeply human mission.
+Highlights include:
+A mission-driven company focused on expanding access to fertility and family-forming care globally.
+A high-growth environment where leaders are empowered to shape strategy and drive impact.
+Competitive compensation, equity, and comprehensive benefits.
+Flexible Time Off and a culture that actively encourages employees to recharge.
+Comprehensive parental leave and family-forming benefits.
+A collaborative, inclusive, and values-driven culture.
+The opportunity to work alongside passionate, thoughtful teammates committed to improving healthcare outcomes worldwide.
+Compensation
+Carrot offers a holistic Total Rewards package designed to support you in all aspects of life, inside and outside of work. Our benefits include comprehensive health and wellness coverage, retirement savings plans, parental leave, family-forming assistance, and a competitive compensation package. This role is a
+Base + equity role:
+Compensation for this role is structured as base salary plus equity, giving you ownership in Carrot''s long-term growth. This role does not include an annual bonus or variable compensation.
+Base Salary Range:
+$98,000-$120,000
+Geo-Tier Adjustment:
+for highly experienced candidates within 50 miles of San Francisco, NYC, or Seattle.
+Actual compensation may vary from the posted base salary depending on your confirmed job-related skills and experience.
+Fraud and Security Notice:
+Please note that all communication regarding job opportunities at Carrot will come exclusively from an @get-carrot.com email address. If you receive messages from any other domain, please disregard them and report the incident to:
+securityreporting@get-carrot.com
+A Note on AI
+At Carrot, we believe AI can help us work smarter, move faster, and create more meaningful experiences for our members, customers, and each other. While not every role requires deep technical AI expertise, we value people who are curious, eager to learn, and excited to thoughtfully incorporate AI into their day-to-day work.
+For some roles, AI fluency is a core requirement—and we''ll call that out clearly in the qualifications. For everyone else, we''re looking for people who embrace new ways of working, use AI responsibly to improve quality and efficiency, and continue to learn as the technology evolves.
+Why Carrot?
+Carrot has received national and international recognition for its pioneering work, including Fast Company''s Most Innovative Companies and World Changing Ideas, Inc. Power Partners, and Modern Healthcare’s Innovators. Carrot’s global workforce has been acknowledged with several accolades, including Fortune’s Best Workplaces in Healthcare, Great Place to Work, and Age-Friendly Employer certifications. Carrot is regularly featured in media reporting on issues related to the future of work, women in leadership, and healthcare innovation, including MSNBC, The Economist, Bloomberg, The Wall Street Journal, CNBC, National Public Radio, Harvard Business Review, and more. Learn more at carrotfertility.com.
+To apply:
+https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [2]',NULL,'','','','','new','2026-12-07T07:01:42Z','2026-12-07T07:01:42Z','',0);
+INSERT INTO "jobs" VALUES(891,'995566e783236066db1d6fef38502c5c5f83f40c','Senior Data Engineer','Mercury','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/mercury-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In October 1964, nine days before the Tokyo Olympics opened, Japan started running bullet trains between Tokyo and Osaka. The old line between the two cities was already full. Instead of patching it, Japan''s engineers built a new one beside it, with wider track, no road crossings, and a fence the whole way. At those speeds, a driver couldn''t safely read signals beside the track, so the signals moved into the cab, and the train braked itself if it went too fast. More than sixty years later, the','Headquarters:
+San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
+In October 1964, nine days before the Tokyo Olympics opened, Japan started running bullet trains between Tokyo and Osaka. The old line between the two cities was already full. Instead of patching it, Japan''s engineers built a new one beside it, with wider track, no road crossings, and a fence the whole way. At those speeds, a driver couldn''t safely read signals beside the track, so the signals moved into the cab, and the train braked itself if it went too fast. More than sixty years later, the Shinkansen carries hundreds of thousands of people a day, and no passenger has ever died in a Shinkansen derailment or collision.
+Good platforms are built for the traffic that''s coming, and they don''t leave safety up to whoever is driving.
+Where we''re going
+Mercury''s data team helps the company do three things: understand what happened and why, act on it, and predict what comes next. More and more, agents do that work alongside people. They answer questions from our data, write the code that shapes it, push signals into the tools where decisions get made, and run models inside our product for customers. We expect agents'' use of our data to grow many times over in the next few years.
+Data Engineering & Platform builds what all of that runs on: one trusted layer for understanding the business, reliable paths that put data back into the product, and an ML platform that makes models as dependable as everything else customers touch. Governance sits underneath all three. Mercury is becoming a bank, so whether a person or an agent did the work, we need to be able to show how it was done.
+The role
+We''re hiring senior data engineers to build and run the platform under all of it, sized for the growth in agent traffic we expect and safe enough for a bank. Everyone in this role shares a core. Each hire also brings a focus:
+platform and infrastructure
+, or
+governance and data protection
+. Tell us which one fits you best, or if you''re drawn to both.
+What everyone does:
+Build and run the data platform:
+infrastructure as code, pipelines, CI/CD, observability, and runbooks, even when AI writes much of the code
+Treat agents as first-class users:
+every person and agent acting as themselves, with the right access, and a record of what they did
+Make the safe path the easy path:
+security and data protection built into the platform, not bolted on afterward
+Close the loop back into the product:
+get warehouse data and model output to the product services and customer-facing agents that need it
+Platform and infrastructure focus:
+Own the infrastructure under our data platform:
+cloud infrastructure, orchestration, and the services our pipelines, ML platform, and agents run on
+Move data fast and reliably:
+near real-time replication from our core systems, streaming events, and every new source easier to add than the last
+Own the platform our data agents run on:
+how they''re deployed, what they''re allowed to do, and how we know what they did
+Governance and data protection focus:
+Design access for a world of agents:
+least privilege for every person and agent, without slowing anyone down
+Protect sensitive data by default:
+classification that drives enforcement automatically, in the platform and in CI
+Own the data side of becoming a bank:
+privacy, retention, deletion, and the evidence auditors and regulators expect, proven continuously instead of once a year
+Set the standard for AI and models:
+how agents and models use data, and the lineage that traces any decision back to its source
+You might be a good fit if you:
+Have 4+ years building and operating production data systems, and were the one who got paged when they broke
+Write strong Python and SQL, and have worked in a cloud warehouse (Snowflake ideal)
+Write infrastructure and policy as code, in a way agents can contribute to
+Think about security by default
+Use coding agents every day and can tell us exactly where you don''t trust them
+See systems, not tickets, and can explain a design to a data scientist, a security engineer, and a product manager in the same week
+For the platform focus,
+you also know AWS and containers well, and you''ve built or run streaming or change data capture pipelines
+For the governance focus,
+you''ve designed and run access control for a cloud warehouse, you know identity well (SSO, OAuth, group-based provisioning), and you''ve built controls in a regulated industry that an auditor accepted
+If this role interests you, we invite you to explore our public demo at demo.mercury.com.
+Mercury values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.
+#LI-GC1
+Total Rewards
+The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.
+Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.
+Our target new hire base salary ranges for this role are the following
+:
+US employees (any location):
+$207,000
+—
+$250,900 USD
+Canadian employees (any location):
+$189,700
+—
+$237,100 CAD
+To apply:
+https://weworkremotely.com/remote-jobs/mercury-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [0]',NULL,'','','','','new','2026-12-07T07:01:42Z','2026-12-07T07:01:42Z','',0);
+INSERT INTO "jobs" VALUES(892,'d7a4073f5ad50bde3d40916901da1815f470d49e','Senior Software Engineer, Interoperability','Clover Health','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: Remote - USA Clover is reinventing health insurance by working to keep people healthier. We value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all backgrounds and swaths of life to help build the future of healthcare. Clover''s engineering team is empathetic, caring, and supportive. We are deliberate and self-reflective about the engineering team and culture that we are building, seeking engineers that are not only strong in their own aptitudes but care deeply about supporting each other''s growth. We are looking for seni','Headquarters:
+Remote - USA
+Clover is reinventing health insurance by working to keep people healthier.
+We value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all backgrounds and swaths of life to help build the future of healthcare. Clover''s engineering team is empathetic, caring, and supportive. We are deliberate and self-reflective about the engineering team and culture that we are building, seeking engineers that are not only strong in their own aptitudes but care deeply about supporting each other''s growth.
+We are looking for senior software engineers that want to solve many different kinds of problems. You will work with other engineers, data scientists, and healthcare professionals and build tools to improve the health of real people.
+As a Senior Software Engineer, you will:
+Be responsible for simplifying the complexities of healthcare by building systems that multiply human efforts.
+Build and maintain production software that implements healthcare interoperability standards such as FHIR and HL7:
+Develop and test the APIs, services, and data pipelines that work with FHIR resources and HL7 messages.
+Translate standards and implementation guides into code, data models, validation logic, and automated tests.
+Preserve clinical meaning and data quality as information moves between systems.
+Master new tools and technologies to solve problems and move our goals forward.
+Help the team define and maintain development practices that let us iterate quickly while maintaining quality — including writing tests and documenting key implementations.
+Work with Product Managers and operational staff to develop new features.
+You should get in touch if:
+You have hands-on experience building production software with FHIR and HL7.
+You have been a Software Engineer for 5+ years and have experience in Python, Javascript, or Go.
+You have experience writing SQL queries in Postgres, MySQL, BigQuery, Snowflake, or other database systems.
+You are comfortable working as a data engineer cleaning, normalizing, and improving data quality.
+You can create and call Restful APIs, experience with gRPC is a plus.
+You have experience working with cloud services such as GCP or AWS
+You will love this job if:
+You are excited by big, complicated problems and try to solve them with pragmatic, well-engineered solutions. You have a natural
+curiosity
+that drives you to find out how things work and if they can work better.
+You enjoy working in a
+fluid, collaborative
+environment, defining and owning priorities that add to our larger goals. You can bring clarity to ambiguity while remaining open-minded to new information that might change your mind.
+You are
+not hesitant
+to jump in to help fix things that are broken and you feel great responsibility to make sustainable systems. You are happy to fill in the gaps to reach a goal where necessary, even if it does not always fit your job description.
+You have a
+genuine
+interest in what good technology can do to help people and have a positive attitude about tackling hard problems in an important industry.
+Benefits Overview
+:
+Financial Well-Being
+: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.
+Physical Well-Being
+: We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.
+Mental Well-Being
+: We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.
+Professional Development
+: We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.
+Additional Perks:
+Reimbursement for office setup expenses
+Flexibility to work from home, enabling collaboration with global teams
+Paid parental leave for all new parents
+And much more!
+About Counterpart Health:
+In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians'' workflows to help support the earlier diagnosis and management of chronic conditions.
+Years later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.
+With an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.
+Counterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people''s lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone''s responsibility.
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an
+E-Verify [0]
+company.
+Final pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.
+A reasonable estimate of the base salary range for this role is:
+$169,200
+—
+$220,000 USD
+To apply:
+https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [1]',NULL,'','','','','new','2026-12-07T07:01:42Z','2026-12-07T07:01:42Z','',0);
+INSERT INTO "jobs" VALUES(893,'290231f7856fbdff59e9c314ec9c3a8d8c766b4d','Senior Software Engineer, Agentic AI','Clover Health','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: Remote - USA Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover''s engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other''s growth. We are looking for a senior software engineer to make Counterpart Health''s existi','Headquarters:
+Remote - USA
+Clover is reinventing health insurance by working to keep people healthier.
+We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover''s engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other''s growth.
+We are looking for a senior software engineer to make Counterpart Health''s existing customer-facing platform agentic. You will build applied AI systems that retrieve relevant information, call tools, and help healthcare users complete meaningful work. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience.
+As a Senior Software Engineer, you will:
+Simplify the complexities of healthcare by building systems that multiply human efforts.
+Build and maintain customer-facing agentic AI software, with ownership from data ingestion through to the user interface.
+Develop retrieval-augmented generation, or RAG, pipelines for ingestion, ETL, storage, indexing, retrieval, and context assembly.
+Build agent workflows that call tools and use application services, with clear permissions, execution limits, and human review where needed.
+Choose models, storage, retrieval, and orchestration patterns based on product needs and measured results.
+Protect PHI and tenant boundaries across data, prompts, retrieval, tools, and outputs in a HIPAA-regulated environment.
+Use customer feedback and failure analysis to improve answers and tool execution.
+Measure and improve quality, reliability, latency, and cost.
+Master new tools and technologies to solve concrete user problems while keeping the system simple enough for the team to maintain and operate.
+Help the team define development practices that support fast iteration and quality, including tests and documentation of key implementations.
+Work with Product Managers and operational staff to choose useful workflows, define success, and deliver features to customers.
+You should get in touch if:
+You have personally owned a production agentic system used by external customers. You can explain your contribution across ingestion, ETL, storage, retrieval, the tool-calling loop, inference, and UI integration.
+You have used evaluations to improve a live system. Can explain the test data, failure categories, release criteria, and limits of automated or LLM-as-judge scoring.
+You bring senior software engineering experience and can write, test, debug, and operate the application code behind an AI feature. Python and TypeScript or JavaScript experience are useful, as is comparable experience in another production language.
+You have experience with SQL, APIs, data pipelines, and cloud services such as GCP or AWS.
+You have handled practical LLM limitations, such as context-window limits, unsupported answers, retrieval failures, and incorrect tool calls.
+Experience with healthcare or another regulated industry is a plus. Experience with tools such as LangGraph, Langfuse, pgvector, or OpenSearch is useful, but we care more about your engineering decisions and production results than a particular framework. Using AI coding assistants, building demos, or shipping internal tools alone does not meet the production AI experience required for this role.
+You will love this job if:
+You are curious about how systems work and use pragmatic engineering to solve complicated problems. You test whether an AI approach improves the workflow and use simpler software when it is the better choice.
+You enjoy a collaborative environment where you help define priorities and own delivery. You bring clarity to ambiguity and change your view when new evidence calls for it.
+You take responsibility for what reaches customers. You investigate broken behavior, fix the cause, and improve the tests and evaluations that should catch it.
+You care about what good technology can do for people and want to work with healthcare professionals on tools they can trust.
+Benefits Overview
+:
+Financial Well-Being
+: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.
+Physical Well-Being
+: We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.
+Mental Well-Being
+: We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.
+Professional Development
+: We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.
+Additional Perks:
+Reimbursement for office setup expenses
+Flexibility to work from home, enabling collaboration with global teams
+Paid parental leave for all new parents
+And much more!
+About Counterpart Health:
+In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians'' workflows to help support the earlier diagnosis and management of chronic conditions.
+Years later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.
+With an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.
+Counterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people''s lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone''s responsibility.
+#LI-REMOTE
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an
+E-Verify [0]
+company.
+Final pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.
+A reasonable estimate of the base salary range for this role is:
+$169,200
+—
+$220,000 USD
+To apply:
+https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [1]',NULL,'','','','','new','2026-12-07T07:01:42Z','2026-12-07T07:01:42Z','',0);
+INSERT INTO "jobs" VALUES(894,'bec5efbd023d54c9638124ea1a1e2b841af6b1a3','Staff Software Engineer, Identity Platform','Maven Clinic','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world''s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women''s and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform,','Headquarters:
+New York, NY; Remote, US (Hub cities)
+Maven Clinic is the world''s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women''s and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company''s Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com
+An award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:
+TIME 100 Most Influential Companies (2023, 2026)
+Fortune Change the World (2024)
+CNBC Disruptor 50 List (2022, 2023, 2024)
+Fortune Best Workplaces for Millennials (2024)
+Fortune Best Workplaces in Health Care (2024)
+Fast Company Most Innovative Companies (2020, 2023)
+Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)
+About the Role
+As a staff level software engineer at Maven Clinic, you will be responsible for driving the technical vision and roadmap for our Identity Platform. You will lead the design, development, and maintenance of highly scalable, performant, and reliable authentication and authorization systems that secure access across Maven''s growing product and platform ecosystem. You will work closely with cross-functional teams to ensure the delivery of high-quality identity solutions that meet the needs of our customers and adhere to Maven''s quality and security standards.
+As a Staff Software Engineer at Maven, you will:
+Lead the design, development, and maintenance of highly scalable, performant, and reliable authentication and authorization systems, including login flows, session management, token issuance, and access control.
+Propose, design, develop and implement cloud-based identity solutions that ensure the agility, flexibility, and scalability of our auth infrastructure including SSO, MFA, and federated identity integrations.
+Own and evolve Maven''s auth platform, setting standards for how authentication and authorization are implemented consistently across services and client applications.
+Drive technical design discussions and provide guidance to team members on best practices, coding standards, and architecture principles for security-sensitive systems.
+Collaborate with and lead cross-functional teams — including product, security, and compliance — to drive the development of new auth features and ensure they meet the needs of our customers and adhere to Maven''s quality standards.
+Mentor and guide mid-level engineers, helping to develop their technical skills and cultivate a culture of continuous learning and improvement.
+Identify and evaluate emerging technologies, tools, and trends in identity and access management that can drive innovation and improve the efficiency and effectiveness of our engineering processes.
+We''re looking for you to bring:
+Bachelor''s or Master''s degree in Computer Science or related field, or equivalent experience.
+Minimum of 8 years of experience in backend development, with a proven track record of building highly scalable, performant, and reliable systems — including at least 3 years focused on authentication, authorization, or identity management.
+Deep expertise in modern auth protocols and standards: OAuth 2.0, OpenID Connect (OIDC), SAML, JWT, and MFA/passwordless flows.
+Experience designing and implementing complex distributed systems, including microservices architecture, containerization, and orchestration.
+Strong expertise in developing cloud-based solutions, with hands-on experience in one or more cloud platforms (AWS, Google Cloud, Azure, etc.), including infrastructure as code and serverless architectures.
+Experience building distributed systems with microservices and relational and NoSQL databases, with a strong understanding of secure data handling for PII and credentials.
+Familiarity with security and compliance requirements relevant to identity systems (SOC 2, HIPAA, or similar) is a plus.
+Experience leading technical design discussions and providing guidance on best practices, coding standards, and architecture principles.
+Strong problem-solving and analytical skills, with a proven ability to deliver high-quality code in a fast-paced environment.
+Excellent collaboration and communication skills, with a demonstrated ability to work effectively with cross-functional teams and mentor junior engineers.
+The base salary range for this role is $230,000 - $270,000 per year. You will also be entitled to receive equity and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.
+Maven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.
+At Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.
+Benefits That Work For You
+Our benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:
+Maven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.
+Whole-self care through wellness partnerships
+Hybrid work, in office meals, and work together days
+16 weeks 100% paid parental leave and new parent stipend (for Mavens who''ve been with us for 1 year+)
+Annual professional development stipend and access to a personal career coach through Maven for Mavens
+401K matching for US-based employees, with immediate vesting
+These benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.
+Maven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone.
+If you receive a scam issue or a security issue involving Maven Clinic please notify us at:
+security@mavenclinic.com
+.
+For general and additional inquiries, please contact us at
+careers@mavenclinic.com
+.
+To apply:
+https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [0]',NULL,'','','','','new','2026-12-07T07:01:42Z','2026-12-07T07:01:42Z','',0);
+INSERT INTO "jobs" VALUES(895,'4f8fcbbb41ad843c3535d2b5dd1560c9ac956fc4','Senior Software Engineer','Clover Health','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions. We are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with developers, data scientists, healthcare professionals, and product managers to build tools that improve','Headquarters:
+Remote - USA
+At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions.
+We are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with developers, data scientists, healthcare professionals, and product managers to build tools that improve real-world health outcomes.
+As a Senior Software Engineer, you will:
+Simplify the complexities of healthcare by building scalable, efficient systems that enhance human efforts.
+Stay up-to-date with new tools and technologies to solve challenges and advance our goals.
+Help define and maintain development practices that enable fast iteration while ensuring quality, including writing tests and documenting key implementations.
+Collaborate with Product Managers and operational teams to conceptualize and develop new features.
+You should get in touch if:
+You have 5+ years of experience as a Software Engineer with proficiency in Python, Ruby, Go, C, or Java.
+You approach building and maintaining systems with maturity, rigor, and attention to scalability.
+you are comfortable working across different technical systems and concerns.
+You have experience building and refactoring complex (often distributed) systems.
+Benefits Overview
+:
+Financial Well-Being
+: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.
+Physical Well-Being
+: We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.
+Mental Well-Being
+: We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.
+Professional Development
+: We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.
+Additional Perks:
+Reimbursement for office setup expenses
+Flexibility to work from home, enabling collaboration with global teams
+Paid parental leave for all new parents
+And much more!
+About Counterpart Health:
+In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians'' workflows to help support the earlier diagnosis and management of chronic conditions.
+Years later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.
+With an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.
+Counterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people''s lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone''s responsibility.
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an
+E-Verify [0]
+company.
+Final pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.
+A reasonable estimate of the base salary range for this role is:
+$169,200
+—
+$220,000 USD
+To apply:
+https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [1]',NULL,'','','','','new','2026-12-07T07:01:42Z','2026-12-07T07:01:46Z','',0);
+INSERT INTO "jobs" VALUES(896,'cefb2e75bf626e7f9d1252bf186f95020b624cd8','Senior Software Developer - Canada','Clover Health','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: Remote - Canada This posting is for an existing vacancy. At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions. We are looking for a Senior Software Developer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build t','Headquarters:
+Remote - Canada
+This posting is for an existing vacancy.
+At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions.
+We are looking for a Senior Software Developer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build tools that drive real change in healthcare. You won''t just write code to spec — you''ll understand the business problem, engage with stakeholders, and shape the solution.
+As a Senior Software Developer, you will:
+Simplify the complexities of healthcare by building systems that enhance human efforts. Understand the business context behind what you build — why it matters, who it serves, and how it connects to outcomes.
+Exercise agency: make informed technical and product decisions on your own to advance outcomes. Take ownership of your work from problem understanding through delivery and measurement.
+Stay up-to-date with new tools and technologies to solve challenges and advance our goals.
+Adopt and evangelize AI both in your own work and in the solutions you build.
+Help define and maintain development practices that enable fast iteration while ensuring quality, including writing tests and documenting key implementations.
+Collaborate with Product Managers and operational teams to conceptualize and develop new features. Engage directly with users and stakeholders to understand their needs — don''t wait for requirements to be handed to you.
+You should get in touch if:
+You have 5+ years of experience in software with proficiency in one or more common languages, and are also familiar with various databases and web frontend technology.
+You know how to build systems with AI agents as your partners and team members, and are passionate about the impact AI can have in technology.
+You approach building and maintaining systems with maturity, rigor, and attention to scalability.
+You are comfortable working across different technical systems and concerns.
+You have experience building and refactoring complex (often distributed) systems.
+You care about outcomes, not just output. You want to understand the "why" behind what you build and can connect your work to business and user impact.
+We''re hiring Software Developers across multiple teams at Clover and Counterpart Health— our recruiting team will assess your background and connect you with the best-fit opportunity. You''ll learn more about the specific team and interview process as you move through the process.
+Benefits Overview
+:
+Financial Well-Being
+: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.
+Physical Well-Being
+: We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.
+Mental Well-Being
+: We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.
+Professional Development
+: We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.
+Additional Perks:
+Reimbursement for office setup expenses
+Flexibility to work from home, enabling collaboration with global teams
+Paid parental leave for all new parents
+And much more!
+About Counterpart Health:
+In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians'' workflows to help support the earlier diagnosis and management of chronic conditions.
+Years later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.
+With an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.
+Counterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people''s lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone''s responsibility.
+#LI-REMOTE
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an
+E-Verify [0]
+company.
+Final pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc. A reasonable estimate of the base salary range for this role is: CAD 134,000 - 175,000.
+To apply:
+https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [1]',NULL,'','','','','new','2026-12-07T07:01:43Z','2026-12-07T07:01:46Z','',0);
+INSERT INTO "jobs" VALUES(897,'f454d914166be8718259ee7773da8c43dd6690fc','Senior Software Developer, Agentic AI - Canada','Clover Health','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover''s engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other''s growth. We are looking for a senior software developer to make Counterpart Health''s ex','Headquarters:
+Remote - Canada
+Clover is reinventing health insurance by working to keep people healthier.
+We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover''s engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other''s growth.
+We are looking for a senior software developer to make Counterpart Health''s existing customer-facing platform agentic. You will build applied AI systems that retrieve relevant information, call tools, and help healthcare users complete meaningful work. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience.
+As a Senior Software Developer, you will:
+Simplify the complexities of healthcare by building systems that multiply human efforts.
+Build and maintain customer-facing agentic AI software, with ownership from data ingestion through to the user interface.
+Develop retrieval-augmented generation, or RAG, pipelines for ingestion, ETL, storage, indexing, retrieval, and context assembly.
+Build agent workflows that call tools and use application services, with clear permissions, execution limits, and human review where needed.
+Choose models, storage, retrieval, and orchestration patterns based on product needs and measured results.
+Protect PHI and tenant boundaries across data, prompts, retrieval, tools, and outputs in a HIPAA-regulated environment.
+Use customer feedback and failure analysis to improve answers and tool execution.
+Measure and improve quality, reliability, latency, and cost.
+Master new tools and technologies to solve concrete user problems while keeping the system simple enough for the team to maintain and operate.
+Help the team define development practices that support fast iteration and quality, including tests and documentation of key implementations.
+Work with Product Managers and operational staff to choose useful workflows, define success, and deliver features to customers.
+You should get in touch if:
+You have personally owned a production agentic system used by external customers. You can explain your contribution across ingestion, ETL, storage, retrieval, the tool-calling loop, inference, and UI integration.
+You have used evaluations to improve a live system. Can explain the test data, failure categories, release criteria, and limits of automated or LLM-as-judge scoring.
+You bring senior software engineering experience and can write, test, debug, and operate the application code behind an AI feature. Python and TypeScript or JavaScript experience are useful, as is comparable experience in another production language.
+You have experience with SQL, APIs, data pipelines, and cloud services such as GCP or AWS.
+You have handled practical LLM limitations, such as context-window limits, unsupported answers, retrieval failures, and incorrect tool calls.
+Experience with healthcare or another regulated industry is a plus. Experience with tools such as LangGraph, Langfuse, pgvector, or OpenSearch is useful, but we care more about your engineering decisions and production results than a particular framework. Using AI coding assistants, building demos, or shipping internal tools alone does not meet the production AI experience required for this role.
+You will love this job if:
+You are curious about how systems work and use pragmatic engineering to solve complicated problems. You test whether an AI approach improves the workflow and use simpler software when it is the better choice.
+You enjoy a collaborative environment where you help define priorities and own delivery. You bring clarity to ambiguity and change your view when new evidence calls for it.
+You take responsibility for what reaches customers. You investigate broken behavior, fix the cause, and improve the tests and evaluations that should catch it.
+You care about what good technology can do for people and want to work with healthcare professionals on tools they can trust.
+Benefits Overview
+:
+Financial Well-Being
+: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.
+Physical Well-Being
+: We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.
+Mental Well-Being
+: We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.
+Professional Development
+: We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.
+Additional Perks:
+Reimbursement for office setup expenses
+Flexibility to work from home, enabling collaboration with global teams
+Paid parental leave for all new parents
+And much more!
+About Counterpart Health:
+In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians'' workflows to help support the earlier diagnosis and management of chronic conditions.
+Years later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.
+With an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.
+Counterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people''s lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone''s responsibility.
+#LI-REMOTE
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an
+E-Verify [0]
+company.
+To apply:
+https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [1]',NULL,'','','','','new','2026-12-07T07:01:43Z','2026-12-07T07:01:43Z','',0);
+INSERT INTO "jobs" VALUES(898,'fc746df121a18a2a24cf75b515b50e210df1bcfe','Staff Software Engineer, AI/ML','Maven Clinic','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs','wwr','Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world''s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women''s and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform,','Headquarters:
+New York, NY; Remote, US (Hub cities)
+Maven Clinic is the world''s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women''s and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company''s Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com
+An award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:
+TIME 100 Most Influential Companies (2023, 2026)
+Fortune Change the World (2024)
+CNBC Disruptor 50 List (2022, 2023, 2024)
+Fortune Best Workplaces for Millennials (2024)
+Fortune Best Workplaces in Health Care (2024)
+Fast Company Most Innovative Companies (2020, 2023)
+Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)
+As a Staff ML/AI Engineer at Maven, you will:
+Design, build, and deploy end-to-end AI-powered solutions using AI models (e.g., OpenAI, Gemini) and modern orchestration techniques such as RAG, multi-call prompting, and agent frameworks to power intelligent product experiences.
+Work with product, data, and engineering teams to turn rich healthcare data into actionable insights and intelligent workflows that improve the care journey for both members and providers.
+Develop robust ML pipelines and platform components that enable model experimentation, fine-tuning, training from scratch when needed, and deployment in production environments — with a strong focus on scalability, safety, and performance.
+Collaborate cross-functionally to prototype and productionize AI-driven features such as personalization, care routing, decision support, and summarization.
+Drive architecture discussions and technical decision-making across AI/ML systems, promoting best practices in coding, design, and evaluation of AI models.
+Mentor engineers and data scientists across the organization, fostering a strong culture of curiosity, experimentation, and AI fluency.
+Stay on the pulse of the evolving LLM and applied AI landscape, continuously exploring how to bring cutting-edge advancements into Maven’s platform.
+We''re looking for you to bring:
+A strong track record in either:
+Building AI-powered applications using foundation models and orchestration techniques (e.g., RAG, agents, LangChain, vector search), or
+Deep experience as a data scientist working across the data science lifecycle — from understanding messy, complex datasets to training or fine-tuning models that deliver measurable business impact.
+Experience integrating and deploying foundation models via platforms like OpenAI, Google Vertex AI, or similar.
+A clear understanding of how to work with health-related datasets, including user behavior, care journeys, health profiles, and provider interactions.
+Fluency in Python and experience with backend or platform engineering in one or more additional languages (Go, Java, etc.).
+Familiarity with cloud-native systems (e.g., containerization, orchestration, distributed systems) and how to operationalize AI solutions within them.
+Experience with data preprocessing, feature engineering, model evaluation, and end-to-end ML deployment workflows.
+A collaborative mindset, strong communication skills, and a passion for using AI to improve healthcare outcomes.
+Bachelor''s or Master''s degree in Computer Science or related field, or equivalent experience.
+Minimum of 8 years of experience in backend development, platform architecture and ML/AI platform or products, with a proven track record of building highly scalable, performant, and reliable systems with modem technologies.
+The base salary range for this role is $220,000 - $300,000 per year. You will also be entitled to receive equity and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.
+Maven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.
+At Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.
+Benefits That Work For You
+Our benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:
+Maven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.
+Whole-self care through wellness partnerships
+Hybrid work, in office meals, and work together days
+16 weeks 100% paid parental leave and new parent stipend (for Mavens who''ve been with us for 1 year+)
+Annual professional development stipend and access to a personal career coach through Maven for Mavens
+401K matching for US-based employees, with immediate vesting
+These benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.
+Maven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone.
+If you receive a scam issue or a security issue involving Maven Clinic please notify us at:
+security@mavenclinic.com
+.
+For general and additional inquiries, please contact us at
+careers@mavenclinic.com
+.
+To apply:
+https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs [0]',NULL,'','','','','new','2026-12-07T07:01:43Z','2026-12-07T07:01:43Z','',0);
+INSERT INTO "jobs" VALUES(899,'894bfcd6154504770eab57fe2ea4d0b3f7cdb6c4','Senior Frontend Software Engineer, Consumer Engineering','Reddit','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs','wwr','Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com [0] . The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly ','Headquarters:
+Remote - United States
+Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit
+www.redditinc.com [0]
+.
+The
+Reddit Consumer Engineering
+organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Product Frontend Engineers in Consumer Engineering partner directly with Product Managers, Designers, Data Scientists, ML Engineers, and Frontend Engineers to build, experiment with, and scale features that power how hundreds of millions of users discover, join, navigate, and engage with Reddit.
+This centralized role hires across several high-impact consumer teams, including:
+Core Product & Feeds:
+Home Experience, Recommendations & Content Discovery, Contribution
+Community & Presence:
+Reddit Pro, Youth Experience & Teen Safety, Creator Tools
+Growth & Engagement:
+Authentication, Notifications, Social Sharing, SEO, Onboarding.
+Monetization & Conversion:
+Paid User Acquisition, Conversion Funnel Optimization
+Identity & Security:
+Account Management, Trust & Safety
+What You’ll Do
+Product & Engineering Execution:
+Partner closely with cross-functional partners in product, design, and platform engineering to execute on product strategy and build novel, user-centric media features.
+Full-Lifecycle Development:
+Drive the complete development lifecycle—from technical design and architectural proposals to implementation, unit/integration testing, experimentation, performance analysis, and deployment.
+Quality & Velocity:
+Move fast while maintaining high quality standards through thorough code reviews, detailed design doc evaluations, and constructive feedback on product specs and UI mocks.
+Mentorship & Engineering Standards:
+Help establish developer workflows, champion best practices, and mentor junior and mid-level engineers to elevate technical excellence across the team.
+Who You Are
+Product-Minded Engineer:
+You bridge the gap between technical metrics and user experience, understanding how low-level optimizations impact real-world user engagement and product quality.
+Pragmatic Builder:
+You strike the right balance between rapid iteration and architectural rigor, delivering scalable solutions without getting bogged down by unnecessary processes.
+Effective Collaborator:
+You excel in communicating complex technical concepts clearly to both technical and non-technical stakeholders.
+Continuous Learner:
+You have a deep curiosity for emerging technologies and actively keep up with modern industry trends, standards, and performance optimizations.
+Technical Qualifications
+Frontend Expertise:
+Strong proficiency in modern web stacks, including JavaScript, TypeScript, React, and Next.js, with a proven track record of translating complex designs into responsive, production-grade applications.
+API & System Design:
+Demonstrated experience designing, building, and maintaining robust APIs using protocols such as REST, GraphQL, gRPC, HTTP, or Thrift basics.
+Education:
+Bachelor’s degree in Computer Science, a related technical field, or equivalent practical experience.
+Benefits:
+Comprehensive Healthcare Benefits and Income Replacement Programs
+401k with Employer Match
+Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
+Family Planning Support
+Gender-Affirming Care
+Mental Health & Coaching Benefits
+Flexible Vacation & Paid Volunteer Time Off
+Generous Paid Parental Leave
+#LI-remote
+Pay Transparency:
+This job posting may span more than one career level.
+In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit
+https://www.redditinc.com/careers/ [1]
+.
+To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.
+The base salary range for this position is:
+$190,800
+—
+$267,100 USD
+In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
+During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our
+Candidate Privacy Policy for Potential Employees and Contractors [2]
+.
+Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
+To apply:
+https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs [3]',NULL,'','','','','new','2026-12-07T07:01:46Z','2026-12-07T07:01:46Z','',0);
+INSERT INTO "jobs" VALUES(900,'2a46efe588ee3a2aa9f4b270f2a9a2adbda283e8','Senior Frontend Software Engineer, Web Vault','Keeper Security','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs','wwr','Headquarters: Remote, US Description Keeper Security is hiring an experienced Senior Software Engineer to join our Vault team. In this role, you will help design and build modern, high-performance web and Electron-based desktop applications that secure data for millions of users worldwide. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA area. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Joi','Headquarters:
+Remote, US
+Description
+Keeper Security is hiring an experienced Senior Software Engineer to join our Vault team. In this role, you will help design and build modern, high-performance web and Electron-based desktop applications that secure data for millions of users worldwide. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA area.
+Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and play a key role in evolving one of our core products.
+About Keeper
+Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM®, is an AI-enabled, cloud-native platform that protects all users, devices and infrastructure from cyber attacks. Recognized for its innovation in the Gartner Magic Quadrant for Privileged Access Management (PAM), Keeper secures passwords and passkeys, infrastructure secrets, remote connections and endpoints with role-based enforcement policies, least privilege and just-in-time access. Learn why Keeper is trusted by leading organizations to defend against modern adversaries at KeeperSecurity.com.
+About the Job
+As a Senior Software Engineer on the Vault team, you will architect and deliver features across Keeper’s Web Vault. You will collaborate closely with Product, UX, Backend, QA and Security teams to ensure Vault remains secure, performant and intuitive. This is primarily a web application engineering role with a strong focus on React, TypeScript and modern frontend architecture. Experience with Electron, C++ or native desktop integrations is helpful but not required.
+Responsibilities
+Architect and implement modern, scalable web interfaces using React, Redux and TypeScript
+Design and deliver features across Keeper’s Web Vault
+Integrate with RESTful APIs while adhering to Keeper’s zero-knowledge and zero-trust security principles
+Optimize application performance, including rendering efficiency, bundle size, memory usage and responsiveness
+Collaborate with UX, Product, Backend, QA and Security teams to deliver secure, high-quality user experiences
+Lead code reviews, promote engineering best practices and mentor less experienced engineers
+Participate in CI/CD, automated testing and release processes to improve product quality and reliability
+Troubleshoot complex frontend, browser and integration issues across supported environments
+Use AI-assisted development tools such as Claude, ChatGPT, GitHub Copilot or similar platforms to improve coding, debugging, testing, technical research and documentation
+Requirements
+7+ years of professional software engineering experience with a strong focus on frontend or web application development
+Strong expertise in React, Redux and JavaScript/TypeScript
+Strong understanding of modern frontend architecture, state management and component design
+Experience building and maintaining complex web applications
+Deep understanding of performance optimization, accessibility and cross-browser compatibility
+Experience integrating frontend applications with RESTful APIs and backend services
+Experience with Git, CI/CD pipelines and automated testing frameworks
+Strong debugging and troubleshooting skills across modern web environments
+Strong communication and collaboration skills
+Ability and willingness to use AI-assisted tools effectively to improve software development, debugging, testing and technical documentation
+Bachelor’s degree in Computer Science, Engineering or a related field, or equivalent practical experience
+Due to this role’s involvement in GovCloud environments, qualified candidates must be a U.S. Person, defined as a U.S. citizen or lawful permanent resident
+Preferred Qualifications
+Experience building security, identity, password management or other security-sensitive web applications
+Experience with Electron-based desktop applications
+Familiarity with C++ and/or Objective-C for native integrations
+Experience with Node-API/N-API or similar native integration technologies
+Familiarity with zero-knowledge, zero-trust or encryption-focused application architectures
+Experience with accessibility standards and secure client-side development practices
+Benefits
+Medical, Dental & Vision (inclusive of domestic partnerships)
+Employer Paid Life Insurance & Employee/Spouse/Child Supplemental life
+Voluntary Short/Long Term Disability Insurance
+401K (Roth/Traditional)
+A generous PTO plan that celebrates your commitment and seniority (including paid Bereavement/Jury Duty, etc)
+Above market annual bonuses
+Keeper Security, Inc. is an equal opportunity employer and participant in the U.S. Federal E-Verify program. We celebrate diversity and are committed to creating an inclusive environment for all employees.
+Classification: Exempt
+Keeper Candidate Privacy Notice
+This notice explains how Keeper Security processes your personal data during recruitment. Depending on the role and location, the Controller of personal data (the organization responsible for determining why and how personal data is processed) will be Keeper Security Inc. (US), Keeper Security EMEA Ltd. (Ireland), or Keeper Security APAC K.K (Japan).
+1.
+Data We Collect
+Information You provide:
+Contact details, CV/resume, cover letter
+Employment history, qualifications, work eligibility
+Application responses and uploaded documents
+Information We generate:
+Interview notes, assessments, communications
+Scheduling information
+Information From Others:
+Recruiter/referral information who submit your profile
+References (with your consent, before final offer)
+Public professional profiles
+Background verification (post offer)
+Voluntary Diversity and Equal Opportunity Information
+We may ask you to voluntarily provide diversity information including race/ethnicity, gender, disability status and veteran status (US). Providing this information is optional and Keeper collects this data in order to comply with EEOC and similar requirements
+2.
+How We Use Your Data
+Assess your application and suitability
+Manage interviews and recruitment workflow
+Consider you for other/future roles (we may seek your consent to keep your information on our systems beyond the retention period specified)
+Comply with employment law obligations
+3.
+Legal Basis
+Legitimate Interests (recruitment management, security and integrity of the hiring process)
+Contracting steps (for progressed candidates)
+Legal and regulatory compliance obligations; explicit consent where required
+4.
+Who We Share Information With
+Internal:
+HR, hiring managers, interviewers*, IT support for system administration
+*Note - diversity and equal opportunity data is not shared with hiring managers.
+Third Parties:
+Service providers who assist with:
+Applicant tracking, recruitment systems and assessment providers
+Background verification vendors (post offer)
+Recruitment agencies (where applicable)
+Tools to support communication, collaboration and to securely store your data
+Keeper ensures that all our third parties are contractually bound to protect your personal data with adequate safeguards in place.
+5.
+International Transfers
+Your data may be accessed by Keeper entities globally as needed for the purposes of hiring and decision making. We protect any such data transfer between Keeper entities using appropriate safeguards under applicable data protection laws.
+6.
+Security
+We implement appropriate technical and organizational measures to protect your data, consistent with our industry leading security standards.
+7.
+Retention
+We keep your data for 24 months from your last application activity, then delete or anonymize it.
+Exceptions:
+You opt into our talent database for further retention by providing consent (extended retention)
+You''re hired (transfers to employee records)
+8.
+Your Rights
+You have the following rights and can contact us at the email below to exercise them:
+Access, correct, or delete your data, subject to applicable law and retention requirements
+Object to or restrict processing
+Withdraw consent (where applicable)
+Request data portability
+Lodge a complaint with your data protection authority
+If you become an employee, your rights regarding your employee record are governed by our internal Employee Privacy Notice and certain data will be retained as required under relevant laws such as employment or tax law.
+When you request access to your personal data, some information may be redacted if it includes the personal data of other individuals or information that we must protect in order to preserve their privacy rights.
+9.
+Automated Decisions
+Keeper does not make hiring decisions using solely automated processing.
+10.
+Contact
+- Candidates can send privacy questions to: privacy@keepersecurity.com
+To apply:
+https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs [0]',NULL,'','','','','new','2026-12-07T07:01:46Z','2026-12-07T07:01:46Z','',0);
+INSERT INTO "jobs" VALUES(901,'c8425d650f10242d90af0300ac134d15e2abbda6','Front End Software Engineer, Consumer Engineering','Reddit','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs','wwr','Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com [0] . The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly ','Headquarters:
+Remote - United States
+Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit
+www.redditinc.com [0]
+.
+The
+Reddit Consumer Engineering
+organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Product Backend Engineers in Consumer Engineering partner directly with Product Managers, Designers, Data Scientists, ML Engineers, and Frontend Engineers to build, experiment with, and scale features that power how hundreds of millions of users discover, join, navigate, and engage with Reddit.
+This centralized role hires across several high-impact consumer teams, including:
+Core Product & Feeds:
+Home Experience, Recommendations & Content Discovery, Contribution
+Community & Presence:
+Reddit Pro, Youth Experience & Teen Safety, Creator Tools
+Growth & Engagement:
+Authentication, Notifications, Social Sharing, SEO, Onboarding.
+Monetization & Conversion:
+Paid User Acquisition, Conversion Funnel Optimization
+Identity & Security:
+Account Management, Trust & Safety
+What You’ll Do
+Product & Engineering Execution:
+Partner closely with cross-functional partners in product, design, and platform engineering to execute on product strategy and build novel, user-centric media features.
+Full-Lifecycle Development:
+Drive the complete development lifecycle—from technical design and architectural proposals to implementation, unit/integration testing, experimentation, performance analysis, and deployment.
+Quality & Velocity:
+Move fast while maintaining high quality standards through thorough code reviews, detailed design doc evaluations, and constructive feedback on product specs and UI mocks.
+Mentorship & Engineering Standards:
+Help establish developer workflows, champion best practices, and mentor junior and mid-level engineers to elevate technical excellence across the team.
+Who You Are
+Product-Minded Engineer:
+You bridge the gap between technical metrics and user experience, understanding how low-level optimizations impact real-world user engagement and product quality.
+Pragmatic Builder:
+You strike the right balance between rapid iteration and architectural rigor, delivering scalable solutions without getting bogged down by unnecessary processes.
+Effective Collaborator:
+You excel in communicating complex technical concepts clearly to both technical and non-technical stakeholders.
+Continuous Learner:
+You have a deep curiosity for emerging technologies and actively keep up with modern industry trends, standards, and performance optimizations.
+Technical Qualifications
+Frontend Expertise:
+Strong proficiency in modern web stacks, including JavaScript, TypeScript, React, and Next.js, with a proven track record of translating complex designs into responsive, production-grade applications.
+API & System Design:
+Demonstrated experience designing, building, and maintaining robust APIs using protocols such as REST, GraphQL, gRPC, HTTP, or Thrift basics.
+Education:
+Bachelor’s degree in Computer Science, a related technical field, or equivalent practical experience.
+Benefits:
+Comprehensive Healthcare Benefits and Income Replacement Programs
+401k with Employer Match
+Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
+Family Planning Support
+Gender-Affirming Care
+Mental Health & Coaching Benefits
+Flexible Vacation & Paid Volunteer Time Off
+Generous Paid Parental Leave
+Pay Transparency:
+This job posting may span more than one career level.
+In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit
+https://www.redditinc.com/careers/ [1]
+.
+To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.
+The base salary range for this position is:
+$164,200
+—
+$229,900 USD
+In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
+During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our
+Candidate Privacy Policy for Potential Employees and Contractors [2]
+.
+Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
+To apply:
+https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs [3]',NULL,'','','','','new','2026-12-07T07:01:46Z','2026-12-07T07:01:46Z','',0);
+INSERT INTO "jobs" VALUES(902,'661fac3e6eba7b579059f04a7da0a9446dbfcb9f','Sr. Software Engineer II, AI Experience (Remote Eligible)','Smartsheet','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs','wwr','Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day. As a Senior Software Engineer II at Smartsheet, you will create the next generation of our platform while tackling mea','Headquarters:
+-REMOTE, USA-
+For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.
+As a Senior Software Engineer II at Smartsheet, you will create the next generation of our platform while tackling meaningful distributed systems challenges alongside a talented engineering team. You will collaborate closely with product managers and fellow engineers through code reviews and architectural discussions, and you will have the opportunity to mentor other engineers. This role is a great fit for someone with a strong background of hands-on development as well as solid technical leadership experience.
+About the Team
+Smart Assist is Smartsheet’s AI agent for work management, used by enterprise customers to analyze, create, and act on their work. AI Experiences builds the orchestration for Smart Assist and the user-facing implementations that expose Smartsheet’s Intelligent Work capabilities to any AI surface, so users can reach the right intelligence at the right time through a coherent, reliable experience.
+AI Experiences is a pillar within Applied AI, and this is a full-stack team. The work spans the Smart Assist frontend (UI components, interaction patterns, and rendering for AI experiences across Smartsheet), the Smart Assist backend and orchestrator, and UX for Smart Assist tools and agents, from response formatting and onboarding to error states. On the backend, the orchestrator routes each request to the right sub-agent based on user intent, keeps conversation state across multi-turn interactions, handles fallbacks when sub-agents are unavailable, and controls feature-flagged rollout of new capabilities. We partner closely with Agent Engineering on much of this logic.
+The role. You will own features and components of Smart Assist from prototype to production, across the front end, the orchestrator, and back-end services. You will turn ambiguous product asks into reliable, well-measured behavior customers can trust, and lead the technical direction for your area with product, design, and the rest of AI Experience.
+You Will:
+Contribute to Smartsheet’s most critically visible initiatives into FY28
+Own and lead core pieces of the Smartsheet AI experience (for example conversational analytics, chart-to-dashboard creation, or a new entry point into the assistant) from design through production
+Build full-stack: user-facing components, the services behind them, and the contracts between the two, with typed APIs, clear error states, and tests
+Design and ship agent tools, skills, MCP tools, and MCP Apps with contracts the model can use reliably, and decide when an action belongs in a tool, a service, or the model
+Shape how agent output appears to users: streaming responses, loading and failure states, and handling of long or partial results, working with design and product
+Build and evolve the Smart Assist orchestrator: intent-based routing to sub-agents, multi-turn conversation state, fallback and degradation handling, and feature-flag rollout of new capabilities, partnering closely with Agent Engineering
+Define how quality is measured for your area: build golden cases and scorers, set regression gates, and use traces and production signals to decide whether a failure needs a prompt, tool, context, or UI fix
+Instrument features with tracing, structured logs, and latency, cost, and error dashboards, and act on what they show
+Take part in on-call, security, and cost work for Smart Assist, shared with Agent Engineering
+Build scalable back-end services for the next generation of applications at Smartsheet (Kotlin, Java)
+Solve challenging distributed systems problems and work with modern cloud infrastructure (AWS, Kubernetes)
+Lead code reviews and architectural discussions as you work with other software engineers and product managers
+Be a force multiplying team lead at the helm of our most important work
+Mentor other engineers on code quality and other industry best practices
+Forge a strong partnership with product management and other key areas of the business
+Own and lead core pieces of the Smartsheet AI experience (for example conversational analytics, chart-to-dashboard creation, or a new entry point into the assistant) from design through production
+Build full-stack: user-facing components, the services behind them, and the contracts between the two, with typed APIs, clear error states, and tests
+Design and ship agent tools, skills, MCP tools, and MCP Apps with contracts the model can use reliably, and decide when an action belongs in a tool, a service, or the model
+Shape how agent output appears to users: streaming responses, loading and failure states, and handling of long or partial results, working with design and product
+Build and evolve the Smart Assist orchestrator: intent-based routing to sub-agents, multi-turn conversation state, fallback and degradation handling, and feature-flag rollout of new capabilities, partnering closely with Agent Engineering
+Define how quality is measured for your area: build golden cases and scorers, set regression gates, and use traces and production signals to decide whether a failure needs a prompt, tool, context, or UI fix
+Instrument features with tracing, structured logs, and latency, cost, and error dashboards, and act on what they show
+Take part in on-call, security, and cost work for Smart Assist, shared with Agent Engineering
+Actively use AI tools to improve personal and team efficiency across coding, testing, design, and troubleshooting, exploring AI integration opportunities within team processes and features, and coaching others on effective AI use
+Promote best practices, even beyond the immediate team
+You Have:
+7+ years software development experience building highly scalable, highly available applications
+7+ years of programming experience with full stack technologies such Python, Java, Kotlin or TypeScript/React
+3+ years of experience with cloud technologies (AWS, Azure, etc.)
+1+ year professional experience leveraging AI to improve personal productivity in service of building complex SaaS feature sets
+1+ years building LLM-powered features in production: tool or function calling, agent loops, prompt and context design, or multi-step workflows
+Working knowledge of how agents fail (bad tool choice, context overflow, hallucinated arguments, runaway cost) and how to design around it
+Experience designing eval scorers and golden datasets, and using results to make and defend a decision
+Experience with MCP tools and MCP Apps, structured tool calling, or reusable agent skills
+Experience developing, documenting, and supporting REST APIs
+A degree in Computer Science, Engineering, or a related field or equivalent practical experience
+Critical thinking capabilities. You can solve complex problems and you can independently clarify vaguely defined tasks with stakeholders.
+Excellent verbal and written communication skills with a collaborative spirit
+Conviction for doing the right things the right way with a history of championing them as such
+Curiosity to understand existing systems and boldness to pioneer next gen ones
+Legal eligibility to work in the U.S. on an ongoing basis
+Nice to Have:
+1+ years building LLM-powered features in production: tool or function calling, agent loops, prompt and context design, or multi-step workflows
+Working knowledge of how agents fail (bad tool choice, context overflow, hallucinated arguments, runaway cost) and how to design around it
+Experience designing eval scorers and golden datasets, and using results to make and defend a decision
+Experience with MCP tools and MCP Apps, structured tool calling, or reusable agent skills
+Current US Perks & Benefits:
+Employer subsidized medical/vision and dental coverage for full-time employees
+401k Match to help you save for your future (50% of your contribution up to the first 6% of your eligible pay)
+Monthly stipend to support your work and productivity
+Flexible Time Away Program, plus Sick Time Off
+US employees are automatically covered under Smartsheet-sponsored life insurance, short-term, and long-term disability plans
+US employees receive 12 paid holidays per year
+Up to 24 weeks of Parental Leave
+Personal paid Volunteer Day to support our community
+Opportunities for professional growth and development including access to Udemy online courses
+Company Funded Perks, including a counseling membership, local retail discounts, and your own personal Smartsheet account
+Teleworking options from any registered location in the U.S. (role specific)
+Smartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.
+US Base Salary Pay Range
+$175,000
+—
+$245,000 USD
+Get to Know Us:
+At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.
+Equal Opportunity Employer:
+Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.
+If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
+To apply:
+https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs [0]',NULL,'','','','','new','2026-12-07T07:01:46Z','2026-12-07T07:01:46Z','',0);
+INSERT INTO "jobs" VALUES(903,'8e2c31209188af5fe0fcbce51d942a41c74b91b0','Staff Software Engineer, Machine Learning','Ping Identity','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs','wwr','Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it''s not just something we provide our customers. It''s something that inspires our company. People don''t come here to join a culture that''s built on digital freedom. They come to cultivate it. Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear. While protecting digital identities is at the core of our ','Headquarters:
+USA - Remote
+About Ping Identity:
+At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it''s not just something we provide our customers. It''s something that inspires our company. People don''t come here to join a culture that''s built on digital freedom. They come to cultivate it.
+Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.
+While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture.
+We champion every identity. [0]
+One of our core values, Respect Individuality, reminds us to celebrate differences so you are empowered to bring your authentic self to work.
+We''re headquartered in Denver, Colorado and we have offices and employees around the globe. We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping Identity, we''re changing the way people and businesses think about cybersecurity, digital experiences, and identity and access management.
+The Ping Identity
+Data Platform team
+is building the next generation of enterprise AI governance capabilities to enable secure, scalable, and responsible adoption of AI agents. The team is evolving governance frameworks, platforms, and operational processes to manage AI agents across the enterprise, addressing key areas such as security, compliance, identity, risk management, and responsible AI.
+As part of our data platform team, you will help define and implement capabilities for agent discovery, lifecycle governance, policy enforcement, observability, and secure integration of AI agents, tools, MCP servers, and enterprise resources. You will work on taking governance concepts from design to reality in a fast-paced, collaborative, cross-functional environment, partnering with engineering, security, compliance, and product teams to shape the future of AI adoption.
+You Will:
+Design, develop, and maintain AI agent governance capabilities across AI platforms like Amazon Bedrock, Google Vertex AI, Microsoft Copilot, Azure AI Foundry etc.
+Leverage AI coding assistants and agentic development tools to accelerate delivery while maintaining a strong focus on clear requirements, modular design, observability, maintainability, and code quality.
+Drive the evolution of core Identity Governance capabilities—including certifications, lifecycle management, workflows, and Separation of Duties (SoD)—by enhancing existing functionality, improving performance and scalability, and delivering incremental features that strengthen enterprise identity governance.
+Partner closely with Support and customer-facing teams to troubleshoot and resolve customer issues, drive timely solutions, improve product reliability, and deliver a positive customer experience that builds trust and customer delight.
+Ensure Ops readiness and observability for the features shipped, by implementing logging, metrics, monitoring, and alerts.
+Document architecture, governance processes, operational procedures, and engineering best practices for AI agents.
+You Have:
+Bachelor''s degree in Computer Science, Software Engineering,
+ML Engineering
+, or equivalent practical experience.
+Hands-on coding experience in developing enterprise and cloud applications using Java and Python
+6+ years of experience in
+ML Engineering-
+related software engineering roles, with hands-on experience in ML algorithms such as
+FP-Growth
+, techniques such as
+Market Basket Analysis,
+data ingestion, data preparation, data processing, and building scalable data pipelines using frameworks
+such as Apache Spark, Apache Beam, or Apache Flink.
+Experience with
+BigQuery, SQL, NoSQL databases, and Elasticsearch
+.
+Experience designing, optimizing, and troubleshooting analytical queries.
+Hands-on experience building and maintaining ETL pipelines and
+large-scale data processing
+solutions.
+Familiarity with structured and unstructured data management concepts.
+Good understanding of distributed data systems and data integration patterns.
+Strong analytical, problem-solving, and communication skills.
+Familiarity with AWS and/or GCP cloud platforms
+Bonus Points If You Have:
+Exposure to Identity Governance (IGA) concepts.
+Experience building MCP servers and AI agents using popular frameworks such as LangGraph and LlamaIndex.
+Experience with containerization and orchestration technologies such as Docker and Kubernetes.
+Experience with CI/CD pipelines and DevOps practices.
+Experience building enterprise-scale distributed systems.
+Experience mentoring engineers and leading technical initiatives.
+Compensation Range: $132,000–$170,000
+In accordance with Colorado’s Equal Pay for Equal Work Act (SB 19-085) the approximate compensation range for this role in Colorado is listed above. Final compensation for this role will be determined by various factors, such as knowledge, skills, and abilities.
+Life at Ping:
+We believe in and facilitate a flexible, collaborative work environment. We’re growing quickly, but remain true to the innovative, can-do startup values that got us here. Most importantly, we keep hiring talented, smart, fun, and genuinely nice people because that’s who we want to succeed with every day.
+Here are just a few of the things that make Ping special:
+A company culture that empowers you to do your best work.
+Employee Resource Groups that create a sense of belonging for everyone.
+Regular company and team bonding events.
+Competitive benefits and perks.
+Global volunteering and community initiatives
+Our Benefits:
+Generous PTO & Holiday Schedule
+Parental Leave
+Progressive Healthcare Options
+Retirement Programs
+Opportunity for Education Reimbursement
+Commuter Offset (Specific locations)
+Ping is the collective sum of all our individual experiences, backgrounds and influences and we pride ourselves in growing and learning together. We are committed to building an inclusive and diverse environment where everyone’s individuality is respected and everyone has an Identity. In recruiting for new colleagues, we welcome the unique contributions you can bring and encourage you to be your best self.
+We are an Equal Opportunity/Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex including sexual orientation and gender identity, national origin, disability, protected Veteran Status, or any other characteristic protected by applicable federal, state, or local law.
+To apply:
+https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs [1]',NULL,'','','','','new','2026-12-07T07:01:49Z','2026-12-07T07:01:49Z','',0);
+INSERT INTO "jobs" VALUES(904,'3988da8abaf226e771b775f52c79961453f2e093','Senior Backend Engineer, IAM','Reddit','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs','wwr','Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com [0] . This is a fully remote role. Reddit has a flexible first workforce. The Identity and Access Management t','Headquarters:
+Remote - United States
+Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit
+www.redditinc.com [0]
+.
+This is a fully remote role. Reddit has a flexible first workforce.
+The Identity and Access Management team develops and maintains a set of mission critical, highly performant, and highly scalable systems that manage user identity, authentication, and authorization for all of our millions of daily users and backend services.
+Some of our present and future challenges include:
+Building systems around authentication, authorization and identity to meet the needs of Reddit’s engineering organization and millions of daily users.
+Design, build and ship backend services powering experiences for one of the most visited sites in the world.
+Work with product management, security, client engineering, and backend teams to define and implement Reddit’s IAM vision and roadmap.
+As a senior engineer on this team, you’ll be a technical coach and mentor. You’ll draw on your technical expertise to ensure these systems have high uptime and strong performance while working with others to build a roadmap to match the needs of an ever growing engineering organization.
+In your day-to-day, you will:
+Steer: Work with the team to select, scope, and drive high leverage projects that align with Reddit’s goals.
+Build: Execute on a strategy and create a more performant, more scalable, higher quality architecture around authentication, authorization and identity.
+Amplify: Mentor, coach, and collaborate with other technical contributors
+Collaborate: Work together with a variety of cross functional teams across Reddit Engineering.
+Evolve: Learn and improve your own technical and non-technical abilities.
+Who you might be:
+5+ years of experience designing and developing large-scale distributed backend systems with at least 2+ years focused on security-sensitive domains (IAM, Security, Privacy, or Anti-Abuse).
+Technical understanding of core identity concepts, authentication protocols (OAuth2, OIDC, SAML), session management and/OR Authorization access models (ABAC, RBAC, ReBAC), centralized authorization engines
+Proficiency in one or more general purpose programming languages (preferably Go).
+Experience with (or curiosity to learn about) essential cloud infrastructure (Kubernetes, CI/CD, AWS, GCP).
+Experience identifying and driving high-impact projects that align with the company''s strategy.
+High empathy and excellent communication skills to collaborate across the organization.
+Benefits:
+Comprehensive Healthcare Benefits and Income Replacement Programs
+401k with Employer Match
+Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
+Family Planning Support
+Gender-Affirming Care
+Mental Health & Coaching Benefits
+Flexible Vacation & Paid Volunteer Time Off
+Generous Paid Parental Leave
+Pay Transparency:
+This job posting may span more than one career level.
+In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit
+https://www.redditinc.com/careers/ [1]
+.
+To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.
+The base salary range for this position is:
+$190,800
+—
+$267,100 USD
+In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
+During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our
+Candidate Privacy Policy for Potential Employees and Contractors [2]
+.
+Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
+To apply:
+https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs [3]',NULL,'','','','','new','2026-12-07T07:01:50Z','2026-12-07T07:01:50Z','',0);
+INSERT INTO "jobs" VALUES(905,'6063ebe3f262764df45137ed6972182277e78caf','Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)','Smartsheet','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs','wwr','Headquarters: -REMOTE, BULGARIA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day. As a global leader in Collaborative Work Management and with a market cap of $10bn we''ve experienced incredible g','Headquarters:
+-REMOTE, BULGARIA-
+For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.
+As a global leader in Collaborative Work Management and with a market cap of $10bn we''ve experienced incredible growth in Bulgaria, growing to over 80 engineers over the past year. We''re searching for talented and motivated Software Engineers who are passionate about continuous learning and eager to grow along with us in a fast-paced, innovative environment.
+You will work remotely from Bulgaria and will be reporting to an engineering leader based in Bulgaria.
+You Will:
+Design and develop mobile frameworks and features for Smartsheet''s native applications on both iOS and Android platforms.
+Contribute to the full software development lifecycle (SDLC)—defining, designing, implementing, testing, and deploying new features.
+Participate in troubleshooting and root cause analysis to identify solutions and next steps for production issues.
+Work autonomously, overseeing essential features and collaborating cross-functionally with product managers, UI designers, senior developers, and testers.
+Support development across multiple platforms (iOS, Android, Native NDK, etc.).
+Perform other duties as assigned.
+You Have:
+4+ years of mobile engineering experience, specializing in native iOS development.
+Experience in developing consumer mobile applications, with a strong understanding of the mobile ecosystem and a customer-focused attitude.
+Expertise in Swift and Objective-C.
+Experience in Kotlin, Java, KMM and Terraform is nice to have.
+Strong proficiency in working with AI.
+Experience developing clean architecture and integrating RESTful APIs and web services.
+Experience working in agile environments with frequent production releases.
+Legally eligible to work in Bulgaria on an ongoing basis.
+Fluency in English is required.
+Smartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.
+Get to Know Us:
+At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.
+Equal Opportunity Employer:
+Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.
+If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
+To apply:
+https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs [0]',NULL,'','','','','new','2026-12-07T07:01:50Z','2026-12-07T07:01:50Z','',0);
+INSERT INTO "jobs" VALUES(906,'109b461bcc60a56a833eac7605d6060a4fd7f39e','Principal Software Engineer, Infrastructure','Reddit','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs','wwr','Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com [0] . The Infrastructure organization has the mission of building and delivering the compute orchestration env','Headquarters:
+Remote - United States
+Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit
+www.redditinc.com [0]
+.
+The Infrastructure organization has the mission of building and delivering the compute orchestration environment, storage and data systems, and essential platform services behind all of Reddit.
+The Infrastructure organization is looking to hire a backend software engineer to work collaboratively on a team dedicated to building out Reddit’s multi-cloud compute infrastructure. This is a high impact role where you will contribute to design, implementation, and operations for one of the largest sites in the world. The Infrastructure team’s mission is to provide a platform for teams to independently and effectively run their compute workloads in a performant, reliable, and secure way.
+The position is a mix of software engineering and devops; a lot of the time, we are writing software to improve our compute infrastructure. But there is a substantial amount of troubleshooting and analysis to understand the real problems we face as we scale, and our customer’s workloads change.
+What you’ll do:
+Work collaboratively with a team of software engineers and systems engineers to create and maintain the foundational platform for running Reddit’s infrastructure.
+Design, write, and deliver software to improve the availability, scalability, latency, and efficiency of Reddit’s products in Go and sometimes Python.
+Guide and contribute feedback to the technical and strategic direction of the compute platform
+Automate critical aspects of the development process such as service creation and management, as well as critical infrastructure operations.
+Mentor backend developers across the company.
+Be the go-to person for developers on complex problems
+Who you might be:
+10+ years of experience developing internet-scale software, preferably in infrastructure roles.
+8+ years experience with cloud infrastructure systems is a plus (Kubernetes, AWS / GCE ecosystems).
+Experience in influencing larger (500+ engineers) organizations on technical direction/best practices.
+Experience working with cross-functional teams such as design, product, data teams to deliver great user experiences.
+Strong focus on user experience, usability, scalability, and quality. You are an undying advocate for the user, and you have a deep intuition for how people think and how they interact with software at scale.
+Software development experience in one or more general purpose programming languages; Python, Go, Rust, Java, C++.
+Excellent communication skills to collaborate with a service-oriented team and company.
+Benefits:
+Comprehensive Healthcare Benefits and Income Replacement Programs
+401k with Employer Match
+Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
+Family Planning Support
+Gender-Affirming Care
+Mental Health & Coaching Benefits
+Flexible Vacation & Paid Volunteer Time Off
+Generous Paid Parental Leave
+Pay Transparency:
+This job posting may span more than one career level.
+In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit
+https://www.redditinc.com/careers/ [1]
+.
+To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.
+The base salary range for this position is:
+$286,700
+—
+$401,400 USD
+In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
+During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our
+Candidate Privacy Policy for Potential Employees and Contractors [2]
+.
+Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
+To apply:
+https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs [3]',NULL,'','','','','new','2026-12-07T07:01:50Z','2026-12-07T07:01:50Z','',0);
+INSERT INTO "jobs" VALUES(907,'00169fe1485352bf9588c27c681494525af7645e','Staff Software Engineer - Product Security','Maven Clinic','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs','wwr','Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world''s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women''s and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform,','Headquarters:
+New York, NY; Remote, US (Hub cities)
+Maven Clinic is the world''s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women''s and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company''s Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com
+An award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:
+TIME 100 Most Influential Companies (2023, 2026)
+Fortune Change the World (2024)
+CNBC Disruptor 50 List (2022, 2023, 2024)
+Fortune Best Workplaces for Millennials (2024)
+Fortune Best Workplaces in Health Care (2024)
+Fast Company Most Innovative Companies (2020, 2023)
+Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)
+What You’ll Do
+Security Platform Engineering
+Design and implement scalable infrastructure supporting HIPAA, SOC 2, and ISO 27001 compliance
+Build and maintain systems for identity, authentication, and access management (Okta / GCP IAM / Auth0/ OPA)
+Implement observability and anomaly detection across microservices, data stores, and SaaS platforms
+Establish Zero Trust principles and enforce least-privilege access company-wide
+Develop compliance observability dashboards and automated evidence collection
+Security Automation & Tooling
+Create self-service security tools that integrate with developer workflows (GitLab CI/CD, Terraform)
+Automate onboarding/offboarding, access reviews, and approvals
+Integrate software-supply-chain security (SBOM, dependency scanning)
+Develop or adopt AI-assisted security tooling to proactively identify risks
+Automate policy enforcement, SAST/DAST scans, and compliance verification
+Application & Data Security
+Lead threat modeling and security architecture reviews for new products and services
+Partner with product and data teams to embed secure-by-default design patterns
+Ensure encryption, access tracking, and secure data handling across PHI workflows
+Contribute to incident response, post-mortems, and continual improvement of security posture
+Leadership & Collaboration
+Act as Maven’s technical authority for security engineering
+Mentor peers and promote secure coding and architecture practices
+Partner cross-functionally (Engineering, Compliance, Clinical, Legal) to align on security strategy
+Champion an engineering culture of transparency, accountability, and continuous improvement
+What You’ll Bring
+Required
+8+ years of software engineering experience, including 3+ in security infrastructure or application security
+Proven ability to design and implement large-scale, distributed, cloud-native systems
+Strong coding proficiency in Python, TypeScript, Go and/or Rust
+Deep understanding of cloud security (GCP preferred; AWS/Azure welcome)
+Experience with Kubernetes, containers, and infrastructure-as-code (Terraform)
+Familiarity with security testing frameworks and secure SDLC principles
+Excellent communication and documentation skills
+Preferred
+Expertise in Zero Trust architectures, authentication/authorization frameworks, and data-loss prevention
+Experience with security compliance automation (SOC 2, ISO 27001, PCI-DSS, NIST)
+Background in data security telemetry and threat detection
+Familiarity with AI/ML security and AI-assisted analysis tools
+Exposure to supply-chain security and CI/CD pipeline hardening
+Certifications (CISSP, GCP Professional Cloud Security Engineer, OSCP) a plus
+What Makes You a Great Fit
+You take a pragmatic, automation-first approach to solving security problems
+You balance rigor with velocity, enabling teams to move quickly without compromising trust
+You communicate clearly with both technical and non-technical stakeholders
+You’re curious, adaptable, and eager to lead initiatives from concept to production
+You care deeply about our mission—building safer, smarter healthcare for women and families
+The base salary range for this role is $221,000 - $260,000 per year. You will also be entitled to receive equity and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.
+Maven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.
+At Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.
+Benefits That Work For You
+Our benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:
+Maven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.
+Whole-self care through wellness partnerships
+Hybrid work, in office meals, and work together days
+16 weeks 100% paid parental leave and new parent stipend (for Mavens who''ve been with us for 1 year+)
+Annual professional development stipend and access to a personal career coach through Maven for Mavens
+401K matching for US-based employees, with immediate vesting
+These benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.
+Maven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone.
+If you receive a scam issue or a security issue involving Maven Clinic please notify us at:
+security@mavenclinic.com
+.
+For general and additional inquiries, please contact us at
+careers@mavenclinic.com
+.
+To apply:
+https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs [0]',NULL,'','','','','new','2026-12-07T07:01:50Z','2026-12-07T07:01:50Z','',0);
+INSERT INTO "jobs" VALUES(908,'83640e9f3c5eb3e2c37cddd5b94b25a3cbb719b0','Senior Engineering Manager - Developer Platform (DevEx)','Ping Identity','Remote, Anywhere in the World','https://weworkremotely.com/remote-jobs/ping-identity-senior-engineering-manager-developer-platform-devex?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs','wwr','Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it''s not just something we provide our customers. It''s something that inspires our company. People don''t come here to join a culture that''s built on digital freedom. They come to cultivate it. Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear. While protecting digital identities is at the core of our ','Headquarters:
+USA - Remote
+About Ping Identity:
+At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it''s not just something we provide our customers. It''s something that inspires our company. People don''t come here to join a culture that''s built on digital freedom. They come to cultivate it.
+Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.
+While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture.
+We champion every identity. [0]
+One of our core values, Respect Individuality, reminds us to celebrate differences so you are empowered to bring your authentic self to work.
+We''re headquartered in Denver, Colorado and we have offices and employees around the globe. We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping Identity, we''re changing the way people and businesses think about cybersecurity, digital experiences, and identity and access management.
+Senior Manager, Software Engineering - Developer Platform (DevTools)
+About Ping Identity:
+As Senior Manager, Software Engineering for Developer Platform & Experience, you will lead the DevTools engineering team supporting PingOne Multi-Tenant SaaS. DevTools owns the continuous delivery model, application CI/CD pipelines, build systems, and self-service developer tooling that enable 400+ engineers to ship code safely and rapidly. Reporting to a Senior Director of Engineering, you will lead a globally distributed team across North America and India, driving operational rigor, efficiency, and platform modernization.
+Key Responsibilities:
+Drive the adoption of AI-enabled capabilities across developer tooling and pipelines to improve system reliability, developer efficiency, and automated failure remediation.
+Set technical direction and own the continuous delivery model, application CI/CD pipelines, and build systems supporting multitenant SaaS engineering.
+Contribute technically to the platform: provide architectural oversight, lead design reviews, and guide hands-on technical problem-solving to ensure pipeline scalability, reliability, and security.
+Treat the developer platform as a product, partnering across engineering to define paved roads, self-service developer tooling, and automated workflows that accelerate developer productivity.
+Establish a strong operational culture around proactive alerting, system observability, rapid incident response, and disciplined internal RCAs to eliminate recurring platform issues.
+Lead, mentor, and grow a globally distributed team of senior and staff engineers across North America and Bangalore, maintaining an uncompromising technical bar, high team throughput, and a culture of continuous technical excellence.
+You have:
+5+ years of engineering management experience leading platform, CI/CD, DevTools, or infrastructure engineering teams.
+8+ years of hands-on software development experience with Java (Spring Boot), Groovy pipeline-as-code, Python, or shell scripting in enterprise cloud environments.
+Proven track record implementing AI-assisted engineering workflows or automation to improve platform reliability, failure diagnosis, or pipeline self-healing.
+Deep technical expertise in modern CI/CD architectures and toolchains: Jenkins (pipeline-as-code), GitHub, Docker, Kubernetes/Helm, and AWS.
+Proven success running developer platforms as a product supporting 100+ engineers, defining clear SLAs/SLOs, and driving adoption of paved-road tooling.
+Strong track record operating at a Principal-level technical bar, conducting rigorous architecture reviews and collaborating effectively with Staff/Principal engineers and senior leadership.
+Bachelor''s Degree in Computer Science or equivalent practical experience.
+Salary Range $
+157,248.00
+- $
+224,640.00
+In accordance with Colorado’s Equal Pay for Equal Work Act (SB 19-085) the approximate compensation range for this role in Colorado is listed above. Final compensation for this role will be determined by various factors, such as knowledge, skills, and abilities.
+Ping Identity is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability or protected veteran status.
+Life at Ping:
+We believe in and facilitate a flexible, collaborative work environment. We’re growing quickly, but remain true to the innovative, can-do startup values that got us here. Most importantly, we keep hiring talented, smart, fun, and genuinely nice people because that’s who we want to succeed with every day.
+Here are just a few of the things that make Ping special:
+A company culture that empowers you to do your best work.
+Employee Resource Groups that create a sense of belonging for everyone.
+Regular company and team bonding events.
+Competitive benefits and perks.
+Global volunteering and community initiatives
+Our Benefits:
+Generous PTO & Holiday Schedule
+Parental Leave
+Progressive Healthcare Options
+Retirement Programs
+Opportunity for Education Reimbursement
+Commuter Offset (Specific locations)
+Ping is the collective sum of all our individual experiences, backgrounds and influences and we pride ourselves in growing and learning together. We are committed to building an inclusive and diverse environment where everyone’s individuality is respected and everyone has an Identity. In recruiting for new colleagues, we welcome the unique contributions you can bring and encourage you to be your best self.
+We are an Equal Opportunity/Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex including sexual orientation and gender identity, national origin, disability, protected Veteran Status, or any other characteristic protected by applicable federal, state, or local law.
+To apply:
+https://weworkremotely.com/remote-jobs/ping-identity-senior-engineering-manager-developer-platform-devex?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs [1]',NULL,'','','','','new','2026-12-07T07:01:50Z','2026-12-07T07:01:50Z','',0);
 CREATE TABLE llm_calls (
   id            INTEGER PRIMARY KEY,
   at            TEXT NOT NULL,
@@ -8066,6 +10185,150 @@ INSERT INTO "llm_calls" VALUES(600,'2026-11-30T07:02:26Z','score','gemini/gemini
 INSERT INTO "llm_calls" VALUES(601,'2026-11-30T07:02:26Z','score','gemini/gemini-3.8-flash',0,0,454,0);
 INSERT INTO "llm_calls" VALUES(602,'2026-11-30T07:02:27Z','score','gemini/gemini-3.5-flash-lite',0,0,384,0);
 INSERT INTO "llm_calls" VALUES(603,'2026-11-30T07:02:27Z','score','gemini/gemini-3.5-flash-lite',0,0,729,0);
+INSERT INTO "llm_calls" VALUES(604,'2026-12-07T07:00:21Z','extract','gemini/gemini-3.8-flash',0,0,919,0);
+INSERT INTO "llm_calls" VALUES(605,'2026-12-07T07:00:22Z','extract','gemini/gemini-3.8-flash',0,0,256,0);
+INSERT INTO "llm_calls" VALUES(606,'2026-12-07T07:00:22Z','extract','gemini/gemini-3.5-flash-lite',0,0,497,0);
+INSERT INTO "llm_calls" VALUES(607,'2026-12-07T07:00:23Z','extract','gemini/gemini-3.5-flash-lite',0,0,322,0);
+INSERT INTO "llm_calls" VALUES(608,'2026-12-07T07:00:23Z','classify','gemini/gemini-3.8-flash',0,0,256,0);
+INSERT INTO "llm_calls" VALUES(609,'2026-12-07T07:00:23Z','classify','gemini/gemini-3.8-flash',0,0,428,0);
+INSERT INTO "llm_calls" VALUES(610,'2026-12-07T07:00:24Z','classify','gemini/gemini-3.5-flash-lite',0,0,664,0);
+INSERT INTO "llm_calls" VALUES(611,'2026-12-07T07:00:24Z','classify','gemini/gemini-3.5-flash-lite',0,0,251,0);
+INSERT INTO "llm_calls" VALUES(612,'2026-12-07T07:00:25Z','extract','gemini/gemini-3.8-flash',0,0,245,0);
+INSERT INTO "llm_calls" VALUES(613,'2026-12-07T07:00:25Z','extract','gemini/gemini-3.8-flash',0,0,237,0);
+INSERT INTO "llm_calls" VALUES(614,'2026-12-07T07:00:26Z','extract','gemini/gemini-3.5-flash-lite',0,0,808,0);
+INSERT INTO "llm_calls" VALUES(615,'2026-12-07T07:00:26Z','extract','gemini/gemini-3.5-flash-lite',0,0,260,0);
+INSERT INTO "llm_calls" VALUES(616,'2026-12-07T07:00:27Z','extract','gemini/gemini-3.8-flash',0,0,249,0);
+INSERT INTO "llm_calls" VALUES(617,'2026-12-07T07:00:28Z','extract','gemini/gemini-3.8-flash',0,0,803,0);
+INSERT INTO "llm_calls" VALUES(618,'2026-12-07T07:00:28Z','extract','gemini/gemini-3.5-flash-lite',0,0,265,0);
+INSERT INTO "llm_calls" VALUES(619,'2026-12-07T07:00:28Z','extract','gemini/gemini-3.5-flash-lite',0,0,246,0);
+INSERT INTO "llm_calls" VALUES(620,'2026-12-07T07:00:29Z','classify','gemini/gemini-3.8-flash',0,0,815,0);
+INSERT INTO "llm_calls" VALUES(621,'2026-12-07T07:00:29Z','classify','gemini/gemini-3.8-flash',0,0,264,0);
+INSERT INTO "llm_calls" VALUES(622,'2026-12-07T07:00:30Z','classify','gemini/gemini-3.5-flash-lite',0,0,250,0);
+INSERT INTO "llm_calls" VALUES(623,'2026-12-07T07:00:30Z','classify','gemini/gemini-3.5-flash-lite',0,0,542,0);
+INSERT INTO "llm_calls" VALUES(624,'2026-12-07T07:00:31Z','classify','gemini/gemini-3.8-flash',0,0,542,0);
+INSERT INTO "llm_calls" VALUES(625,'2026-12-07T07:00:31Z','classify','gemini/gemini-3.8-flash',0,0,498,0);
+INSERT INTO "llm_calls" VALUES(626,'2026-12-07T07:00:32Z','classify','gemini/gemini-3.5-flash-lite',0,0,229,0);
+INSERT INTO "llm_calls" VALUES(627,'2026-12-07T07:00:32Z','classify','gemini/gemini-3.5-flash-lite',0,0,355,0);
+INSERT INTO "llm_calls" VALUES(628,'2026-12-07T07:00:32Z','extract','gemini/gemini-3.8-flash',0,0,243,0);
+INSERT INTO "llm_calls" VALUES(629,'2026-12-07T07:00:33Z','extract','gemini/gemini-3.8-flash',0,0,238,0);
+INSERT INTO "llm_calls" VALUES(630,'2026-12-07T07:00:33Z','extract','gemini/gemini-3.5-flash-lite',0,0,239,0);
+INSERT INTO "llm_calls" VALUES(631,'2026-12-07T07:00:34Z','extract','gemini/gemini-3.5-flash-lite',0,0,821,0);
+INSERT INTO "llm_calls" VALUES(632,'2026-12-07T07:00:34Z','extract','gemini/gemini-3.8-flash',0,0,247,0);
+INSERT INTO "llm_calls" VALUES(633,'2026-12-07T07:00:34Z','extract','gemini/gemini-3.8-flash',0,0,250,0);
+INSERT INTO "llm_calls" VALUES(634,'2026-12-07T07:00:35Z','extract','gemini/gemini-3.5-flash-lite',0,0,808,0);
+INSERT INTO "llm_calls" VALUES(635,'2026-12-07T07:00:36Z','extract','gemini/gemini-3.5-flash-lite',0,0,233,0);
+INSERT INTO "llm_calls" VALUES(636,'2026-12-07T07:00:36Z','extract','gemini/gemini-3.8-flash',0,0,659,0);
+INSERT INTO "llm_calls" VALUES(637,'2026-12-07T07:00:37Z','extract','gemini/gemini-3.8-flash',0,0,251,0);
+INSERT INTO "llm_calls" VALUES(638,'2026-12-07T07:00:37Z','extract','gemini/gemini-3.5-flash-lite',0,0,818,0);
+INSERT INTO "llm_calls" VALUES(639,'2026-12-07T07:00:38Z','extract','gemini/gemini-3.5-flash-lite',0,0,236,0);
+INSERT INTO "llm_calls" VALUES(640,'2026-12-07T07:00:38Z','classify','gemini/gemini-3.8-flash',0,0,248,0);
+INSERT INTO "llm_calls" VALUES(641,'2026-12-07T07:00:39Z','classify','gemini/gemini-3.8-flash',0,0,527,0);
+INSERT INTO "llm_calls" VALUES(642,'2026-12-07T07:00:39Z','classify','gemini/gemini-3.5-flash-lite',0,0,545,0);
+INSERT INTO "llm_calls" VALUES(643,'2026-12-07T07:00:39Z','classify','gemini/gemini-3.5-flash-lite',0,0,248,0);
+INSERT INTO "llm_calls" VALUES(644,'2026-12-07T07:00:40Z','extract','gemini/gemini-3.8-flash',0,0,712,0);
+INSERT INTO "llm_calls" VALUES(645,'2026-12-07T07:00:40Z','extract','gemini/gemini-3.8-flash',0,0,258,0);
+INSERT INTO "llm_calls" VALUES(646,'2026-12-07T07:00:41Z','extract','gemini/gemini-3.5-flash-lite',0,0,798,0);
+INSERT INTO "llm_calls" VALUES(647,'2026-12-07T07:00:42Z','extract','gemini/gemini-3.5-flash-lite',0,0,241,0);
+INSERT INTO "llm_calls" VALUES(648,'2026-12-07T07:00:42Z','classify','gemini/gemini-3.8-flash',0,0,725,0);
+INSERT INTO "llm_calls" VALUES(649,'2026-12-07T07:00:43Z','classify','gemini/gemini-3.8-flash',0,0,335,0);
+INSERT INTO "llm_calls" VALUES(650,'2026-12-07T07:00:43Z','classify','gemini/gemini-3.5-flash-lite',0,0,744,0);
+INSERT INTO "llm_calls" VALUES(651,'2026-12-07T07:00:44Z','classify','gemini/gemini-3.5-flash-lite',0,0,240,0);
+INSERT INTO "llm_calls" VALUES(652,'2026-12-07T07:00:44Z','classify','gemini/gemini-3.8-flash',0,0,683,0);
+INSERT INTO "llm_calls" VALUES(653,'2026-12-07T07:00:45Z','classify','gemini/gemini-3.8-flash',0,0,361,0);
+INSERT INTO "llm_calls" VALUES(654,'2026-12-07T07:00:45Z','classify','gemini/gemini-3.5-flash-lite',0,0,253,0);
+INSERT INTO "llm_calls" VALUES(655,'2026-12-07T07:00:46Z','classify','gemini/gemini-3.5-flash-lite',0,0,825,0);
+INSERT INTO "llm_calls" VALUES(656,'2026-12-07T07:00:46Z','classify','gemini/gemini-3.8-flash',0,0,244,0);
+INSERT INTO "llm_calls" VALUES(657,'2026-12-07T07:00:47Z','classify','gemini/gemini-3.8-flash',0,0,839,0);
+INSERT INTO "llm_calls" VALUES(658,'2026-12-07T07:00:47Z','classify','gemini/gemini-3.5-flash-lite',0,0,247,0);
+INSERT INTO "llm_calls" VALUES(659,'2026-12-07T07:00:48Z','classify','gemini/gemini-3.5-flash-lite',0,0,237,0);
+INSERT INTO "llm_calls" VALUES(660,'2026-12-07T07:00:48Z','extract','gemini/gemini-3.8-flash',0,0,684,0);
+INSERT INTO "llm_calls" VALUES(661,'2026-12-07T07:00:49Z','extract','gemini/gemini-3.8-flash',0,0,365,0);
+INSERT INTO "llm_calls" VALUES(662,'2026-12-07T07:00:49Z','extract','gemini/gemini-3.5-flash-lite',0,0,262,0);
+INSERT INTO "llm_calls" VALUES(663,'2026-12-07T07:00:49Z','extract','gemini/gemini-3.5-flash-lite',0,0,416,0);
+INSERT INTO "llm_calls" VALUES(664,'2026-12-07T07:00:50Z','extract','gemini/gemini-3.8-flash',0,0,484,0);
+INSERT INTO "llm_calls" VALUES(665,'2026-12-07T07:00:50Z','extract','gemini/gemini-3.8-flash',0,0,253,0);
+INSERT INTO "llm_calls" VALUES(666,'2026-12-07T07:00:51Z','extract','gemini/gemini-3.5-flash-lite',0,0,304,0);
+INSERT INTO "llm_calls" VALUES(667,'2026-12-07T07:00:51Z','extract','gemini/gemini-3.5-flash-lite',0,0,520,0);
+INSERT INTO "llm_calls" VALUES(668,'2026-12-07T07:00:52Z','extract','gemini/gemini-3.8-flash',0,0,246,0);
+INSERT INTO "llm_calls" VALUES(669,'2026-12-07T07:00:53Z','extract','gemini/gemini-3.8-flash',0,0,790,0);
+INSERT INTO "llm_calls" VALUES(670,'2026-12-07T07:00:53Z','extract','gemini/gemini-3.5-flash-lite',0,0,245,0);
+INSERT INTO "llm_calls" VALUES(671,'2026-12-07T07:00:54Z','extract','gemini/gemini-3.5-flash-lite',0,0,824,0);
+INSERT INTO "llm_calls" VALUES(672,'2026-12-07T07:00:54Z','extract','gemini/gemini-3.8-flash',0,0,240,0);
+INSERT INTO "llm_calls" VALUES(673,'2026-12-07T07:00:55Z','extract','gemini/gemini-3.8-flash',0,0,813,0);
+INSERT INTO "llm_calls" VALUES(674,'2026-12-07T07:00:55Z','extract','gemini/gemini-3.5-flash-lite',0,0,250,0);
+INSERT INTO "llm_calls" VALUES(675,'2026-12-07T07:00:55Z','extract','gemini/gemini-3.5-flash-lite',0,0,242,0);
+INSERT INTO "llm_calls" VALUES(676,'2026-12-07T07:00:56Z','extract','gemini/gemini-3.8-flash',0,0,700,0);
+INSERT INTO "llm_calls" VALUES(677,'2026-12-07T07:00:56Z','extract','gemini/gemini-3.8-flash',0,0,242,0);
+INSERT INTO "llm_calls" VALUES(678,'2026-12-07T07:00:57Z','extract','gemini/gemini-3.5-flash-lite',0,0,252,0);
+INSERT INTO "llm_calls" VALUES(679,'2026-12-07T07:00:57Z','extract','gemini/gemini-3.5-flash-lite',0,0,824,0);
+INSERT INTO "llm_calls" VALUES(680,'2026-12-07T07:00:58Z','extract','gemini/gemini-3.8-flash',0,0,260,0);
+INSERT INTO "llm_calls" VALUES(681,'2026-12-07T07:00:58Z','extract','gemini/gemini-3.8-flash',0,0,258,0);
+INSERT INTO "llm_calls" VALUES(682,'2026-12-07T07:00:59Z','extract','gemini/gemini-3.5-flash-lite',0,0,521,0);
+INSERT INTO "llm_calls" VALUES(683,'2026-12-07T07:00:59Z','extract','gemini/gemini-3.5-flash-lite',0,0,278,0);
+INSERT INTO "llm_calls" VALUES(684,'2026-12-07T07:01:00Z','classify','gemini/gemini-3.8-flash',0,0,577,0);
+INSERT INTO "llm_calls" VALUES(685,'2026-12-07T07:01:00Z','classify','gemini/gemini-3.8-flash',0,0,489,0);
+INSERT INTO "llm_calls" VALUES(686,'2026-12-07T07:01:01Z','classify','gemini/gemini-3.5-flash-lite',0,0,570,0);
+INSERT INTO "llm_calls" VALUES(687,'2026-12-07T07:01:01Z','classify','gemini/gemini-3.5-flash-lite',0,0,501,0);
+INSERT INTO "llm_calls" VALUES(688,'2026-12-07T07:01:02Z','extract','gemini/gemini-3.8-flash',0,0,269,0);
+INSERT INTO "llm_calls" VALUES(689,'2026-12-07T07:01:02Z','extract','gemini/gemini-3.8-flash',0,0,801,0);
+INSERT INTO "llm_calls" VALUES(690,'2026-12-07T07:01:03Z','extract','gemini/gemini-3.5-flash-lite',0,0,253,0);
+INSERT INTO "llm_calls" VALUES(691,'2026-12-07T07:01:04Z','extract','gemini/gemini-3.5-flash-lite',0,0,794,0);
+INSERT INTO "llm_calls" VALUES(692,'2026-12-07T07:01:04Z','classify','gemini/gemini-3.8-flash',0,0,254,0);
+INSERT INTO "llm_calls" VALUES(693,'2026-12-07T07:01:04Z','classify','gemini/gemini-3.8-flash',0,0,238,0);
+INSERT INTO "llm_calls" VALUES(694,'2026-12-07T07:01:05Z','classify','gemini/gemini-3.5-flash-lite',0,0,832,0);
+INSERT INTO "llm_calls" VALUES(695,'2026-12-07T07:01:05Z','classify','gemini/gemini-3.5-flash-lite',0,0,248,0);
+INSERT INTO "llm_calls" VALUES(696,'2026-12-07T07:01:06Z','classify','gemini/gemini-3.8-flash',0,0,714,0);
+INSERT INTO "llm_calls" VALUES(697,'2026-12-07T07:01:06Z','classify','gemini/gemini-3.8-flash',0,0,322,0);
+INSERT INTO "llm_calls" VALUES(698,'2026-12-07T07:01:07Z','classify','gemini/gemini-3.5-flash-lite',0,0,246,0);
+INSERT INTO "llm_calls" VALUES(699,'2026-12-07T07:01:07Z','classify','gemini/gemini-3.5-flash-lite',0,0,461,0);
+INSERT INTO "llm_calls" VALUES(700,'2026-12-07T07:01:07Z','extract','gemini/gemini-3.8-flash',0,0,313,0);
+INSERT INTO "llm_calls" VALUES(701,'2026-12-07T07:01:08Z','extract','gemini/gemini-3.8-flash',0,0,223,0);
+INSERT INTO "llm_calls" VALUES(702,'2026-12-07T07:01:09Z','extract','gemini/gemini-3.5-flash-lite',0,0,814,0);
+INSERT INTO "llm_calls" VALUES(703,'2026-12-07T07:01:09Z','extract','gemini/gemini-3.5-flash-lite',0,0,235,0);
+INSERT INTO "llm_calls" VALUES(704,'2026-12-07T07:01:10Z','extract','gemini/gemini-3.8-flash',0,0,564,0);
+INSERT INTO "llm_calls" VALUES(705,'2026-12-07T07:01:10Z','extract','gemini/gemini-3.8-flash',0,0,495,0);
+INSERT INTO "llm_calls" VALUES(706,'2026-12-07T07:01:11Z','extract','gemini/gemini-3.5-flash-lite',0,0,550,0);
+INSERT INTO "llm_calls" VALUES(707,'2026-12-07T07:01:11Z','extract','gemini/gemini-3.5-flash-lite',0,0,228,0);
+INSERT INTO "llm_calls" VALUES(708,'2026-12-07T07:01:11Z','extract','gemini/gemini-3.8-flash',0,0,219,0);
+INSERT INTO "llm_calls" VALUES(709,'2026-12-07T07:01:12Z','extract','gemini/gemini-3.8-flash',0,0,821,0);
+INSERT INTO "llm_calls" VALUES(710,'2026-12-07T07:01:12Z','extract','gemini/gemini-3.5-flash-lite',0,0,234,0);
+INSERT INTO "llm_calls" VALUES(711,'2026-12-07T07:01:12Z','extract','gemini/gemini-3.5-flash-lite',0,0,225,0);
+INSERT INTO "llm_calls" VALUES(712,'2026-12-07T07:01:13Z','extract','gemini/gemini-3.8-flash',0,0,508,0);
+INSERT INTO "llm_calls" VALUES(713,'2026-12-07T07:01:13Z','extract','gemini/gemini-3.8-flash',0,0,227,0);
+INSERT INTO "llm_calls" VALUES(714,'2026-12-07T07:01:14Z','extract','gemini/gemini-3.5-flash-lite',0,0,797,0);
+INSERT INTO "llm_calls" VALUES(715,'2026-12-07T07:01:14Z','extract','gemini/gemini-3.5-flash-lite',0,0,242,0);
+INSERT INTO "llm_calls" VALUES(716,'2026-12-07T07:01:15Z','classify','gemini/gemini-3.8-flash',0,0,750,0);
+INSERT INTO "llm_calls" VALUES(717,'2026-12-07T07:01:15Z','classify','gemini/gemini-3.8-flash',0,0,225,0);
+INSERT INTO "llm_calls" VALUES(718,'2026-12-07T07:01:16Z','classify','gemini/gemini-3.5-flash-lite',0,0,227,0);
+INSERT INTO "llm_calls" VALUES(719,'2026-12-07T07:01:16Z','classify','gemini/gemini-3.5-flash-lite',0,0,578,0);
+INSERT INTO "llm_calls" VALUES(720,'2026-12-07T07:01:17Z','classify','gemini/gemini-3.8-flash',0,0,251,0);
+INSERT INTO "llm_calls" VALUES(721,'2026-12-07T07:01:17Z','classify','gemini/gemini-3.8-flash',0,0,229,0);
+INSERT INTO "llm_calls" VALUES(722,'2026-12-07T07:01:17Z','classify','gemini/gemini-3.5-flash-lite',0,0,584,0);
+INSERT INTO "llm_calls" VALUES(723,'2026-12-07T07:01:18Z','classify','gemini/gemini-3.5-flash-lite',0,0,236,0);
+INSERT INTO "llm_calls" VALUES(724,'2026-12-07T07:01:18Z','extract','gemini/gemini-3.8-flash',0,0,242,0);
+INSERT INTO "llm_calls" VALUES(725,'2026-12-07T07:01:19Z','extract','gemini/gemini-3.8-flash',0,0,815,0);
+INSERT INTO "llm_calls" VALUES(726,'2026-12-07T07:01:19Z','extract','gemini/gemini-3.5-flash-lite',0,0,255,0);
+INSERT INTO "llm_calls" VALUES(727,'2026-12-07T07:01:20Z','extract','gemini/gemini-3.5-flash-lite',0,0,785,0);
+INSERT INTO "llm_calls" VALUES(728,'2026-12-07T07:01:20Z','extract','gemini/gemini-3.8-flash',0,0,238,0);
+INSERT INTO "llm_calls" VALUES(729,'2026-12-07T07:01:21Z','extract','gemini/gemini-3.8-flash',0,0,847,0);
+INSERT INTO "llm_calls" VALUES(730,'2026-12-07T07:01:21Z','extract','gemini/gemini-3.5-flash-lite',0,0,240,0);
+INSERT INTO "llm_calls" VALUES(731,'2026-12-07T07:01:21Z','extract','gemini/gemini-3.5-flash-lite',0,0,247,0);
+INSERT INTO "llm_calls" VALUES(732,'2026-12-07T07:01:22Z','classify','gemini/gemini-3.8-flash',0,0,403,0);
+INSERT INTO "llm_calls" VALUES(733,'2026-12-07T07:01:23Z','classify','gemini/gemini-3.8-flash',0,0,672,0);
+INSERT INTO "llm_calls" VALUES(734,'2026-12-07T07:01:23Z','classify','gemini/gemini-3.5-flash-lite',0,0,368,0);
+INSERT INTO "llm_calls" VALUES(735,'2026-12-07T07:01:24Z','classify','gemini/gemini-3.5-flash-lite',0,0,697,0);
+INSERT INTO "llm_calls" VALUES(736,'2026-12-07T07:01:24Z','extract','gemini/gemini-3.8-flash',0,0,311,0);
+INSERT INTO "llm_calls" VALUES(737,'2026-12-07T07:01:24Z','extract','gemini/gemini-3.8-flash',0,0,241,0);
+INSERT INTO "llm_calls" VALUES(738,'2026-12-07T07:01:25Z','extract','gemini/gemini-3.5-flash-lite',0,0,481,0);
+INSERT INTO "llm_calls" VALUES(739,'2026-12-07T07:01:25Z','extract','gemini/gemini-3.5-flash-lite',0,0,346,0);
+INSERT INTO "llm_calls" VALUES(740,'2026-12-07T07:01:26Z','extract','gemini/gemini-3.8-flash',0,0,237,0);
+INSERT INTO "llm_calls" VALUES(741,'2026-12-07T07:01:26Z','extract','gemini/gemini-3.8-flash',0,0,312,0);
+INSERT INTO "llm_calls" VALUES(742,'2026-12-07T07:01:26Z','extract','gemini/gemini-3.5-flash-lite',0,0,220,0);
+INSERT INTO "llm_calls" VALUES(743,'2026-12-07T07:01:27Z','extract','gemini/gemini-3.5-flash-lite',0,0,523,0);
+INSERT INTO "llm_calls" VALUES(744,'2026-12-07T07:01:52Z','score','gemini/gemini-3.8-flash',0,0,431,0);
+INSERT INTO "llm_calls" VALUES(745,'2026-12-07T07:01:52Z','score','gemini/gemini-3.8-flash',0,0,261,0);
+INSERT INTO "llm_calls" VALUES(746,'2026-12-07T07:01:53Z','score','gemini/gemini-3.5-flash-lite',0,0,807,0);
+INSERT INTO "llm_calls" VALUES(747,'2026-12-07T07:01:53Z','score','gemini/gemini-3.5-flash-lite',0,0,256,0);
 CREATE TABLE messages (
   id             INTEGER PRIMARY KEY,
   msgid          TEXT NOT NULL UNIQUE,     -- Message-ID header. 'local-<uuid>' for drafts and logged rows
@@ -9522,6 +11785,215 @@ INSERT INTO "messages" VALUES(1444,'<179602064166.2.16306595681425070095@webafri
 INSERT INTO "messages" VALUES(1445,'<5BZH.1IIMT.8452AF7408A451945LAM1JD679DEF34AD02EA3.d5a848a5-e157-4930-a112-c4a73a5db448@mailer.mrphome.com>',NULL,'in','ignored','done','home@mailer.mrphome.com','','','','','2026-11-30T06:38:24Z','',NULL,'','',0);
 INSERT INTO "messages" VALUES(1446,'<ChiromboKenT/EscortMeV3/check-suites/CS_kwDOSovras8AAAAdM2xURg/1796020983@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-11-30T06:43:23Z','',NULL,'','',0);
 INSERT INTO "messages" VALUES(1447,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAdM8LKuQ/1796021853@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-11-30T06:57:54Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1448,'<DreamverseHoldings/aidlink/pull/155/c7393851471@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-03T22:11:12Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1449,'<DreamverseHoldings/aidlink/pull/155/c7393871899@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-03T22:12:06Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1450,'<DreamverseHoldings/aidlink/pull/155/c7393907177@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-03T22:13:38Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1451,'<6b11ee5f.746da399.bef69.b96eSMTPIN_ADDED_BROKEN@mx.google.com>',NULL,'in','ignored','done','noreply@email.alibaba.com','','','','','2026-12-03T22:34:04Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1452,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAdu3Gq3w/1796337308@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-03T22:35:28Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1453,'<1618185296.10933245.1796341705828@mob-r3-l-igm-03.x.fnb.co.za>',NULL,'in','ignored','done','incontact@fnb.co.za','','','','','2026-12-03T23:48:25Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1454,'<20261204000721.3dd6ce16fc9777c9@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-04T00:07:21Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1455,'<codecrafters-io/build-your-own-x/pull/1569/issue_event/38159403619@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T01:04:28Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1456,'<ChiromboKenT/vken-design-engine/check-suites/CS_kwDOSXOco88AAAAdvvgnGw/1796346996@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T01:16:57Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1457,'<ChiromboKenT/vken-design-engine/check-suites/CS_kwDOSXOco88AAAAdv5JfxA/1796347846@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T01:31:06Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1458,'<20261204013838.02cde4f3d5566256@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-04T01:38:38Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1459,'<2BjfG10adCgQdB1LgUSwICMQUKOySmIBObcZvywUqadLaMV1W516aaAs3m5XE5CgqOgM-WVE2E3DV4SXYyaLsM6ah7b7Baxu0yNSqRsuuXaMmM9q5DTAzqeFfsyf4Zax0_bWAAECAA==@t1.msgid.quoramail.com>',NULL,'in','ignored','done','english-quora-digest@quora.com','','','','','2026-12-04T03:03:30Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1460,'<20261204030817.c7070eba303f9d66@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-04T03:08:17Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1461,'<ztqqPQRkQRSS5LpeDqUG6w@geopod-ismtpd-137>',NULL,'in','ignored','done','hello@hyperli.com','','','','','2026-12-04T03:30:22Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1462,'<1910660634.1806047.1796355939667@lva2-app59999.prod.linkedin.com>',NULL,'in','ignored','done','invitations@linkedin.com','','','','','2026-12-04T03:45:39Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1463,'<tcOrPV4eTxOiWtSmRUY9kQ@geopod-ismtpd-64>',NULL,'in','ignored','done','csunderarmour@apollobrands.co.za','','','','','2026-12-04T04:00:22Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1464,'<3faaa335-f6e7-40ae-afc2-127280023831@cdg3s51mta0450.xt.local>',NULL,'in','ignored','done','exclusive@marketing.makro.co.za','','','','','2026-12-04T04:23:02Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1465,'<DreamverseHoldings/aidlink/pull/155/c7401467777@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T04:39:01Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1466,'<DreamverseHoldings/aidlink/pull/155/c7401507557@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T04:40:56Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1467,'<ngJa9RrqQ86URGP8a5kJ1w@geopod-ismtpd-44>',NULL,'in','ignored','done','noreply@medium.com','','','','','2026-12-04T05:10:00Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1468,'<zcb.3ze4dd80e54d55ccd71efada98b1ee20dc5d39270f32ba854f4f1f3fb627937e77.1a5ed277ca974d30.1796362540533@mailb.zgpm.zcsend.net>',NULL,'in','ignored','done','news@fetola.co.za','','','','','2026-12-04T05:35:40Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1469,'<20261204055307.88002f4a5c6ba9db@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-04T05:53:07Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1470,'<DreamverseHoldings/aidlink/pull/156/c7402997683@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T06:02:19Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1471,'<DreamverseHoldings/aidlink/pull/156/c7403000100@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T06:02:27Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1472,'<DreamverseHoldings/aidlink/pull/156/c7403023179@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T06:03:44Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1473,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAdxMvzUw/1796364396@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T06:06:56Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1474,'<16.5A.47239.2B8521B6@i-05129c6d1acd520d0.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','deals@newsletters.takealot.com','','','','','2026-12-04T06:07:46Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1475,'<pfjVBkg7Q-66F4LLV9yi7w@geopod-ismtpd-183>',NULL,'in','ignored','done','nvidia@on24event.com','','','','','2026-12-04T06:10:43Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1476,'<ginN1oeq6g-nksi8kOl46AH68QmnjmzMnL5yUoI6Q5DvYZDhdoB9WhvDYu7c4FUmOb6QihFVZnueOVisfr33cl51RNzxNTDVuNWU6yZ-7o8TvSMstmr7Ki_vbC5SkaZA4P0MAAECAA==@t1.msgid.quoramail.com>',NULL,'in','ignored','done','britishpoliticsandbritishhistory-space@quora.com','','','','','2026-12-04T06:13:28Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1477,'<r26Ui5FsR129jRd11hOJGw@geopod-ismtpd-130>',NULL,'in','ignored','done','info@bashafrica.com','','','','','2026-12-04T06:31:05Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1478,'<3b16633c-8fc1-4ec9-a044-4be0992da647@cdg3s51mta0677.xt.local>',NULL,'in','ignored','done','orders@sales.netflorist.co.za','','','','','2026-12-04T07:03:26Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1479,'<010001a23fde9a5c-ef69d559-7b5e-4e93-b8dd-1aca605cf272-000000@email.amazonses.com>',NULL,'in','ignored','done','zeno@updates.resend.com','','','','','2026-12-04T07:04:42Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1480,'<766077277.82254.1796368006097@marketo-platform--email-sender-prod-batch-cluster-98667764f4shd>',NULL,'in','ignored','done','news@nvidia.com','','','','','2026-12-04T07:06:46Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1481,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAdxfvzCg/1796368039@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T07:07:39Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1482,'<DreamverseHoldings/aidlink/pull/147/c7404320958@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T07:09:23Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1483,'<DreamverseHoldings/aidlink/pull/147/review/6184889359@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T07:10:47Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1484,'<DreamverseHoldings/aidlink/pull/147/c7404483427@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T07:17:00Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1485,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAdxkQS2A/1796369555@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T07:32:56Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1486,'<20261204073906.2dac2442b245952b@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-04T07:39:06Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1487,'<20261204074204.3.b580b71862b32e43@mg2.substack.com>',NULL,'in','ignored','done','behavioralosfortechies@substack.com','','','','','2026-12-04T07:42:04Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1488,'<5BZH.1INBD.8452AF7408A451945LAM1JD679DEF34AD02EA3.26ca4dea-2df2-4fdd-9f96-424fcee14e35@mailer.mrphome.com>',NULL,'in','ignored','done','home@mailer.mrphome.com','','','','','2026-12-04T07:50:55Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1489,'<1204965532.11092469.1796370682137@mob-r3-l-igm-03.x.fnb.co.za>',NULL,'in','ignored','done','incontact@fnb.co.za','','','','','2026-12-04T07:51:22Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1490,'<010101a2400a93bb-df278320-f19f-42db-862c-28330249cea5-000000@us-west-2.amazonses.com>',NULL,'in','ignored','done','invoice+statements+acct_1gfawvhoze5qsvpn@stripe.com','','','','','2026-12-04T07:52:44Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1491,'<PiH40FhbRyaKBdyhbmoJpg@geopod-ismtpd-29>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-04T07:57:25Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1492,'<20261204080309.295641d846252eec@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-04T08:03:09Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1493,'<eyIlWY45SF-UbOlfi0R6fA@geopod-ismtpd-30>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-04T08:10:13Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1494,'<1717872305.11108090.1796372019998@mob-r3-l-igm-03.x.fnb.co.za>',NULL,'in','ignored','done','incontact@fnb.co.za','','','','','2026-12-04T08:13:39Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1495,'<899425231.1320354.1796372208359@tms-distribution-legacy-bdd99584c-4x2qz>',NULL,'in','ignored','done','paymentsemail@fnb.co.za','','','','','2026-12-04T08:16:48Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1496,'<010001a240239eda-38f26a75-b4c3-45fb-ba0c-54792362c359-000000@email.amazonses.com>',NULL,'in','ignored','done','aws-marketing-email-replies@amazon.com','','','','','2026-12-04T08:20:05Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1497,'<DreamverseHoldings/aidlink/pull/157/c7405843621@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T08:22:33Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1498,'<DreamverseHoldings/aidlink/pull/157/c7405851324@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T08:22:56Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1499,'<DreamverseHoldings/aidlink/pull/157/c7405876638@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T08:24:08Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1500,'<010001a240277239-8a6cb551-85d5-4fd9-b6d9-7fbb0ad68027-000000@email.amazonses.com>',NULL,'in','ignored','done','account-update@amazon.com','','','','','2026-12-04T08:24:16Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1501,'<010001a2402873ca-1964f6b4-76c2-4383-86db-2ff8407542b9-000000@email.amazonses.com>',NULL,'in','ignored','done','no-reply@login.awsapps.com','','','','','2026-12-04T08:25:22Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1502,'<010101a24029e118-4fa7d39a-207c-4dfa-a62b-6ca4fc2897f4-000000@us-west-2.amazonses.com>',NULL,'in','ignored','done','no-reply@virtual.awsevents.com','','','','','2026-12-04T08:26:56Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1503,'<b3253d502fe7d84298197c561.3939f97812.20261204083028.6497ea2894.d567a3f9@mail91.atl301.rsgsv.net>',NULL,'in','ignored','done','newsletter@joburg.vip','','','','','2026-12-04T08:30:51Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1504,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAdx7B0nQ/1796373355@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T08:36:16Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1505,'<e058d3e9-e559-379b-a775-3fa3566e9896@a.europe.nflshop.com>',NULL,'in','ignored','done','nflshop@a.europe.nflshop.com','','','','','2026-12-04T08:51:30Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1506,'<DreamverseHoldings/aidlink/pull/158/c7407232354@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T09:22:51Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1507,'<DreamverseHoldings/aidlink/pull/158/c7407236732@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T09:23:00Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1508,'<DreamverseHoldings/aidlink/pull/158/c7407272241@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T09:24:22Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1509,'<cm.2031531337753.viidde.wkhjjhtiy.i@cmail19.com>',NULL,'in','ignored','done','noreply@parkrun.com','','','','','2026-12-04T09:31:53Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1510,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAdyRmZDw/1796377023@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T09:37:23Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1511,'<DreamverseHoldings/aidlink/pull/158/c7408379829@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T10:12:41Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1512,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAdykmzcw/1796380120@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T10:29:01Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1513,'<ISxbdjcTRP-BScup8T1csA@geopod-ismtpd-8>',NULL,'in','ignored','done','hello@hyperli.com','','','','','2026-12-04T10:30:20Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1514,'<20261204104732.515df664cd0ce72c@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-04T10:47:32Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1515,'<DreamverseHoldings/aidlink/pull/159/c7409775838@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T11:12:37Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1516,'<DreamverseHoldings/aidlink/pull/159/c7409802945@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T11:13:50Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1517,'<DreamverseHoldings/aidlink/pull/159/c7409822154@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T11:14:43Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1518,'<52.B5.24522.621A21B6@i-07ec3e63fc8428caf.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','deals@newsletters.takealot.com','','','','','2026-12-04T11:16:54Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1519,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAdy9Jt9g/1796383465@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T11:24:46Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1520,'<20261204.120806.a9ef9373@mta30>',NULL,'in','ignored','done','juries-newsletter@mail.beehiiv.com','','','','','2026-12-04T12:08:06Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1521,'<DreamverseHoldings/aidlink/pull/160/c7411164956@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T12:15:02Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1522,'<DreamverseHoldings/aidlink/pull/160/c7411176610@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T12:15:33Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1523,'<DreamverseHoldings/aidlink/pull/160/review/6188764302@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T12:18:21Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1524,'<DreamverseHoldings/aidlink/pull/160/review/6188820947@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T12:22:08Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1525,'<DreamverseHoldings/aidlink/pull/160/c7411497838@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T12:29:10Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1526,'<1f527Eg5RSqczI8C7Cg-4g@geopod-ismtpd-154>',NULL,'in','ignored','done','offers@hello.designcrowd.com','','','','','2026-12-04T12:29:42Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1527,'<8D.89.19900.832B21B6@i-077e5056b21873bd4.mta1vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','hello@mail.grammarly.com','','','','','2026-12-04T12:29:44Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1528,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAdzZ3sLw/1796388050@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T12:41:11Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1529,'<509250ac-75b6-4281-90db-fe8cc2163065@fra3s50mta0778.xt.local>',NULL,'in','ignored','done','clubcard@email.clicks.co.za','','','','','2026-12-04T12:55:11Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1530,'<727285399.5429983.1796390889455@ltx1-app0510.prod.linkedin.com>',NULL,'in','ignored','done','newsletters-noreply@linkedin.com','','','','','2026-12-04T13:28:09Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1531,'<d73ad54b.EAAACfzO-ksAAAAyeRYAANemxfgAAAACJG8ABGR8ACigVQBrEsCH@mailjet.com>',NULL,'in','ignored','done','info@mail.incredible.co.za','','','','','2026-12-04T13:30:47Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1532,'<12.20.43132.D62C21B6@i-0df64d7ecc49a4b19.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','deals@newsletters.takealot.com','','','','','2026-12-04T13:38:53Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1533,'<75945323723843242@bounce.onedayonly.co.za>',NULL,'in','ignored','done','hello@onedayonly.co.za','','','','','2026-12-04T13:55:23Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1534,'<SCUGSAiUR72_FSVTgAue5g@geopod-ismtpd-10>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-04T14:00:12Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1535,'<6b12c7e6.f4970316.353802.4fefSMTPIN_ADDED_BROKEN@mx.google.com>',NULL,'in','ignored','done','info@sales.alibaba.com','','','','','2026-12-04T14:02:10Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1536,'<z_WzQHvrS2mlgZqzJzeiVQ@geopod-ismtpd-1>',NULL,'in','ignored','done','feedback@g2a.com','','','','','2026-12-04T14:06:53Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1537,'<20261204140952.69272965c3b00ce4@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-04T14:09:52Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1538,'<010f01a24164d914-e23a5e0b-400f-44d6-b6a7-c77fc2e48ef4-000000@us-east-2.amazonses.com>',NULL,'in','ignored','done','briefing@alphasignal.ai','','','','','2026-12-04T14:10:57Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1539,'<010001a24166d4ef-f6e48ea1-5c23-4984-9f6a-7e60eea5965c-000000@email.amazonses.com>',NULL,'in','ignored','done','noreply@newsletter.journalclub.io','','','','','2026-12-04T14:13:07Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1540,'<43109ee0eaf018c2e15518243.e8210e1244.20261204141307.7519963ce4.6d236899@mail37.suw17.mcsv.net>',NULL,'in','ignored','done','noreply@flysafairmail.co.za','','','','','2026-12-04T14:13:28Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1541,'<8ku435p5wlsoh308zp6skhkk800d2b3ho9x2e@kit-mail3.com>',NULL,'in','ignored','done','pat@patdamiano.com','','','','','2026-12-04T14:15:29Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1542,'<20261204143909.496a54871e81dd84@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-04T14:39:09Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1543,'<DreamverseHoldings/aidlink/pull/161/c7415451133@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T15:10:51Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1544,'<DreamverseHoldings/aidlink/pull/161/c7415480449@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T15:12:00Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1545,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAd0g9s-w/1796398007@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T15:27:08Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1546,'<ChiromboKenT/EscortMeV3/check-suites/CS_kwDOSovras8AAAAd03tiKQ/1796400016@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T16:00:36Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1547,'<010001a241d0e6e1-9475d399-938f-4165-a662-f81b1349689d-000000@email.amazonses.com>',NULL,'in','ignored','done','hello@ollama.com','','','','','2026-12-04T16:08:59Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1548,'<20261204165327.a4c31594592b3db0@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-04T16:53:27Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1549,'<DreamverseHoldings/aidlink/pull/162/c7418746371@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T17:18:49Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1550,'<DreamverseHoldings/aidlink/pull/162/c7418748272@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T17:18:55Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1551,'<DreamverseHoldings/aidlink/pull/162/c7418792857@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T17:20:45Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1552,'<DreamverseHoldings/aidlink/pull/162/c7418924272@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T17:26:04Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1553,'<L3ZcDbYhRhmEx5yPIhBTvQ@geopod-ismtpd-19>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-04T17:34:19Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1554,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAd1hKR6w/1796405905@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T17:38:45Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1555,'<DreamverseHoldings/dreamverse-core/check-suites/CS_kwDORcsHNc8AAAAd1nPugw/1796405956@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T17:39:36Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1556,'<DreamverseHoldings/dreamverse-core/check-suites/CS_kwDORcsHNc8AAAAd1nz26Q/1796406001@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T17:40:24Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1557,'<uX08wcUoTxSP8-I35xqbWg@geopod-ismtpd-31>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-04T17:52:13Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1558,'<DreamverseHoldings/dreamverse-core/check-suites/CS_kwDORcsHNc8AAAAd16LyAA/1796408331@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T18:19:11Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1559,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAd1249hA/1796408954@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-04T18:29:34Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1560,'<HP2v71000001a2426e6a559f56c2369ff04b84242@email-marriott.com>',NULL,'in','ignored','done','marriottbonvoy@email-marriott.com','','','','','2026-12-04T19:01:03Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1561,'<20261204194010.a85ead5f0e56ed30@cio8.devpost.com>',NULL,'in','ignored','done','cassie@devpost.com','','','','','2026-12-04T19:40:10Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1562,'<20261205000722.66b8c78a811ca91a@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-05T00:07:22Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1563,'<ChiromboKenT/vken-design-engine/check-suites/CS_kwDOSXOco88AAAAd4PK-sQ/1796431917@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-05T00:52:17Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1564,'<ChiromboKenT/vken-design-engine/check-suites/CS_kwDOSXOco88AAAAd4Y_VLQ/1796433035@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-05T01:10:55Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1565,'<20261205013817.45f7ba4b686a42a2@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-05T01:38:17Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1566,'<e8a75e9a06b5a4109a39d1deaeedd9f8@payfast.io>',NULL,'in','ignored','done','noreply@payfast.io','','','','','2026-12-05T02:28:14Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1567,'<2aEIX94UGRRPJZBJr4AlqJdsI1XkzY6AZ2tAD7MlgB6AMEZ1bYRmdy492UEc-ZHcqtrjRLsR86jqCWZwb-Modf5wpn5lTgsSpiFK1HFDc4oi0QSl7rLQL_FKAEy1wBqtWWfdigABAgA=@t1.msgid.quoramail.com>',NULL,'in','ignored','done','english-quora-digest@quora.com','','','','','2026-12-05T03:03:11Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1568,'<20261205040421.2d0d19daa53a785d@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-05T04:04:21Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1569,'<aEMM7Ka4QIenohtzPiGPQg@geopod-ismtpd-181>',NULL,'in','ignored','done','csunderarmour@apollobrands.co.za','','','','','2026-12-05T05:00:48Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1570,'<ujtNH1D1R-OGPwoBroeMrA@geopod-ismtpd-61>',NULL,'in','ignored','done','noreply@medium.com','','','','','2026-12-05T05:10:00Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1571,'<A1.8E.05292.060A31B6@i-09721d76a1be7fd74.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','email@newsroom.news24.com','','','','','2026-12-05T05:25:52Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1572,'<20261205060118.827e5367755f95e4@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-05T06:01:18Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1573,'<EA.6A.40345.71BA31B6@i-0810da59d54dfea90.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','deals@newsletters.takealot.com','','','','','2026-12-05T06:11:35Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1574,'<-tEx2G9HQUmix0kuuRxmZg@geopod-ismtpd-188>',NULL,'in','ignored','done','hello@hyperli.com','','','','','2026-12-05T06:30:16Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1575,'<8fd69e3b-8931-41ae-b2e5-f328c0b7391f@cdg3s51mta0677.xt.local>',NULL,'in','ignored','done','orders@sales.netflorist.co.za','','','','','2026-12-05T06:33:56Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1576,'<544250767.17216236.1796456248848@mob-r1-l-igm-04.x.fnb.co.za>',NULL,'in','ignored','done','incontact@fnb.co.za','','','','','2026-12-05T07:37:28Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1577,'<6b13bf393c3a2_2b2e8f01512184@system-sidekiq-default-599f9687f9-sl5zl.mail>',NULL,'in','ignored','done','no-reply@3scale.redhat.com','','','','','2026-12-05T07:37:29Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1578,'<20261205073852.7d9aae44581731e3@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-05T07:38:52Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1579,'<20261205075327.10ff3c9be45fcb12@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-05T07:53:27Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1580,'<7e64af70-7c62-487b-bf57-dc996cee732c@atl1s07mta0290.xt.local>',NULL,'in','ignored','done','info@mailwoolworths.co.za','','','','','2026-12-05T08:06:48Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1581,'<010101a2454756e8-ff82e9ff-3d6c-4361-9d12-d9e5cdcf5a9e-000000@us-west-2.amazonses.com>',NULL,'in','ignored','done','noreply@pypi.org','','','','','2026-12-05T08:17:12Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1582,'<d42ngDPaQYCA-RzGRnc-GQ@geopod-ismtpd-24>',NULL,'in','ignored','done','onlineorders@fairprice.co.za','','','','','2026-12-05T09:11:22Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1583,'<DreamverseHoldings/aidlink/pull/163/c7435568797@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-05T09:20:33Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1584,'<6b13dde5.3c6ac183.1c4454.45e5SMTPIN_ADDED_BROKEN@mx.google.com>',NULL,'in','ignored','done','mail@notice.alibaba.com','','','','','2026-12-05T09:48:16Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1585,'<6b13ded9.e38ac767.2ecaba.041bSMTPIN_ADDED_BROKEN@mx.google.com>',NULL,'in','ignored','done','news@notice.alibaba.com','','','','','2026-12-05T09:52:20Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1586,'<20261205095242.33bbadcdd913f6f4@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-05T09:52:42Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1587,'<78.C1.49495.F23141B6@i-0193f0517f454ad98.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','deals@newsletters.takealot.com','','','','','2026-12-05T13:35:43Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1588,'<1027134123.4972078.1796478337281@ltx1-app52227.prod.linkedin.com>',NULL,'in','ignored','done','jobs-noreply@linkedin.com','','','','','2026-12-05T13:45:37Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1589,'<QeY49nPDT4GPDtdbW4XUNw@geopod-ismtpd-19>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-05T13:48:40Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1590,'<DreamverseHoldings/aidlink/pull/164/c7439179528@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-05T13:58:31Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1591,'<20261205140804.861559f081e92a6a@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-05T14:08:04Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1592,'<010001a2468cc71a-a10fc98b-5819-4bad-aa62-70462ccb6996-000000@email.amazonses.com>',NULL,'in','ignored','done','noreply@newsletter.journalclub.io','','','','','2026-12-05T14:12:40Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1593,'<20261205143851.99c5ab3537e695cf@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-05T14:38:51Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1594,'<e792d7e84139e603e83ec291dfc2a9b87a43e876-20421572-111934751@google.com>',NULL,'in','ignored','done','googledev-noreply@google.com','','','','','2026-12-05T14:39:16Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1595,'<1257379119.2463402.1796485539019@lva2-app65887.prod.linkedin.com>',NULL,'in','ignored','done','messages-noreply@linkedin.com','','','','','2026-12-05T15:45:39Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1596,'<NX1IpqQ_SAqQ3cBAT0JUsA@geopod-ismtpd-33>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-05T17:09:47Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1597,'<DreamverseHoldings/aidlink/pull/165/c7441918207@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-05T17:10:51Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1598,'<1620485786.2858654.1796493457908@lva2-app66865.prod.linkedin.com>',NULL,'in','ignored','done','notifications-noreply@linkedin.com','','','','','2026-12-05T17:57:37Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1599,'<6b146616.8751f215.1cda35.bd0aSMTPIN_ADDED_BROKEN@mx.google.com>',NULL,'in','ignored','done','remind@notice.alibaba.com','','','','','2026-12-05T19:29:24Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1600,'<cc765d43-ad95-4b87-9a4e-9fcbc2263d19@atl1s07mta0325.xt.local>',NULL,'in','ignored','done','za@e.edreams.com','','','','','2026-12-05T22:54:36Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1601,'<20261206000724.6977e0eee73bebfd@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-06T00:07:24Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1602,'<codecrafters-io/build-your-own-x/pull/1695/before/eb5457d43c353675ce10c0a6a48c812023c49159/after/60daf8949797855f9903a37f6074b10d5fc89088@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-06T00:08:24Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1603,'<ChiromboKenT/vken-design-engine/check-suites/CS_kwDOSXOco88AAAAd9dDxwA/1796518462@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-06T00:54:42Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1604,'<ChiromboKenT/vken-design-engine/check-suites/CS_kwDOSXOco88AAAAd9j4b_Q/1796519383@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-06T01:10:03Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1605,'<31e4aa54-03a1-3aec-bf63-b5f6c0176c09@news.paypal.com>',NULL,'in','ignored','done','noreply@news.paypal.com','','','','','2026-12-06T01:37:49Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1606,'<20261206013827.4404397e1b0cb756@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-06T01:38:27Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1607,'<20261206040603.f000fe1e2bf220a7@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-06T04:06:03Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1608,'<-AX42vAMRi-4DyA85Q_65g@geopod-ismtpd-24>',NULL,'in','ignored','done','no-reply@starlink.com','','','','','2026-12-06T04:12:43Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1609,'<8b-AWaZdQcK5TIANoQqiYg@geopod-ismtpd-94>',NULL,'in','ignored','done','csunderarmour@apollobrands.co.za','','','','','2026-12-06T05:00:23Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1610,'<bvLgpVcoTHmcrvbusBbGvg@geopod-ismtpd-17>',NULL,'in','ignored','done','noreply@medium.com','','','','','2026-12-06T05:10:00Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1611,'<14.CF.44344.AC1F41B6@i-0061f17d5725f4983.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','email@newsroom.news24.com','','','','','2026-12-06T05:25:30Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1612,'<rx3K_7hrQIqj0Bex0KJF4g@geopod-ismtpd-14>',NULL,'in','ignored','done','info@bashafrica.com','','','','','2026-12-06T06:00:09Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1613,'<h-dfo42NRHC6bJYYhhQp3A@geopod-ismtpd-3>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-06T06:13:04Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1614,'<7E.17.22508.45DF41B6@i-000113ab901b16e0a.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','deals@newsletters.takealot.com','','','','','2026-12-06T06:14:44Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1615,'<5VNm34kfTQ2E-R8HIeX6Mg@geopod-ismtpd-20>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-06T06:24:09Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1616,'<VIRMOwZzQbyue72_4SVIkQ@geopod-ismtpd-138>',NULL,'in','ignored','done','hello@hyperli.com','','','','','2026-12-06T06:30:07Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1617,'<53.9D.56784.E00151B6@i-0ad4ed01054b9efae.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','deals@newsletters.takealot.com','','','','','2026-12-06T07:34:38Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1618,'<20261206073841.eb8ef1037bb6314e@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-06T07:38:41Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1619,'<6b151945.9ddb59de.49faf.b366SMTPIN_ADDED_MISSING@mx.google.com>',NULL,'in','ignored','done','info@fatsecret.com','','','','','2026-12-06T08:13:56Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1620,'<dlUYzu_aSWe5466JKKBVng@geopod-ismtpd-35>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-06T08:17:29Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1621,'<20261206095419.a08aa86f2e69295c@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-06T09:54:19Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1622,'<FIuoyw9ORwaSAvHsvHYpeQ@geopod-ismtpd-143>',NULL,'in','ignored','done','noreply@techexpress.co.za','','','','','2026-12-06T10:45:58Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1623,'<-DxxzeNHSH639M5aqqNMgw@geopod-ismtpd-216>',NULL,'in','ignored','done','c.lim@hello.designcrowd.com','','','','','2026-12-06T12:29:52Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1624,'<e5ue5glg7wi7hel92w8u8h88g4gwxtlhv4g9d@kit-mail3.com>',NULL,'in','ignored','done','pat@patdamiano.com','','','','','2026-12-06T12:55:23Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1625,'<codecrafters-io/build-your-own-x/pull/2135@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-06T13:21:02Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1626,'<codecrafters-io/build-your-own-x/pull/2136@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-06T13:21:13Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1627,'<codecrafters-io/build-your-own-x/pull/2138@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-06T13:23:33Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1628,'<D3.1D.23305.395651B6@i-03646ee7d575406c2.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','deals@newsletters.takealot.com','','','','','2026-12-06T13:39:31Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1629,'<LYRIS-45203035-609292-2026.12.06-06.00.14--chirombokenny#gmail.com@bbs04lsv2.bizbuysell.com>',NULL,'in','ignored','done','news@bizbuysell.com','','','','','2026-12-06T14:00:00Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1630,'<20261206141215.144983fe1be4c636@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-06T14:12:15Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1631,'<010001a24bb367ad-148b824b-b15c-440b-99ad-376417ef8c31-000000@email.amazonses.com>',NULL,'in','ignored','done','noreply@newsletter.journalclub.io','','','','','2026-12-06T14:12:58Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1632,'<010701a24bc61619-08149726-6d9e-48e1-9606-34aee3fec6cf-000000@eu-central-1.amazonses.com>',NULL,'in','ignored','done','no-reply@bitwarden.eu','','','','','2026-12-06T14:33:22Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1633,'<20261206143948.ac7dabc24abfe200@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-06T14:39:48Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1634,'<DreamverseHoldings/aidlink/pull/166/c7459583240@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-06T15:08:07Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1635,'<010f01a24bfe1923-93b27757-d8bd-4e20-a5f8-481e1091d371-000000@us-east-2.amazonses.com>',NULL,'in','ignored','done','briefing@alphasignal.ai','','','','','2026-12-06T15:34:33Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1636,'<UY9Q8fFlSSKLOkJDuI4O8w@geopod-ismtpd-9>',NULL,'in','ignored','done','feedback@g2a.com','','','','','2026-12-06T16:05:00Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1637,'<t1JsxmvoQtObh1n437TpNg@geopod-ismtpd-16>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-06T16:21:17Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1638,'<20261206165411.a053bcb6934406fd@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-06T16:54:11Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1639,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAeBaSadw/1796584735@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-06T19:19:15Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1640,'<DreamverseHoldings/aidlink/check-suites/CS_kwDOTNfxM88AAAAeBkwMpg/1796587843@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-06T20:11:03Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1641,'<20261207000725.a20e7e2f426d24c9@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-07T00:07:25Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1642,'<ChiromboKenT/vken-design-engine/check-suites/CS_kwDOSXOco88AAAAeCtqHBg/1796604899@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-07T00:55:19Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1643,'<ChiromboKenT/vken-design-engine/check-suites/CS_kwDOSXOco88AAAAeC2ZNcw/1796605910@github.com>',NULL,'in','ignored','done','notifications@github.com','','','','','2026-12-07T01:12:11Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1644,'<20261207013907.d48568f09698f4ea@crm.juliangoldie.com>',NULL,'in','ignored','done','me@juliangoldie.com','','','','','2026-12-07T01:39:07Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1645,'<20261207030752.0bf43c708aef4dfc@em.onedayonly.co.za>',NULL,'in','ignored','done','newsletter@em.onedayonly.co.za','','','','','2026-12-07T03:07:52Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1646,'<bWwu4r6s4Cke8hRoQ_Xk0cokbetwmXrrebIdYYEJ-H_n79-7uR_CrPYEG7q0gcRQP2Y9myuZEGPN3y45DxOKHp212EHSf_lWGSmtK4v3TUL2y5YkODo2fB-NC99Dor_IF-vMAAECAA==@t1.msgid.quoramail.com>',NULL,'in','ignored','done','english-quora-digest@quora.com','','','','','2026-12-07T03:51:07Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1647,'<JYvpCv1lT-erJLe8eQs-Sw@geopod-ismtpd-27>',NULL,'in','ignored','done','csunderarmour@apollobrands.co.za','','','','','2026-12-07T04:00:22Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1648,'<zcb.3ze4dd80e54d55ccd71efada98b1ee20dc5d39270f32ba854f4f1f3fb627937e77.1a5ed277ca9940c9.1796616273956@mailb.zgpm.zcsend.net>',NULL,'in','ignored','done','catherine.wijnberg@fetola.co.za','','','','','2026-12-07T04:04:33Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1649,'<37.E0.31952.0B1361B6@i-0983fdb182b8ccb41.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','email@newsroom.news24.com','','','','','2026-12-07T04:10:24Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1650,'<M3AfK0sAS2-oWZEhufSfBQ@geopod-ismtpd-77>',NULL,'in','ignored','done','noreply@medium.com','','','','','2026-12-07T05:10:00Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1651,'<744482427.7053642.1796622340190@lva2-app63354.prod.linkedin.com>',NULL,'in','ignored','done','invitations@linkedin.com','','','','','2026-12-07T05:45:40Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1652,'<v8u47m94n2srh4v2ql8aghvvp2nmrs9h0kro3@kit-mail3.com>',NULL,'in','ignored','done','info@smesouthafrica.co.za','','','','','2026-12-07T06:00:23Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1653,'<76.0C.47239.3DF461B6@i-05129c6d1acd520d0.mta3vrest.sd.prd.sparkpost>',NULL,'in','ignored','done','deals@newsletters.takealot.com','','','','','2026-12-07T06:18:59Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1654,'<LT2ydjIST7qPwyErZrGMxw@geopod-ismtpd-7>',NULL,'in','ignored','done','noreply@skool.com','','','','','2026-12-07T06:22:53Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1655,'<O8xKEMkuRye8nZKF-PCOwQ@geopod-ismtpd-202>',NULL,'in','ignored','done','info@bashafrica.com','','','','','2026-12-07T06:30:07Z','',NULL,'','',0);
+INSERT INTO "messages" VALUES(1656,'<1137902D196941EF8958D977EDBE7A811DD8616504EC@SUPPORTMAIL.TECHSUPPORT.MICROSOFT.COM>',NULL,'in','ignored','done','supportmail@techsupport.microsoft.com','','','','','2026-12-07T06:43:51Z','',NULL,'','',0);
 CREATE TABLE submitted_cvs (
   application_id INTEGER PRIMARY KEY REFERENCES applications(id),
   version_id     INTEGER NOT NULL,
